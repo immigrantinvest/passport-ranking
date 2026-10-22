@@ -1,0 +1,1656 @@
+{
+  "profile": "tabular-data-package",
+  "name": "passport-ranking",
+  "title": "Passport Ranking by Immigrant Invest",
+  "description": "Ranking of 193 passports on travel freedom, asset protection, Plan B resilience and quality of life, with every input value, its year and source, the intermediate component scores, sub-index and composite scores, ranks and year-on-year rank changes.",
+  "version": "2.0.0",
+  "homepage": "https://immigrantinvest.com/passport-index/",
+  "keywords": [
+    "passport ranking",
+    "passport index",
+    "passport power",
+    "visa-free travel",
+    "travel freedom",
+    "asset protection",
+    "plan b",
+    "quality of life",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Immigrant Invest",
+      "role": "publisher",
+      "path": "https://immigrantinvest.com/"
+    },
+    {
+      "title": "Elena Ruda",
+      "role": "author",
+      "path": "https://immigrantinvest.com/experts/elena-ruda/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Immigrant Invest analysis of open sources",
+      "path": "https://immigrantinvest.com/passport-index/methodology/"
+    },
+    {
+      "title": "World Bank Worldwide Governance Indicators",
+      "path": "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    },
+    {
+      "title": "World Bank World Development Indicators",
+      "path": "https://databank.worldbank.org/source/world-development-indicators"
+    },
+    {
+      "title": "Yale Environmental Performance Index",
+      "path": "https://epi.yale.edu/"
+    },
+    {
+      "title": "FATF consolidated assessment ratings (2013 methodology)",
+      "path": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/Assessment-ratings.html"
+    },
+    {
+      "title": "FATF high-risk and increased-monitoring jurisdictions",
+      "path": "https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html"
+    },
+    {
+      "title": "EU list of non-cooperative jurisdictions for tax purposes",
+      "path": "https://www.consilium.europa.eu/en/policies/eu-list-of-non-cooperative-jurisdictions/"
+    },
+    {
+      "title": "Personal income tax rates (Trading Economics, KPMG)",
+      "path": "https://tradingeconomics.com/country-list/personal-income-tax-rate"
+    }
+  ],
+  "third_party_notices": [
+    "FATF (2026), Consolidated assessment ratings (2013 methodology), https://www.fatf-gafi.org/en/publications/Mutualevaluations/Assessment-ratings.html (accessed on 3 November 2026). This is an adaptation of an original work by the Financial Action Task Force (FATF). The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the FATF or of its Members or of its Secretariat."
+  ],
+  "resources": [
+    {
+      "name": "passport-ranking-2026",
+      "title": "Passport Ranking by Immigrant Invest, 2026 edition",
+      "path": "data/2026/passport-ranking-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score: 0.6 x tier1_access + 0.4 x wgi_score, published to 3 decimals; the rank uses it rounded to 2."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "travel_freedom_tier1_access",
+            "type": "number",
+            "description": "Tier-1 access: tier1_destinations x 0.25 + USA x 20 + UK x 15 + Schengen x 15 + China x 10."
+          },
+          {
+            "name": "travel_freedom_tier1_destinations",
+            "type": "integer",
+            "description": "Visa-free destinations not already counted by the hub bonuses: visa_free_destinations minus the USA, UK, the Schengen states and China where the passport has access (the issuing country itself is never a destination)."
+          },
+          {
+            "name": "travel_freedom_wgi_score",
+            "type": "number",
+            "description": "Governance score: (wgi_political_stability + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score: 0.4 x business_score + 0.3 x tax_score + 0.3 x financial_compliance_score."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "asset_protection_business_score",
+            "type": "number",
+            "description": "Business freedom and property rights: (wgi_regulatory_quality + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_tax_score",
+            "type": "number",
+            "description": "Tax efficiency: clamp(100 - personal_income_tax_rate, 0, 100)."
+          },
+          {
+            "name": "asset_protection_financial_compliance_score",
+            "type": "number",
+            "description": "Financial compliance, shared with Plan B: clamp(100 - (FATF black x 30 + FATF grey x 10 + EU Annex I x 30 + EU Annex II x 10 + aml_risk x 10), 0, 100), published to 1 decimal. Empty without an AML risk score."
+          },
+          {
+            "name": "asset_protection_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Asset Protection score; empty when scored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score: 0.4 x legal_refuge_score + 0.3 x financial_compliance_score + 0.3 x geopolitical_score."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "plan_b_legal_refuge_score",
+            "type": "number",
+            "description": "Legal refuge: WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "plan_b_geopolitical_score",
+            "type": "number",
+            "description": "Geopolitical stability: WGI Political Stability, 0-100."
+          },
+          {
+            "name": "plan_b_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Plan B score; empty when scored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score: 0.40 x living_standard_score + 0.15 x life_expectancy_score + 0.15 x environment_score + 0.30 x safety_score, renormalised over the indicators available."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "quality_of_life_living_standard_score",
+            "type": "number",
+            "description": "clamp((ln(gdp_per_capita_ppp) - ln 1000) / (ln 100000 - ln 1000) x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_life_expectancy_score",
+            "type": "number",
+            "description": "clamp((life_expectancy - 50) / 35 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_environment_score",
+            "type": "number",
+            "description": "clamp((epi_score - 20) / 60 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_safety_score",
+            "type": "number",
+            "description": "WGI Political Stability, 0-100."
+          },
+          {
+            "name": "quality_of_life_weight_applied",
+            "type": "number",
+            "description": "Share of the Quality of Life indicator weight available, 0-1. Below 0.5 the index is not scored."
+          },
+          {
+            "name": "quality_of_life_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Quality of Life score; empty when scored."
+          },
+          {
+            "name": "visa_free_destinations",
+            "type": "integer",
+            "description": "Destinations the passport can enter without a visa obtained in advance (visa-free, visa on arrival or electronic travel authorisation)."
+          },
+          {
+            "name": "visa_free_usa",
+            "type": "integer",
+            "description": "1 if the passport enters the USA without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_uk",
+            "type": "integer",
+            "description": "1 if the passport enters the UK without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_schengen",
+            "type": "integer",
+            "description": "1 if the passport enters the Schengen area without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_china",
+            "type": "integer",
+            "description": "1 if the passport enters China without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_data_as_of",
+            "type": "string",
+            "description": "Month the visa data reflects (YYYY-MM); empty where the export does not record it."
+          },
+          {
+            "name": "wgi_political_stability",
+            "type": "number",
+            "description": "WGI Political Stability and Absence of Violence/Terrorism, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_rule_of_law",
+            "type": "number",
+            "description": "WGI Rule of Law, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_regulatory_quality",
+            "type": "number",
+            "description": "WGI Regulatory Quality, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_voice_accountability",
+            "type": "number",
+            "description": "WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI values describe."
+          },
+          {
+            "name": "personal_income_tax_rate",
+            "type": "number",
+            "description": "Top personal income tax rate, %."
+          },
+          {
+            "name": "personal_income_tax_rate_edition",
+            "type": "integer",
+            "description": "Edition of the tax-rate source."
+          },
+          {
+            "name": "aml_risk",
+            "type": "number",
+            "description": "Money-laundering risk score, 0-10 (higher = higher risk), published to 3 decimals: 0.75 x FATF risk + 0.25 x (100 - WGI Control of Corruption governance score) / 10, where FATF risk = 10 x (1 - (2 x aml_risk_fatf_effectiveness + aml_risk_fatf_technical_compliance) / 9). Empty when the country has no FATF assessment by the edition's cut-off date."
+          },
+          {
+            "name": "aml_risk_fatf_technical_compliance",
+            "type": "number",
+            "description": "Mean FATF technical compliance rating over Recommendations 1-40, 0-3 (C = 3, LC = 2, PC = 1, NC = 0; not-applicable ratings left out)."
+          },
+          {
+            "name": "aml_risk_fatf_effectiveness",
+            "type": "number",
+            "description": "Mean FATF effectiveness rating over Immediate Outcomes 1-11, 0-3 (HE = 3, SE = 2, ME = 1, LE = 0)."
+          },
+          {
+            "name": "aml_risk_fatf_report_type",
+            "type": "string",
+            "description": "FATF assessment the ratings come from: MER (mutual evaluation report), MER+FUR(s) (with follow-up re-ratings) or MER+FUR(s)+FUAR."
+          },
+          {
+            "name": "aml_risk_fatf_report_date",
+            "type": "string",
+            "description": "Date of that FATF assessment (YYYY-MM)."
+          },
+          {
+            "name": "aml_risk_fatf_table_date",
+            "type": "string",
+            "description": "Publication date of the FATF consolidated ratings table used (YYYY-MM-DD)."
+          },
+          {
+            "name": "aml_risk_wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI Control of Corruption value in aml_risk describes."
+          },
+          {
+            "name": "fatf_black_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of high-risk jurisdictions subject to a call for action, else 0."
+          },
+          {
+            "name": "fatf_grey_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of jurisdictions under increased monitoring, else 0."
+          },
+          {
+            "name": "fatf_lists_as_of",
+            "type": "string",
+            "description": "Date of the FATF lists used (YYYY-MM-DD)."
+          },
+          {
+            "name": "eu_annex_i",
+            "type": "integer",
+            "description": "1 if on Annex I of the EU list of non-cooperative jurisdictions for tax purposes, else 0."
+          },
+          {
+            "name": "eu_annex_ii",
+            "type": "integer",
+            "description": "1 if on Annex II (state of play) of the EU list, else 0."
+          },
+          {
+            "name": "eu_list_as_of",
+            "type": "string",
+            "description": "Date of the EU list used (YYYY-MM-DD)."
+          },
+          {
+            "name": "gdp_per_capita_ppp",
+            "type": "number",
+            "description": "GDP per capita, PPP (current international $). Empty when missing or too old to use."
+          },
+          {
+            "name": "gdp_observation_year",
+            "type": "integer",
+            "description": "Year of the latest GDP per capita value."
+          },
+          {
+            "name": "gdp_stale",
+            "type": "boolean",
+            "description": "true when the latest GDP value is too old and was left out of the score."
+          },
+          {
+            "name": "life_expectancy",
+            "type": "number",
+            "description": "Life expectancy at birth, years."
+          },
+          {
+            "name": "life_expectancy_observation_year",
+            "type": "integer",
+            "description": "Year of the life expectancy value."
+          },
+          {
+            "name": "epi_score",
+            "type": "number",
+            "description": "Yale Environmental Performance Index score, 0-100. Empty when the country is not covered."
+          },
+          {
+            "name": "epi_edition",
+            "type": "integer",
+            "description": "Edition of the Environmental Performance Index."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "passport-ranking-2025",
+      "title": "Passport Ranking by Immigrant Invest, 2025 edition",
+      "path": "data/2025/passport-ranking-2025.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score: 0.6 x tier1_access + 0.4 x wgi_score, published to 3 decimals; the rank uses it rounded to 2."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "travel_freedom_tier1_access",
+            "type": "number",
+            "description": "Tier-1 access: tier1_destinations x 0.25 + USA x 20 + UK x 15 + Schengen x 15 + China x 10."
+          },
+          {
+            "name": "travel_freedom_tier1_destinations",
+            "type": "integer",
+            "description": "Visa-free destinations not already counted by the hub bonuses: visa_free_destinations minus the USA, UK, the Schengen states and China where the passport has access (the issuing country itself is never a destination)."
+          },
+          {
+            "name": "travel_freedom_wgi_score",
+            "type": "number",
+            "description": "Governance score: (wgi_political_stability + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score: 0.4 x business_score + 0.3 x tax_score + 0.3 x financial_compliance_score."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "asset_protection_business_score",
+            "type": "number",
+            "description": "Business freedom and property rights: (wgi_regulatory_quality + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_tax_score",
+            "type": "number",
+            "description": "Tax efficiency: clamp(100 - personal_income_tax_rate, 0, 100)."
+          },
+          {
+            "name": "asset_protection_financial_compliance_score",
+            "type": "number",
+            "description": "Financial compliance, shared with Plan B: clamp(100 - (FATF black x 30 + FATF grey x 10 + EU Annex I x 30 + EU Annex II x 10 + aml_risk x 10), 0, 100), published to 1 decimal. Empty without an AML risk score."
+          },
+          {
+            "name": "asset_protection_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Asset Protection score; empty when scored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score: 0.4 x legal_refuge_score + 0.3 x financial_compliance_score + 0.3 x geopolitical_score."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "plan_b_legal_refuge_score",
+            "type": "number",
+            "description": "Legal refuge: WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "plan_b_geopolitical_score",
+            "type": "number",
+            "description": "Geopolitical stability: WGI Political Stability, 0-100."
+          },
+          {
+            "name": "plan_b_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Plan B score; empty when scored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score: 0.40 x living_standard_score + 0.15 x life_expectancy_score + 0.15 x environment_score + 0.30 x safety_score, renormalised over the indicators available."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "quality_of_life_living_standard_score",
+            "type": "number",
+            "description": "clamp((ln(gdp_per_capita_ppp) - ln 1000) / (ln 100000 - ln 1000) x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_life_expectancy_score",
+            "type": "number",
+            "description": "clamp((life_expectancy - 50) / 35 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_environment_score",
+            "type": "number",
+            "description": "clamp((epi_score - 20) / 60 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_safety_score",
+            "type": "number",
+            "description": "WGI Political Stability, 0-100."
+          },
+          {
+            "name": "quality_of_life_weight_applied",
+            "type": "number",
+            "description": "Share of the Quality of Life indicator weight available, 0-1. Below 0.5 the index is not scored."
+          },
+          {
+            "name": "quality_of_life_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Quality of Life score; empty when scored."
+          },
+          {
+            "name": "visa_free_destinations",
+            "type": "integer",
+            "description": "Destinations the passport can enter without a visa obtained in advance (visa-free, visa on arrival or electronic travel authorisation)."
+          },
+          {
+            "name": "visa_free_usa",
+            "type": "integer",
+            "description": "1 if the passport enters the USA without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_uk",
+            "type": "integer",
+            "description": "1 if the passport enters the UK without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_schengen",
+            "type": "integer",
+            "description": "1 if the passport enters the Schengen area without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_china",
+            "type": "integer",
+            "description": "1 if the passport enters China without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_data_as_of",
+            "type": "string",
+            "description": "Month the visa data reflects (YYYY-MM); empty where the export does not record it."
+          },
+          {
+            "name": "wgi_political_stability",
+            "type": "number",
+            "description": "WGI Political Stability and Absence of Violence/Terrorism, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_rule_of_law",
+            "type": "number",
+            "description": "WGI Rule of Law, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_regulatory_quality",
+            "type": "number",
+            "description": "WGI Regulatory Quality, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_voice_accountability",
+            "type": "number",
+            "description": "WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI values describe."
+          },
+          {
+            "name": "personal_income_tax_rate",
+            "type": "number",
+            "description": "Top personal income tax rate, %."
+          },
+          {
+            "name": "personal_income_tax_rate_edition",
+            "type": "integer",
+            "description": "Edition of the tax-rate source."
+          },
+          {
+            "name": "aml_risk",
+            "type": "number",
+            "description": "Money-laundering risk score, 0-10 (higher = higher risk), published to 3 decimals: 0.75 x FATF risk + 0.25 x (100 - WGI Control of Corruption governance score) / 10, where FATF risk = 10 x (1 - (2 x aml_risk_fatf_effectiveness + aml_risk_fatf_technical_compliance) / 9). Empty when the country has no FATF assessment by the edition's cut-off date."
+          },
+          {
+            "name": "aml_risk_fatf_technical_compliance",
+            "type": "number",
+            "description": "Mean FATF technical compliance rating over Recommendations 1-40, 0-3 (C = 3, LC = 2, PC = 1, NC = 0; not-applicable ratings left out)."
+          },
+          {
+            "name": "aml_risk_fatf_effectiveness",
+            "type": "number",
+            "description": "Mean FATF effectiveness rating over Immediate Outcomes 1-11, 0-3 (HE = 3, SE = 2, ME = 1, LE = 0)."
+          },
+          {
+            "name": "aml_risk_fatf_report_type",
+            "type": "string",
+            "description": "FATF assessment the ratings come from: MER (mutual evaluation report), MER+FUR(s) (with follow-up re-ratings) or MER+FUR(s)+FUAR."
+          },
+          {
+            "name": "aml_risk_fatf_report_date",
+            "type": "string",
+            "description": "Date of that FATF assessment (YYYY-MM)."
+          },
+          {
+            "name": "aml_risk_fatf_table_date",
+            "type": "string",
+            "description": "Publication date of the FATF consolidated ratings table used (YYYY-MM-DD)."
+          },
+          {
+            "name": "aml_risk_wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI Control of Corruption value in aml_risk describes."
+          },
+          {
+            "name": "fatf_black_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of high-risk jurisdictions subject to a call for action, else 0."
+          },
+          {
+            "name": "fatf_grey_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of jurisdictions under increased monitoring, else 0."
+          },
+          {
+            "name": "fatf_lists_as_of",
+            "type": "string",
+            "description": "Date of the FATF lists used (YYYY-MM-DD)."
+          },
+          {
+            "name": "eu_annex_i",
+            "type": "integer",
+            "description": "1 if on Annex I of the EU list of non-cooperative jurisdictions for tax purposes, else 0."
+          },
+          {
+            "name": "eu_annex_ii",
+            "type": "integer",
+            "description": "1 if on Annex II (state of play) of the EU list, else 0."
+          },
+          {
+            "name": "eu_list_as_of",
+            "type": "string",
+            "description": "Date of the EU list used (YYYY-MM-DD)."
+          },
+          {
+            "name": "gdp_per_capita_ppp",
+            "type": "number",
+            "description": "GDP per capita, PPP (current international $). Empty when missing or too old to use."
+          },
+          {
+            "name": "gdp_observation_year",
+            "type": "integer",
+            "description": "Year of the latest GDP per capita value."
+          },
+          {
+            "name": "gdp_stale",
+            "type": "boolean",
+            "description": "true when the latest GDP value is too old and was left out of the score."
+          },
+          {
+            "name": "life_expectancy",
+            "type": "number",
+            "description": "Life expectancy at birth, years."
+          },
+          {
+            "name": "life_expectancy_observation_year",
+            "type": "integer",
+            "description": "Year of the life expectancy value."
+          },
+          {
+            "name": "epi_score",
+            "type": "number",
+            "description": "Yale Environmental Performance Index score, 0-100. Empty when the country is not covered."
+          },
+          {
+            "name": "epi_edition",
+            "type": "integer",
+            "description": "Edition of the Environmental Performance Index."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "passport-ranking-2024",
+      "title": "Passport Ranking by Immigrant Invest, 2024 edition",
+      "path": "data/2024/passport-ranking-2024.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score: 0.6 x tier1_access + 0.4 x wgi_score, published to 3 decimals; the rank uses it rounded to 2."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "travel_freedom_tier1_access",
+            "type": "number",
+            "description": "Tier-1 access: tier1_destinations x 0.25 + USA x 20 + UK x 15 + Schengen x 15 + China x 10."
+          },
+          {
+            "name": "travel_freedom_tier1_destinations",
+            "type": "integer",
+            "description": "Visa-free destinations not already counted by the hub bonuses: visa_free_destinations minus the USA, UK, the Schengen states and China where the passport has access (the issuing country itself is never a destination)."
+          },
+          {
+            "name": "travel_freedom_wgi_score",
+            "type": "number",
+            "description": "Governance score: (wgi_political_stability + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score: 0.4 x business_score + 0.3 x tax_score + 0.3 x financial_compliance_score."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "asset_protection_business_score",
+            "type": "number",
+            "description": "Business freedom and property rights: (wgi_regulatory_quality + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_tax_score",
+            "type": "number",
+            "description": "Tax efficiency: clamp(100 - personal_income_tax_rate, 0, 100)."
+          },
+          {
+            "name": "asset_protection_financial_compliance_score",
+            "type": "number",
+            "description": "Financial compliance, shared with Plan B: clamp(100 - (FATF black x 30 + FATF grey x 10 + EU Annex I x 30 + EU Annex II x 10 + aml_risk x 10), 0, 100), published to 1 decimal. Empty without an AML risk score."
+          },
+          {
+            "name": "asset_protection_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Asset Protection score; empty when scored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score: 0.4 x legal_refuge_score + 0.3 x financial_compliance_score + 0.3 x geopolitical_score."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "plan_b_legal_refuge_score",
+            "type": "number",
+            "description": "Legal refuge: WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "plan_b_geopolitical_score",
+            "type": "number",
+            "description": "Geopolitical stability: WGI Political Stability, 0-100."
+          },
+          {
+            "name": "plan_b_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Plan B score; empty when scored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score: 0.40 x living_standard_score + 0.15 x life_expectancy_score + 0.15 x environment_score + 0.30 x safety_score, renormalised over the indicators available."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "quality_of_life_living_standard_score",
+            "type": "number",
+            "description": "clamp((ln(gdp_per_capita_ppp) - ln 1000) / (ln 100000 - ln 1000) x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_life_expectancy_score",
+            "type": "number",
+            "description": "clamp((life_expectancy - 50) / 35 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_environment_score",
+            "type": "number",
+            "description": "clamp((epi_score - 20) / 60 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_safety_score",
+            "type": "number",
+            "description": "WGI Political Stability, 0-100."
+          },
+          {
+            "name": "quality_of_life_weight_applied",
+            "type": "number",
+            "description": "Share of the Quality of Life indicator weight available, 0-1. Below 0.5 the index is not scored."
+          },
+          {
+            "name": "quality_of_life_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Quality of Life score; empty when scored."
+          },
+          {
+            "name": "visa_free_destinations",
+            "type": "integer",
+            "description": "Destinations the passport can enter without a visa obtained in advance (visa-free, visa on arrival or electronic travel authorisation)."
+          },
+          {
+            "name": "visa_free_usa",
+            "type": "integer",
+            "description": "1 if the passport enters the USA without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_uk",
+            "type": "integer",
+            "description": "1 if the passport enters the UK without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_schengen",
+            "type": "integer",
+            "description": "1 if the passport enters the Schengen area without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_china",
+            "type": "integer",
+            "description": "1 if the passport enters China without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_data_as_of",
+            "type": "string",
+            "description": "Month the visa data reflects (YYYY-MM); empty where the export does not record it."
+          },
+          {
+            "name": "wgi_political_stability",
+            "type": "number",
+            "description": "WGI Political Stability and Absence of Violence/Terrorism, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_rule_of_law",
+            "type": "number",
+            "description": "WGI Rule of Law, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_regulatory_quality",
+            "type": "number",
+            "description": "WGI Regulatory Quality, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_voice_accountability",
+            "type": "number",
+            "description": "WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI values describe."
+          },
+          {
+            "name": "personal_income_tax_rate",
+            "type": "number",
+            "description": "Top personal income tax rate, %."
+          },
+          {
+            "name": "personal_income_tax_rate_edition",
+            "type": "integer",
+            "description": "Edition of the tax-rate source."
+          },
+          {
+            "name": "aml_risk",
+            "type": "number",
+            "description": "Money-laundering risk score, 0-10 (higher = higher risk), published to 3 decimals: 0.75 x FATF risk + 0.25 x (100 - WGI Control of Corruption governance score) / 10, where FATF risk = 10 x (1 - (2 x aml_risk_fatf_effectiveness + aml_risk_fatf_technical_compliance) / 9). Empty when the country has no FATF assessment by the edition's cut-off date."
+          },
+          {
+            "name": "aml_risk_fatf_technical_compliance",
+            "type": "number",
+            "description": "Mean FATF technical compliance rating over Recommendations 1-40, 0-3 (C = 3, LC = 2, PC = 1, NC = 0; not-applicable ratings left out)."
+          },
+          {
+            "name": "aml_risk_fatf_effectiveness",
+            "type": "number",
+            "description": "Mean FATF effectiveness rating over Immediate Outcomes 1-11, 0-3 (HE = 3, SE = 2, ME = 1, LE = 0)."
+          },
+          {
+            "name": "aml_risk_fatf_report_type",
+            "type": "string",
+            "description": "FATF assessment the ratings come from: MER (mutual evaluation report), MER+FUR(s) (with follow-up re-ratings) or MER+FUR(s)+FUAR."
+          },
+          {
+            "name": "aml_risk_fatf_report_date",
+            "type": "string",
+            "description": "Date of that FATF assessment (YYYY-MM)."
+          },
+          {
+            "name": "aml_risk_fatf_table_date",
+            "type": "string",
+            "description": "Publication date of the FATF consolidated ratings table used (YYYY-MM-DD)."
+          },
+          {
+            "name": "aml_risk_wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI Control of Corruption value in aml_risk describes."
+          },
+          {
+            "name": "fatf_black_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of high-risk jurisdictions subject to a call for action, else 0."
+          },
+          {
+            "name": "fatf_grey_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of jurisdictions under increased monitoring, else 0."
+          },
+          {
+            "name": "fatf_lists_as_of",
+            "type": "string",
+            "description": "Date of the FATF lists used (YYYY-MM-DD)."
+          },
+          {
+            "name": "eu_annex_i",
+            "type": "integer",
+            "description": "1 if on Annex I of the EU list of non-cooperative jurisdictions for tax purposes, else 0."
+          },
+          {
+            "name": "eu_annex_ii",
+            "type": "integer",
+            "description": "1 if on Annex II (state of play) of the EU list, else 0."
+          },
+          {
+            "name": "eu_list_as_of",
+            "type": "string",
+            "description": "Date of the EU list used (YYYY-MM-DD)."
+          },
+          {
+            "name": "gdp_per_capita_ppp",
+            "type": "number",
+            "description": "GDP per capita, PPP (current international $). Empty when missing or too old to use."
+          },
+          {
+            "name": "gdp_observation_year",
+            "type": "integer",
+            "description": "Year of the latest GDP per capita value."
+          },
+          {
+            "name": "gdp_stale",
+            "type": "boolean",
+            "description": "true when the latest GDP value is too old and was left out of the score."
+          },
+          {
+            "name": "life_expectancy",
+            "type": "number",
+            "description": "Life expectancy at birth, years."
+          },
+          {
+            "name": "life_expectancy_observation_year",
+            "type": "integer",
+            "description": "Year of the life expectancy value."
+          },
+          {
+            "name": "epi_score",
+            "type": "number",
+            "description": "Yale Environmental Performance Index score, 0-100. Empty when the country is not covered."
+          },
+          {
+            "name": "epi_edition",
+            "type": "integer",
+            "description": "Edition of the Environmental Performance Index."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "passport-ranking-all-editions",
+      "title": "Passport Ranking by Immigrant Invest, all editions",
+      "path": "data/passport-ranking-all-editions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score: 0.6 x tier1_access + 0.4 x wgi_score, published to 3 decimals; the rank uses it rounded to 2."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "travel_freedom_tier1_access",
+            "type": "number",
+            "description": "Tier-1 access: tier1_destinations x 0.25 + USA x 20 + UK x 15 + Schengen x 15 + China x 10."
+          },
+          {
+            "name": "travel_freedom_tier1_destinations",
+            "type": "integer",
+            "description": "Visa-free destinations not already counted by the hub bonuses: visa_free_destinations minus the USA, UK, the Schengen states and China where the passport has access (the issuing country itself is never a destination)."
+          },
+          {
+            "name": "travel_freedom_wgi_score",
+            "type": "number",
+            "description": "Governance score: (wgi_political_stability + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score: 0.4 x business_score + 0.3 x tax_score + 0.3 x financial_compliance_score."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "asset_protection_business_score",
+            "type": "number",
+            "description": "Business freedom and property rights: (wgi_regulatory_quality + wgi_rule_of_law) / 2."
+          },
+          {
+            "name": "asset_protection_tax_score",
+            "type": "number",
+            "description": "Tax efficiency: clamp(100 - personal_income_tax_rate, 0, 100)."
+          },
+          {
+            "name": "asset_protection_financial_compliance_score",
+            "type": "number",
+            "description": "Financial compliance, shared with Plan B: clamp(100 - (FATF black x 30 + FATF grey x 10 + EU Annex I x 30 + EU Annex II x 10 + aml_risk x 10), 0, 100), published to 1 decimal. Empty without an AML risk score."
+          },
+          {
+            "name": "asset_protection_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Asset Protection score; empty when scored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score: 0.4 x legal_refuge_score + 0.3 x financial_compliance_score + 0.3 x geopolitical_score."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "plan_b_legal_refuge_score",
+            "type": "number",
+            "description": "Legal refuge: WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "plan_b_geopolitical_score",
+            "type": "number",
+            "description": "Geopolitical stability: WGI Political Stability, 0-100."
+          },
+          {
+            "name": "plan_b_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Plan B score; empty when scored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score: 0.40 x living_standard_score + 0.15 x life_expectancy_score + 0.15 x environment_score + 0.30 x safety_score, renormalised over the indicators available."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up."
+          },
+          {
+            "name": "quality_of_life_living_standard_score",
+            "type": "number",
+            "description": "clamp((ln(gdp_per_capita_ppp) - ln 1000) / (ln 100000 - ln 1000) x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_life_expectancy_score",
+            "type": "number",
+            "description": "clamp((life_expectancy - 50) / 35 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_environment_score",
+            "type": "number",
+            "description": "clamp((epi_score - 20) / 60 x 100, 0, 100)."
+          },
+          {
+            "name": "quality_of_life_safety_score",
+            "type": "number",
+            "description": "WGI Political Stability, 0-100."
+          },
+          {
+            "name": "quality_of_life_weight_applied",
+            "type": "number",
+            "description": "Share of the Quality of Life indicator weight available, 0-1. Below 0.5 the index is not scored."
+          },
+          {
+            "name": "quality_of_life_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Quality of Life score; empty when scored."
+          },
+          {
+            "name": "visa_free_destinations",
+            "type": "integer",
+            "description": "Destinations the passport can enter without a visa obtained in advance (visa-free, visa on arrival or electronic travel authorisation)."
+          },
+          {
+            "name": "visa_free_usa",
+            "type": "integer",
+            "description": "1 if the passport enters the USA without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_uk",
+            "type": "integer",
+            "description": "1 if the passport enters the UK without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_schengen",
+            "type": "integer",
+            "description": "1 if the passport enters the Schengen area without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_free_china",
+            "type": "integer",
+            "description": "1 if the passport enters China without a visa obtained in advance, else 0."
+          },
+          {
+            "name": "visa_data_as_of",
+            "type": "string",
+            "description": "Month the visa data reflects (YYYY-MM); empty where the export does not record it."
+          },
+          {
+            "name": "wgi_political_stability",
+            "type": "number",
+            "description": "WGI Political Stability and Absence of Violence/Terrorism, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_rule_of_law",
+            "type": "number",
+            "description": "WGI Rule of Law, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_regulatory_quality",
+            "type": "number",
+            "description": "WGI Regulatory Quality, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_voice_accountability",
+            "type": "number",
+            "description": "WGI Voice and Accountability, percentile rank 0-100."
+          },
+          {
+            "name": "wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI values describe."
+          },
+          {
+            "name": "personal_income_tax_rate",
+            "type": "number",
+            "description": "Top personal income tax rate, %."
+          },
+          {
+            "name": "personal_income_tax_rate_edition",
+            "type": "integer",
+            "description": "Edition of the tax-rate source."
+          },
+          {
+            "name": "aml_risk",
+            "type": "number",
+            "description": "Money-laundering risk score, 0-10 (higher = higher risk), published to 3 decimals: 0.75 x FATF risk + 0.25 x (100 - WGI Control of Corruption governance score) / 10, where FATF risk = 10 x (1 - (2 x aml_risk_fatf_effectiveness + aml_risk_fatf_technical_compliance) / 9). Empty when the country has no FATF assessment by the edition's cut-off date."
+          },
+          {
+            "name": "aml_risk_fatf_technical_compliance",
+            "type": "number",
+            "description": "Mean FATF technical compliance rating over Recommendations 1-40, 0-3 (C = 3, LC = 2, PC = 1, NC = 0; not-applicable ratings left out)."
+          },
+          {
+            "name": "aml_risk_fatf_effectiveness",
+            "type": "number",
+            "description": "Mean FATF effectiveness rating over Immediate Outcomes 1-11, 0-3 (HE = 3, SE = 2, ME = 1, LE = 0)."
+          },
+          {
+            "name": "aml_risk_fatf_report_type",
+            "type": "string",
+            "description": "FATF assessment the ratings come from: MER (mutual evaluation report), MER+FUR(s) (with follow-up re-ratings) or MER+FUR(s)+FUAR."
+          },
+          {
+            "name": "aml_risk_fatf_report_date",
+            "type": "string",
+            "description": "Date of that FATF assessment (YYYY-MM)."
+          },
+          {
+            "name": "aml_risk_fatf_table_date",
+            "type": "string",
+            "description": "Publication date of the FATF consolidated ratings table used (YYYY-MM-DD)."
+          },
+          {
+            "name": "aml_risk_wgi_observation_year",
+            "type": "integer",
+            "description": "Year the WGI Control of Corruption value in aml_risk describes."
+          },
+          {
+            "name": "fatf_black_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of high-risk jurisdictions subject to a call for action, else 0."
+          },
+          {
+            "name": "fatf_grey_list",
+            "type": "integer",
+            "description": "1 if on the FATF list of jurisdictions under increased monitoring, else 0."
+          },
+          {
+            "name": "fatf_lists_as_of",
+            "type": "string",
+            "description": "Date of the FATF lists used (YYYY-MM-DD)."
+          },
+          {
+            "name": "eu_annex_i",
+            "type": "integer",
+            "description": "1 if on Annex I of the EU list of non-cooperative jurisdictions for tax purposes, else 0."
+          },
+          {
+            "name": "eu_annex_ii",
+            "type": "integer",
+            "description": "1 if on Annex II (state of play) of the EU list, else 0."
+          },
+          {
+            "name": "eu_list_as_of",
+            "type": "string",
+            "description": "Date of the EU list used (YYYY-MM-DD)."
+          },
+          {
+            "name": "gdp_per_capita_ppp",
+            "type": "number",
+            "description": "GDP per capita, PPP (current international $). Empty when missing or too old to use."
+          },
+          {
+            "name": "gdp_observation_year",
+            "type": "integer",
+            "description": "Year of the latest GDP per capita value."
+          },
+          {
+            "name": "gdp_stale",
+            "type": "boolean",
+            "description": "true when the latest GDP value is too old and was left out of the score."
+          },
+          {
+            "name": "life_expectancy",
+            "type": "number",
+            "description": "Life expectancy at birth, years."
+          },
+          {
+            "name": "life_expectancy_observation_year",
+            "type": "integer",
+            "description": "Year of the life expectancy value."
+          },
+          {
+            "name": "epi_score",
+            "type": "number",
+            "description": "Yale Environmental Performance Index score, 0-100. Empty when the country is not covered."
+          },
+          {
+            "name": "epi_edition",
+            "type": "integer",
+            "description": "Edition of the Environmental Performance Index."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "title": "Countries",
+      "path": "data/countries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "URL slug used on immigrantinvest.com."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region used for grouping on the site."
+          },
+          {
+            "name": "eu",
+            "type": "boolean",
+            "description": "EU member state."
+          },
+          {
+            "name": "schengen",
+            "type": "boolean",
+            "description": "Schengen area member."
+          },
+          {
+            "name": "g7",
+            "type": "boolean",
+            "description": "G7 member."
+          },
+          {
+            "name": "g20",
+            "type": "boolean",
+            "description": "G20 member."
+          },
+          {
+            "name": "gcc",
+            "type": "boolean",
+            "description": "Gulf Cooperation Council member."
+          },
+          {
+            "name": "caricom",
+            "type": "boolean",
+            "description": "CARICOM member."
+          },
+          {
+            "name": "brics_plus",
+            "type": "boolean",
+            "description": "BRICS+ member."
+          },
+          {
+            "name": "passport_cover",
+            "type": "string",
+            "description": "Colour of the ordinary passport cover."
+          }
+        ],
+        "primaryKey": [
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

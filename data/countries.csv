@@ -1,0 +1,194 @@
+iso2,country,slug,profile_url,region,eu,schengen,g7,g20,gcc,caricom,brics_plus,passport_cover
+AD,Andorra,andorra,https://immigrantinvest.com/passport-index/andorra/,Europe,false,false,false,false,false,false,false,red
+AE,United Arab Emirates,united-arab-emirates,https://immigrantinvest.com/passport-index/united-arab-emirates/,Middle East & Africa,false,false,false,false,true,false,true,blue
+AF,Afghanistan,afghanistan,https://immigrantinvest.com/passport-index/afghanistan/,Asia-Pacific,false,false,false,false,false,false,false,blue
+AG,Antigua and Barbuda,antigua-and-barbuda,https://immigrantinvest.com/passport-index/antigua-and-barbuda/,Caribbean,false,false,false,false,false,true,false,blue
+AL,Albania,albania,https://immigrantinvest.com/passport-index/albania/,Europe,false,false,false,false,false,false,false,red
+AM,Armenia,armenia,https://immigrantinvest.com/passport-index/armenia/,Central Asia & CIS,false,false,false,false,false,false,false,blue
+AO,Angola,angola,https://immigrantinvest.com/passport-index/angola/,Middle East & Africa,false,false,false,false,false,false,false,black
+AR,Argentina,argentina,https://immigrantinvest.com/passport-index/argentina/,Americas,false,false,false,true,false,false,false,blue
+AT,Austria,austria,https://immigrantinvest.com/passport-index/austria/,Europe,true,true,false,false,false,false,false,red
+AU,Australia,australia,https://immigrantinvest.com/passport-index/australia/,Asia-Pacific,false,false,false,true,false,false,false,blue
+AZ,Azerbaijan,azerbaijan,https://immigrantinvest.com/passport-index/azerbaijan/,Central Asia & CIS,false,false,false,false,false,false,false,green
+BA,Bosnia and Herzegovina,bosnia-and-herzegovina,https://immigrantinvest.com/passport-index/bosnia-and-herzegovina/,Europe,false,false,false,false,false,false,false,blue
+BB,Barbados,barbados,https://immigrantinvest.com/passport-index/barbados/,Caribbean,false,false,false,false,false,true,false,blue
+BD,Bangladesh,bangladesh,https://immigrantinvest.com/passport-index/bangladesh/,Asia-Pacific,false,false,false,false,false,false,false,green
+BE,Belgium,belgium,https://immigrantinvest.com/passport-index/belgium/,Europe,true,true,false,false,false,false,false,red
+BF,Burkina Faso,burkina-faso,https://immigrantinvest.com/passport-index/burkina-faso/,Middle East & Africa,false,false,false,false,false,false,false,green
+BG,Bulgaria,bulgaria,https://immigrantinvest.com/passport-index/bulgaria/,Europe,true,true,false,false,false,false,false,red
+BH,Bahrain,bahrain,https://immigrantinvest.com/passport-index/bahrain/,Middle East & Africa,false,false,false,false,true,false,false,red
+BI,Burundi,burundi,https://immigrantinvest.com/passport-index/burundi/,Middle East & Africa,false,false,false,false,false,false,false,blue
+BJ,Benin,benin,https://immigrantinvest.com/passport-index/benin/,Middle East & Africa,false,false,false,false,false,false,false,green
+BN,Brunei,brunei,https://immigrantinvest.com/passport-index/brunei/,Asia-Pacific,false,false,false,false,false,false,false,red
+BO,Bolivia,bolivia,https://immigrantinvest.com/passport-index/bolivia/,Americas,false,false,false,false,false,false,true,red
+BR,Brazil,brazil,https://immigrantinvest.com/passport-index/brazil/,Americas,false,false,false,true,false,false,true,blue
+BS,Bahamas,bahamas,https://immigrantinvest.com/passport-index/bahamas/,Caribbean,false,false,false,false,false,true,false,blue
+BT,Bhutan,bhutan,https://immigrantinvest.com/passport-index/bhutan/,Asia-Pacific,false,false,false,false,false,false,false,blue
+BW,Botswana,botswana,https://immigrantinvest.com/passport-index/botswana/,Middle East & Africa,false,false,false,false,false,false,false,blue
+BY,Belarus,belarus,https://immigrantinvest.com/passport-index/belarus/,Central Asia & CIS,false,false,false,false,false,false,true,blue
+BZ,Belize,belize,https://immigrantinvest.com/passport-index/belize/,Americas,false,false,false,false,false,true,false,blue
+CA,Canada,canada,https://immigrantinvest.com/passport-index/canada/,Americas,false,false,true,true,false,false,false,blue
+CD,Congo (Kinshasa),congo-kinshasa,https://immigrantinvest.com/passport-index/congo-kinshasa/,Middle East & Africa,false,false,false,false,false,false,false,blue
+CF,Central African Republic,central-african-republic,https://immigrantinvest.com/passport-index/central-african-republic/,Middle East & Africa,false,false,false,false,false,false,false,green
+CG,Congo (Brazzaville),congo-brazzaville,https://immigrantinvest.com/passport-index/congo-brazzaville/,Middle East & Africa,false,false,false,false,false,false,false,green
+CH,Switzerland,switzerland,https://immigrantinvest.com/passport-index/switzerland/,Europe,false,true,false,false,false,false,false,red
+CI,Côte d’Ivoire,cote-divoire,https://immigrantinvest.com/passport-index/cote-divoire/,Middle East & Africa,false,false,false,false,false,false,false,green
+CL,Chile,chile,https://immigrantinvest.com/passport-index/chile/,Americas,false,false,false,false,false,false,false,blue
+CM,Cameroon,cameroon,https://immigrantinvest.com/passport-index/cameroon/,Middle East & Africa,false,false,false,false,false,false,false,green
+CN,China,china,https://immigrantinvest.com/passport-index/china/,Asia-Pacific,false,false,false,true,false,false,true,red
+CO,Colombia,colombia,https://immigrantinvest.com/passport-index/colombia/,Americas,false,false,false,false,false,false,false,red
+CR,Costa Rica,costa-rica,https://immigrantinvest.com/passport-index/costa-rica/,Americas,false,false,false,false,false,false,false,blue
+CU,Cuba,cuba,https://immigrantinvest.com/passport-index/cuba/,Caribbean,false,false,false,false,false,false,true,blue
+CV,Cape Verde,cape-verde,https://immigrantinvest.com/passport-index/cape-verde/,Middle East & Africa,false,false,false,false,false,false,false,blue
+CY,Cyprus,cyprus,https://immigrantinvest.com/passport-index/cyprus/,Europe,true,false,false,false,false,false,false,red
+CZ,Czechia,czechia,https://immigrantinvest.com/passport-index/czechia/,Europe,true,true,false,false,false,false,false,red
+DE,Germany,germany,https://immigrantinvest.com/passport-index/germany/,Europe,true,true,true,true,false,false,false,red
+DJ,Djibouti,djibouti,https://immigrantinvest.com/passport-index/djibouti/,Middle East & Africa,false,false,false,false,false,false,false,blue
+DK,Denmark,denmark,https://immigrantinvest.com/passport-index/denmark/,Europe,true,true,false,false,false,false,false,red
+DM,Dominica,dominica,https://immigrantinvest.com/passport-index/dominica/,Caribbean,false,false,false,false,false,true,false,black
+DO,Dominican Republic,dominican-republic,https://immigrantinvest.com/passport-index/dominican-republic/,Caribbean,false,false,false,false,false,false,false,blue
+DZ,Algeria,algeria,https://immigrantinvest.com/passport-index/algeria/,Middle East & Africa,false,false,false,false,false,false,false,green
+EC,Ecuador,ecuador,https://immigrantinvest.com/passport-index/ecuador/,Americas,false,false,false,false,false,false,false,red
+EE,Estonia,estonia,https://immigrantinvest.com/passport-index/estonia/,Europe,true,true,false,false,false,false,false,red
+EG,Egypt,egypt,https://immigrantinvest.com/passport-index/egypt/,Middle East & Africa,false,false,false,false,false,false,true,green
+ER,Eritrea,eritrea,https://immigrantinvest.com/passport-index/eritrea/,Middle East & Africa,false,false,false,false,false,false,false,blue
+ES,Spain,spain,https://immigrantinvest.com/passport-index/spain/,Europe,true,true,false,false,false,false,false,red
+ET,Ethiopia,ethiopia,https://immigrantinvest.com/passport-index/ethiopia/,Middle East & Africa,false,false,false,false,false,false,true,blue
+FI,Finland,finland,https://immigrantinvest.com/passport-index/finland/,Europe,true,true,false,false,false,false,false,red
+FJ,Fiji,fiji,https://immigrantinvest.com/passport-index/fiji/,Asia-Pacific,false,false,false,false,false,false,false,blue
+FM,Micronesia,micronesia,https://immigrantinvest.com/passport-index/micronesia/,Asia-Pacific,false,false,false,false,false,false,false,blue
+FR,France,france,https://immigrantinvest.com/passport-index/france/,Europe,true,true,true,true,false,false,false,red
+GA,Gabon,gabon,https://immigrantinvest.com/passport-index/gabon/,Middle East & Africa,false,false,false,false,false,false,false,green
+GB,United Kingdom,united-kingdom,https://immigrantinvest.com/passport-index/united-kingdom/,Europe,false,false,true,true,false,false,false,blue
+GD,Grenada,grenada,https://immigrantinvest.com/passport-index/grenada/,Caribbean,false,false,false,false,false,true,false,blue
+GE,Georgia,georgia,https://immigrantinvest.com/passport-index/georgia/,Central Asia & CIS,false,false,false,false,false,false,false,red
+GH,Ghana,ghana,https://immigrantinvest.com/passport-index/ghana/,Middle East & Africa,false,false,false,false,false,false,false,green
+GM,Gambia,gambia,https://immigrantinvest.com/passport-index/gambia/,Middle East & Africa,false,false,false,false,false,false,false,green
+GN,Guinea,guinea,https://immigrantinvest.com/passport-index/guinea/,Middle East & Africa,false,false,false,false,false,false,false,green
+GQ,Equatorial Guinea,equatorial-guinea,https://immigrantinvest.com/passport-index/equatorial-guinea/,Middle East & Africa,false,false,false,false,false,false,false,green
+GR,Greece,greece,https://immigrantinvest.com/passport-index/greece/,Europe,true,true,false,false,false,false,false,red
+GT,Guatemala,guatemala,https://immigrantinvest.com/passport-index/guatemala/,Americas,false,false,false,false,false,false,false,blue
+GW,Guinea-Bissau,guinea-bissau,https://immigrantinvest.com/passport-index/guinea-bissau/,Middle East & Africa,false,false,false,false,false,false,false,green
+GY,Guyana,guyana,https://immigrantinvest.com/passport-index/guyana/,Americas,false,false,false,false,false,true,false,blue
+HN,Honduras,honduras,https://immigrantinvest.com/passport-index/honduras/,Americas,false,false,false,false,false,false,false,blue
+HR,Croatia,croatia,https://immigrantinvest.com/passport-index/croatia/,Europe,true,true,false,false,false,false,false,blue
+HT,Haiti,haiti,https://immigrantinvest.com/passport-index/haiti/,Caribbean,false,false,false,false,false,true,false,blue
+HU,Hungary,hungary,https://immigrantinvest.com/passport-index/hungary/,Europe,true,true,false,false,false,false,false,red
+ID,Indonesia,indonesia,https://immigrantinvest.com/passport-index/indonesia/,Asia-Pacific,false,false,false,true,false,false,true,green
+IE,Ireland,ireland,https://immigrantinvest.com/passport-index/ireland/,Europe,true,false,false,false,false,false,false,red
+IL,Israel,israel,https://immigrantinvest.com/passport-index/israel/,Middle East & Africa,false,false,false,false,false,false,false,blue
+IN,India,india,https://immigrantinvest.com/passport-index/india/,Asia-Pacific,false,false,false,true,false,false,true,blue
+IQ,Iraq,iraq,https://immigrantinvest.com/passport-index/iraq/,Middle East & Africa,false,false,false,false,false,false,false,blue
+IR,Iran,iran,https://immigrantinvest.com/passport-index/iran/,Middle East & Africa,false,false,false,false,false,false,true,red
+IS,Iceland,iceland,https://immigrantinvest.com/passport-index/iceland/,Europe,false,true,false,false,false,false,false,blue
+IT,Italy,italy,https://immigrantinvest.com/passport-index/italy/,Europe,true,true,true,true,false,false,false,red
+JM,Jamaica,jamaica,https://immigrantinvest.com/passport-index/jamaica/,Caribbean,false,false,false,false,false,true,false,blue
+JO,Jordan,jordan,https://immigrantinvest.com/passport-index/jordan/,Middle East & Africa,false,false,false,false,false,false,false,blue
+JP,Japan,japan,https://immigrantinvest.com/passport-index/japan/,Asia-Pacific,false,false,true,true,false,false,false,red
+KE,Kenya,kenya,https://immigrantinvest.com/passport-index/kenya/,Middle East & Africa,false,false,false,false,false,false,false,blue
+KG,Kyrgyzstan,kyrgyzstan,https://immigrantinvest.com/passport-index/kyrgyzstan/,Central Asia & CIS,false,false,false,false,false,false,false,blue
+KH,Cambodia,cambodia,https://immigrantinvest.com/passport-index/cambodia/,Asia-Pacific,false,false,false,false,false,false,false,red
+KI,Kiribati,kiribati,https://immigrantinvest.com/passport-index/kiribati/,Asia-Pacific,false,false,false,false,false,false,false,blue
+KM,Comoros,comoros,https://immigrantinvest.com/passport-index/comoros/,Middle East & Africa,false,false,false,false,false,false,false,green
+KN,St. Kitts and Nevis,st-kitts-and-nevis,https://immigrantinvest.com/passport-index/st-kitts-and-nevis/,Caribbean,false,false,false,false,false,true,false,blue
+KP,North Korea,north-korea,https://immigrantinvest.com/passport-index/north-korea/,Asia-Pacific,false,false,false,false,false,false,false,blue
+KR,South Korea,south-korea,https://immigrantinvest.com/passport-index/south-korea/,Asia-Pacific,false,false,false,true,false,false,false,blue
+KW,Kuwait,kuwait,https://immigrantinvest.com/passport-index/kuwait/,Middle East & Africa,false,false,false,false,true,false,false,blue
+KZ,Kazakhstan,kazakhstan,https://immigrantinvest.com/passport-index/kazakhstan/,Central Asia & CIS,false,false,false,false,false,false,true,blue
+LA,Laos,laos,https://immigrantinvest.com/passport-index/laos/,Asia-Pacific,false,false,false,false,false,false,false,blue
+LB,Lebanon,lebanon,https://immigrantinvest.com/passport-index/lebanon/,Middle East & Africa,false,false,false,false,false,false,false,blue
+LC,St. Lucia,st-lucia,https://immigrantinvest.com/passport-index/st-lucia/,Caribbean,false,false,false,false,false,true,false,blue
+LI,Liechtenstein,liechtenstein,https://immigrantinvest.com/passport-index/liechtenstein/,Europe,false,true,false,false,false,false,false,blue
+LK,Sri Lanka,sri-lanka,https://immigrantinvest.com/passport-index/sri-lanka/,Asia-Pacific,false,false,false,false,false,false,false,blue
+LR,Liberia,liberia,https://immigrantinvest.com/passport-index/liberia/,Middle East & Africa,false,false,false,false,false,false,false,green
+LS,Lesotho,lesotho,https://immigrantinvest.com/passport-index/lesotho/,Middle East & Africa,false,false,false,false,false,false,false,green
+LT,Lithuania,lithuania,https://immigrantinvest.com/passport-index/lithuania/,Europe,true,true,false,false,false,false,false,red
+LU,Luxembourg,luxembourg,https://immigrantinvest.com/passport-index/luxembourg/,Europe,true,true,false,false,false,false,false,red
+LV,Latvia,latvia,https://immigrantinvest.com/passport-index/latvia/,Europe,true,true,false,false,false,false,false,red
+LY,Libya,libya,https://immigrantinvest.com/passport-index/libya/,Middle East & Africa,false,false,false,false,false,false,false,blue
+MA,Morocco,morocco,https://immigrantinvest.com/passport-index/morocco/,Middle East & Africa,false,false,false,false,false,false,false,green
+MC,Monaco,monaco,https://immigrantinvest.com/passport-index/monaco/,Europe,false,false,false,false,false,false,false,red
+MD,Moldova,moldova,https://immigrantinvest.com/passport-index/moldova/,Central Asia & CIS,false,false,false,false,false,false,false,red
+ME,Montenegro,montenegro,https://immigrantinvest.com/passport-index/montenegro/,Europe,false,false,false,false,false,false,false,red
+MG,Madagascar,madagascar,https://immigrantinvest.com/passport-index/madagascar/,Middle East & Africa,false,false,false,false,false,false,false,red
+MH,Marshall Islands,marshall-islands,https://immigrantinvest.com/passport-index/marshall-islands/,Asia-Pacific,false,false,false,false,false,false,false,blue
+MK,North Macedonia,north-macedonia,https://immigrantinvest.com/passport-index/north-macedonia/,Europe,false,false,false,false,false,false,false,red
+ML,Mali,mali,https://immigrantinvest.com/passport-index/mali/,Middle East & Africa,false,false,false,false,false,false,false,green
+MM,Myanmar,myanmar,https://immigrantinvest.com/passport-index/myanmar/,Asia-Pacific,false,false,false,false,false,false,false,red
+MN,Mongolia,mongolia,https://immigrantinvest.com/passport-index/mongolia/,Asia-Pacific,false,false,false,false,false,false,false,red
+MR,Mauritania,mauritania,https://immigrantinvest.com/passport-index/mauritania/,Middle East & Africa,false,false,false,false,false,false,false,green
+MT,Malta,malta,https://immigrantinvest.com/passport-index/malta/,Europe,true,true,false,false,false,false,false,red
+MU,Mauritius,mauritius,https://immigrantinvest.com/passport-index/mauritius/,Middle East & Africa,false,false,false,false,false,false,false,blue
+MV,Maldives,maldives,https://immigrantinvest.com/passport-index/maldives/,Asia-Pacific,false,false,false,false,false,false,false,red
+MW,Malawi,malawi,https://immigrantinvest.com/passport-index/malawi/,Middle East & Africa,false,false,false,false,false,false,false,black
+MX,Mexico,mexico,https://immigrantinvest.com/passport-index/mexico/,Americas,false,false,false,true,false,false,false,green
+MY,Malaysia,malaysia,https://immigrantinvest.com/passport-index/malaysia/,Asia-Pacific,false,false,false,false,false,false,true,red
+MZ,Mozambique,mozambique,https://immigrantinvest.com/passport-index/mozambique/,Middle East & Africa,false,false,false,false,false,false,false,blue
+NA,Namibia,namibia,https://immigrantinvest.com/passport-index/namibia/,Middle East & Africa,false,false,false,false,false,false,false,green
+NE,Niger,niger,https://immigrantinvest.com/passport-index/niger/,Middle East & Africa,false,false,false,false,false,false,false,green
+NG,Nigeria,nigeria,https://immigrantinvest.com/passport-index/nigeria/,Middle East & Africa,false,false,false,false,false,false,true,green
+NI,Nicaragua,nicaragua,https://immigrantinvest.com/passport-index/nicaragua/,Americas,false,false,false,false,false,false,false,blue
+NL,Netherlands,netherlands,https://immigrantinvest.com/passport-index/netherlands/,Europe,true,true,false,false,false,false,false,red
+NO,Norway,norway,https://immigrantinvest.com/passport-index/norway/,Europe,false,true,false,false,false,false,false,red
+NP,Nepal,nepal,https://immigrantinvest.com/passport-index/nepal/,Asia-Pacific,false,false,false,false,false,false,false,red
+NR,Nauru,nauru,https://immigrantinvest.com/passport-index/nauru/,Asia-Pacific,false,false,false,false,false,false,false,blue
+NZ,New Zealand,new-zealand,https://immigrantinvest.com/passport-index/new-zealand/,Asia-Pacific,false,false,false,false,false,false,false,black
+OM,Oman,oman,https://immigrantinvest.com/passport-index/oman/,Middle East & Africa,false,false,false,false,true,false,false,red
+PA,Panama,panama,https://immigrantinvest.com/passport-index/panama/,Americas,false,false,false,false,false,false,false,blue
+PE,Peru,peru,https://immigrantinvest.com/passport-index/peru/,Americas,false,false,false,false,false,false,false,red
+PG,Papua New Guinea,papua-new-guinea,https://immigrantinvest.com/passport-index/papua-new-guinea/,Asia-Pacific,false,false,false,false,false,false,false,blue
+PH,Philippines,philippines,https://immigrantinvest.com/passport-index/philippines/,Asia-Pacific,false,false,false,false,false,false,false,red
+PK,Pakistan,pakistan,https://immigrantinvest.com/passport-index/pakistan/,Asia-Pacific,false,false,false,false,false,false,false,green
+PL,Poland,poland,https://immigrantinvest.com/passport-index/poland/,Europe,true,true,false,false,false,false,false,red
+PT,Portugal,portugal,https://immigrantinvest.com/passport-index/portugal/,Europe,true,true,false,false,false,false,false,red
+PW,Palau,palau,https://immigrantinvest.com/passport-index/palau/,Asia-Pacific,false,false,false,false,false,false,false,blue
+PY,Paraguay,paraguay,https://immigrantinvest.com/passport-index/paraguay/,Americas,false,false,false,false,false,false,false,blue
+QA,Qatar,qatar,https://immigrantinvest.com/passport-index/qatar/,Middle East & Africa,false,false,false,false,true,false,false,red
+RO,Romania,romania,https://immigrantinvest.com/passport-index/romania/,Europe,true,true,false,false,false,false,false,red
+RS,Serbia,serbia,https://immigrantinvest.com/passport-index/serbia/,Europe,false,false,false,false,false,false,false,red
+RU,Russia,russia,https://immigrantinvest.com/passport-index/russia/,Central Asia & CIS,false,false,false,true,false,false,true,red
+RW,Rwanda,rwanda,https://immigrantinvest.com/passport-index/rwanda/,Middle East & Africa,false,false,false,false,false,false,false,blue
+SA,Saudi Arabia,saudi-arabia,https://immigrantinvest.com/passport-index/saudi-arabia/,Middle East & Africa,false,false,false,true,true,false,true,green
+SB,Solomon Islands,solomon-islands,https://immigrantinvest.com/passport-index/solomon-islands/,Asia-Pacific,false,false,false,false,false,false,false,green
+SC,Seychelles,seychelles,https://immigrantinvest.com/passport-index/seychelles/,Middle East & Africa,false,false,false,false,false,false,false,red
+SD,Sudan,sudan,https://immigrantinvest.com/passport-index/sudan/,Middle East & Africa,false,false,false,false,false,false,false,blue
+SE,Sweden,sweden,https://immigrantinvest.com/passport-index/sweden/,Europe,true,true,false,false,false,false,false,red
+SG,Singapore,singapore,https://immigrantinvest.com/passport-index/singapore/,Asia-Pacific,false,false,false,false,false,false,false,red
+SI,Slovenia,slovenia,https://immigrantinvest.com/passport-index/slovenia/,Europe,true,true,false,false,false,false,false,red
+SK,Slovakia,slovakia,https://immigrantinvest.com/passport-index/slovakia/,Europe,true,true,false,false,false,false,false,red
+SL,Sierra Leone,sierra-leone,https://immigrantinvest.com/passport-index/sierra-leone/,Middle East & Africa,false,false,false,false,false,false,false,green
+SM,San Marino,san-marino,https://immigrantinvest.com/passport-index/san-marino/,Europe,false,false,false,false,false,false,false,blue
+SN,Senegal,senegal,https://immigrantinvest.com/passport-index/senegal/,Middle East & Africa,false,false,false,false,false,false,false,red
+SO,Somalia,somalia,https://immigrantinvest.com/passport-index/somalia/,Middle East & Africa,false,false,false,false,false,false,false,blue
+SR,Suriname,suriname,https://immigrantinvest.com/passport-index/suriname/,Americas,false,false,false,false,false,true,false,blue
+SS,South Sudan,south-sudan,https://immigrantinvest.com/passport-index/south-sudan/,Middle East & Africa,false,false,false,false,false,false,false,blue
+ST,São Tomé and Príncipe,sao-tome-and-principe,https://immigrantinvest.com/passport-index/sao-tome-and-principe/,Middle East & Africa,false,false,false,false,false,false,false,blue
+SV,El Salvador,el-salvador,https://immigrantinvest.com/passport-index/el-salvador/,Americas,false,false,false,false,false,false,false,blue
+SY,Syria,syria,https://immigrantinvest.com/passport-index/syria/,Middle East & Africa,false,false,false,false,false,false,false,blue
+SZ,Eswatini,eswatini,https://immigrantinvest.com/passport-index/eswatini/,Middle East & Africa,false,false,false,false,false,false,false,blue
+TD,Chad,chad,https://immigrantinvest.com/passport-index/chad/,Middle East & Africa,false,false,false,false,false,false,false,green
+TG,Togo,togo,https://immigrantinvest.com/passport-index/togo/,Middle East & Africa,false,false,false,false,false,false,false,green
+TH,Thailand,thailand,https://immigrantinvest.com/passport-index/thailand/,Asia-Pacific,false,false,false,false,false,false,true,red
+TJ,Tajikistan,tajikistan,https://immigrantinvest.com/passport-index/tajikistan/,Central Asia & CIS,false,false,false,false,false,false,false,black
+TL,Timor-Leste,timor-leste,https://immigrantinvest.com/passport-index/timor-leste/,Asia-Pacific,false,false,false,false,false,false,false,red
+TM,Turkmenistan,turkmenistan,https://immigrantinvest.com/passport-index/turkmenistan/,Central Asia & CIS,false,false,false,false,false,false,false,green
+TN,Tunisia,tunisia,https://immigrantinvest.com/passport-index/tunisia/,Middle East & Africa,false,false,false,false,false,false,false,green
+TO,Tonga,tonga,https://immigrantinvest.com/passport-index/tonga/,Asia-Pacific,false,false,false,false,false,false,false,green
+TR,Türkiye,turkey,https://immigrantinvest.com/passport-index/turkey/,Europe,false,false,false,true,false,false,false,red
+TT,Trinidad and Tobago,trinidad-and-tobago,https://immigrantinvest.com/passport-index/trinidad-and-tobago/,Caribbean,false,false,false,false,false,true,false,blue
+TV,Tuvalu,tuvalu,https://immigrantinvest.com/passport-index/tuvalu/,Asia-Pacific,false,false,false,false,false,false,false,blue
+TZ,Tanzania,tanzania,https://immigrantinvest.com/passport-index/tanzania/,Middle East & Africa,false,false,false,false,false,false,false,blue
+UA,Ukraine,ukraine,https://immigrantinvest.com/passport-index/ukraine/,Central Asia & CIS,false,false,false,false,false,false,false,blue
+UG,Uganda,uganda,https://immigrantinvest.com/passport-index/uganda/,Middle East & Africa,false,false,false,false,false,false,true,blue
+US,United States,united-states,https://immigrantinvest.com/passport-index/united-states/,Americas,false,false,true,true,false,false,false,blue
+UY,Uruguay,uruguay,https://immigrantinvest.com/passport-index/uruguay/,Americas,false,false,false,false,false,false,false,blue
+UZ,Uzbekistan,uzbekistan,https://immigrantinvest.com/passport-index/uzbekistan/,Central Asia & CIS,false,false,false,false,false,false,true,red
+VC,St. Vincent and Grenadines,st-vincent-and-grenadines,https://immigrantinvest.com/passport-index/st-vincent-and-grenadines/,Caribbean,false,false,false,false,false,true,false,blue
+VE,Venezuela,venezuela,https://immigrantinvest.com/passport-index/venezuela/,Americas,false,false,false,false,false,false,false,blue
+VN,Vietnam,vietnam,https://immigrantinvest.com/passport-index/vietnam/,Asia-Pacific,false,false,false,false,false,false,true,blue
+VU,Vanuatu,vanuatu,https://immigrantinvest.com/passport-index/vanuatu/,Asia-Pacific,false,false,false,false,false,false,false,green
+WS,Samoa,samoa,https://immigrantinvest.com/passport-index/samoa/,Asia-Pacific,false,false,false,false,false,false,false,blue
+YE,Yemen,yemen,https://immigrantinvest.com/passport-index/yemen/,Middle East & Africa,false,false,false,false,false,false,false,blue
+ZA,South Africa,south-africa,https://immigrantinvest.com/passport-index/south-africa/,Middle East & Africa,false,false,false,true,false,false,true,green
+ZM,Zambia,zambia,https://immigrantinvest.com/passport-index/zambia/,Middle East & Africa,false,false,false,false,false,false,false,green
+ZW,Zimbabwe,zimbabwe,https://immigrantinvest.com/passport-index/zimbabwe/,Middle East & Africa,false,false,false,false,false,false,false,green

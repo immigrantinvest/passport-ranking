@@ -1,0 +1,4 @@
+# Raw datasource exports: the build input, not published.
+raw/
+.DS_Store
+__pycache__/
