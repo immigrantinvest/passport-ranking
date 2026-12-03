@@ -34,3 +34,16 @@ references:
     authors:
       - name: "Immigrant Invest Research"
     url: "https://immigrantinvest.com/passport-index/methodology/"
+preferred-citation:
+  type: dataset
+  title: "Passport Ranking by Immigrant Invest 2026"
+  authors:
+    - name: "Immigrant Invest Research"
+  publisher:
+    name: "Immigrant Invest"
+  year: 2026
+  version: "2026.1"
+  doi: 10.5281/zenodo.24782079
+  url: "https://immigrantinvest.com/passport-index/"
+  license: CC-BY-4.0
+  notes: "Methodology version 2.0, data revision 2026.1"
