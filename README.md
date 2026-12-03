@@ -8,6 +8,7 @@
 [![Methodology v2.0](https://img.shields.io/badge/methodology-v2.0-blue.svg)](https://immigrantinvest.com/passport-index/methodology/)
 [![Editions 2024-2026](https://img.shields.io/badge/editions-2024%E2%80%932026-green.svg)](#files)
 [![Frictionless Data](https://img.shields.io/badge/data%20package-frictionless-orange.svg)](datapackage.json)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24782079.svg)](https://doi.org/10.5281/zenodo.24782079)
 
 The **[Passport Ranking by Immigrant Invest](https://immigrantinvest.com/passport-index/)** is a passport index that ranks the ordinary passports of **193 countries**. Most passport rankings count visa-free destinations and stop there. This one also weighs what citizenship gives you once you are not travelling: how well your assets are protected, whether the country works as a Plan B in a crisis, and the quality of life at home.
 
@@ -151,7 +152,7 @@ The visa data is published as counts and hub flags only. The underlying destinat
 
 ## How to cite
 
-> Immigrant Invest Research. (2026). *Passport Ranking by Immigrant Invest 2026* (Methodology Version 2.0) [Data set]. Immigrant Invest. https://immigrantinvest.com/passport-index/
+> Immigrant Invest Research. (2026). *Passport Ranking by Immigrant Invest 2026* (Methodology Version 2.0) [Data set]. Immigrant Invest. https://doi.org/10.5281/zenodo.24782079
 
 ```bibtex
 @misc{immigrantinvest2026passport,
@@ -161,11 +162,12 @@ The visa data is published as counts and hub flags only. The underlying destinat
   year         = {2026},
   note         = {Methodology version 2.0, data revision 2026.1},
   howpublished = {\url{https://github.com/immigrantinvest/passport-ranking}},
-  url          = {https://immigrantinvest.com/passport-index/}
+  url          = {https://immigrantinvest.com/passport-index/},
+  doi          = {10.5281/zenodo.24782079}
 }
 ```
 
-GitHub's **Cite this repository** button reads the same reference from [`CITATION.cff`](CITATION.cff). When you quote a number, name the edition and the index it comes from, for example "Passport Index 2026, Travel Freedom".
+GitHub's **Cite this repository** button reads the same reference from [`CITATION.cff`](CITATION.cff). Every release is archived on [Zenodo](https://doi.org/10.5281/zenodo.24782079); the DOI above always resolves to the latest version, and each release also has its own version DOI. When you quote a number, name the edition and the index it comes from, for example "Passport Index 2026, Travel Freedom".
 
 ## Licence
 
