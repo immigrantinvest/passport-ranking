@@ -152,7 +152,7 @@ The visa data is published as counts and hub flags only. The underlying destinat
 
 ## How to cite
 
-> Immigrant Invest Research. (2026). *Passport Ranking by Immigrant Invest 2026* (Methodology Version 2.0) [Data set]. Immigrant Invest. https://doi.org/10.5281/zenodo.24782079
+> Immigrant Invest Research. (2026). *Passport Ranking by Immigrant Invest 2026* (Methodology Version 2.0) [Data set]. Immigrant Invest. https://doi.org/10.5281/zenodo.24782079. Available at https://immigrantinvest.com/passport-index/
 
 ```bibtex
 @misc{immigrantinvest2026passport,
@@ -166,6 +166,8 @@ The visa data is published as counts and hub flags only. The underlying destinat
   doi          = {10.5281/zenodo.24782079}
 }
 ```
+
+Please keep the link to [immigrantinvest.com/passport-index](https://immigrantinvest.com/passport-index/) in articles and posts that use the data: readers can check the current ranking and the methodology there.
 
 GitHub's **Cite this repository** button reads the same reference from [`CITATION.cff`](CITATION.cff). Every release is archived on [Zenodo](https://doi.org/10.5281/zenodo.24782079); the DOI above always resolves to the latest version, and each release also has its own version DOI. When you quote a number, name the edition and the index it comes from, for example "Passport Index 2026, Travel Freedom".
 
