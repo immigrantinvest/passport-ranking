@@ -1,0 +1,580 @@
+edition,iso2,country,profile_url,passport_index_score,passport_index_rank,passport_index_rank_change,passport_index_weight_applied,passport_index_components_used,passport_index_unscored_reason,travel_freedom_score,travel_freedom_rank,travel_freedom_rank_change,asset_protection_score,asset_protection_rank,asset_protection_rank_change,plan_b_score,plan_b_rank,plan_b_rank_change,quality_of_life_score,quality_of_life_rank,quality_of_life_rank_change
+2026,LI,Liechtenstein,https://immigrantinvest.com/passport-index/liechtenstein/,89.55,1,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,97.62,1,0,80.89,1,0,85.58,2,0,99.6,1,0
+2026,LU,Luxembourg,https://immigrantinvest.com/passport-index/luxembourg/,86.42,2,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.71,4,3,77.14,8,3,84.86,3,0,93.02,4,0
+2026,AD,Andorra,https://immigrantinvest.com/passport-index/andorra/,86.2,3,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,95.04,2,2,79.79,3,0,76.53,18,-1,97.09,2,0
+2026,NZ,New Zealand,https://immigrantinvest.com/passport-index/new-zealand/,86.01,4,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.87,3,-1,77.73,5,-1,85.96,1,0,84.11,15,-2
+2026,CH,Switzerland,https://immigrantinvest.com/passport-index/switzerland/,85.45,5,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.05,8,-2,76.88,9,-1,83.05,6,0,90.16,5,0
+2026,NO,Norway,https://immigrantinvest.com/passport-index/norway/,85.27,6,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.68,9,2,76.79,10,0,83.13,5,0,89.79,6,0
+2026,SM,San Marino,https://immigrantinvest.com/passport-index/san-marino/,84.05,7,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.3,11,-1,71.54,27,-2,83.66,4,0,96.25,3,0
+2026,FI,Finland,https://immigrantinvest.com/passport-index/finland/,83.05,8,5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.21,12,1,73.42,21,-1,81.02,7,4,85.29,12,7
+2026,SG,Singapore,https://immigrantinvest.com/passport-index/singapore/,82.74,9,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.65,5,4,80.14,2,0,63.82,48,-1,88,8,0
+2026,IE,Ireland,https://immigrantinvest.com/passport-index/ireland/,82.45,10,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.91,17,-3,75.15,13,1,78.81,12,-3,85.68,10,-1
+2026,EE,Estonia,https://immigrantinvest.com/passport-index/estonia/,82.32,11,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.15,16,2,77.18,7,-2,75.78,20,1,82.46,22,1
+2026,AU,Australia,https://immigrantinvest.com/passport-index/australia/,82.09,12,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.6,14,1,73.76,19,-3,79.21,10,2,83.72,19,-1
+2026,SE,Sweden,https://immigrantinvest.com/passport-index/sweden/,82.03,13,6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.53,15,13,73.16,22,0,79.73,9,-2,84.44,14,1
+2026,MC,Monaco,https://immigrantinvest.com/passport-index/monaco/,81.94,14,-5,0.9,travel_freedom+asset_protection+plan_b,,93.45,10,-5,77.45,6,3,69.64,34,-4,,,
+2026,NL,Netherlands,https://immigrantinvest.com/passport-index/netherlands/,81.88,15,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.31,18,-2,74.61,16,-1,78.73,13,-5,84.07,16,4
+2026,IS,Iceland,https://immigrantinvest.com/passport-index/iceland/,81.47,16,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.46,6,2,68.31,32,1,78.4,14,1,88.16,7,0
+2026,DK,Denmark,https://immigrantinvest.com/passport-index/denmark/,81.04,17,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,92.65,13,-1,69.23,31,-2,79.16,11,-1,85.46,11,1
+2026,JP,Japan,https://immigrantinvest.com/passport-index/japan/,80.82,18,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.44,7,-4,67.14,40,-2,77.72,15,-1,87.17,9,1
+2026,CA,Canada,https://immigrantinvest.com/passport-index/canada/,80.7,19,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.43,21,15,74.87,14,-1,76.15,19,1,79.6,27,1
+2026,GB,United Kingdom,https://immigrantinvest.com/passport-index/united-kingdom/,80.36,20,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,87.25,28,14,75.68,11,1,76.63,17,2,80.06,26,4
+2026,CZ,Czechia,https://immigrantinvest.com/passport-index/czechia/,80.2,21,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.46,29,-2,74.16,18,1,77.53,16,0,84.72,13,3
+2026,DE,Germany,https://immigrantinvest.com/passport-index/germany/,78.6,22,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,87.55,27,-7,72.92,24,0,72.8,27,-9,78.79,31,-9
+2026,LT,Lithuania,https://immigrantinvest.com/passport-index/lithuania/,78.43,23,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.46,29,0,71.83,26,1,75.03,21,3,80.2,25,0
+2026,AT,Austria,https://immigrantinvest.com/passport-index/austria/,78.02,24,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.31,18,-1,67.22,39,-2,73.25,25,-2,82.32,23,-2
+2026,LV,Latvia,https://immigrantinvest.com/passport-index/latvia/,76.76,25,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.66,20,2,67.36,36,-5,71.28,30,5,75.49,39,3
+2026,BE,Belgium,https://immigrantinvest.com/passport-index/belgium/,76.46,26,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.24,31,-5,69.34,30,0,71.68,29,-2,76.75,35,-3
+2026,PT,Portugal,https://immigrantinvest.com/passport-index/portugal/,76.42,27,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.17,26,-5,65.08,45,0,74.3,22,0,79.26,29,0
+2026,BN,Brunei,https://immigrantinvest.com/passport-index/brunei/,76.18,28,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.09,23,1,74.37,17,-10,53.3,69,-6,83.13,20,-6
+2026,KR,South Korea,https://immigrantinvest.com/passport-index/south-korea/,76.16,29,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.99,24,-5,67.51,34,1,67.18,38,-6,79.47,28,-1
+2026,SI,Slovenia,https://immigrantinvest.com/passport-index/slovenia/,75.59,30,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.1,22,3,62.11,59,-5,71.87,28,8,82.96,21,3
+2026,ES,Spain,https://immigrantinvest.com/passport-index/spain/,74.95,31,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.3,35,-4,67.27,38,-4,71.11,31,2,76.78,34,5
+2026,MT,Malta,https://immigrantinvest.com/passport-index/malta/,74.88,32,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.26,25,-2,62.54,55,-4,68.55,36,-7,83.92,17,-6
+2026,FR,France,https://immigrantinvest.com/passport-index/france/,74.87,33,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.22,42,-7,71.23,29,-3,68.57,35,-4,74.48,42,1
+2026,UY,Uruguay,https://immigrantinvest.com/passport-index/uruguay/,74.64,34,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,79.38,44,9,66.19,42,-2,80.35,8,5,76.2,37,4
+2026,IT,Italy,https://immigrantinvest.com/passport-index/italy/,73.75,35,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.34,37,-7,64.45,49,-2,70.76,32,-6,78.7,32,-1
+2026,PL,Poland,https://immigrantinvest.com/passport-index/poland/,72.9,36,6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,85.17,32,7,64.05,52,5,64.46,46,11,77.77,33,4
+2026,US,United States,https://immigrantinvest.com/passport-index/united-states/,72.17,37,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.84,47,-3,73.56,20,-3,62.73,54,-8,73.3,46,4
+2026,QA,Qatar,https://immigrantinvest.com/passport-index/qatar/,72.04,38,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.68,48,-2,78.05,4,2,49.25,81,-4,83.9,18,-1
+2026,AG,Antigua and Barbuda,https://immigrantinvest.com/passport-index/antigua-and-barbuda/,71.74,39,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.09,50,-2,71.34,28,4,64.77,42,8,75.37,41,-6
+2026,BB,Barbados,https://immigrantinvest.com/passport-index/barbados/,71.61,40,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,78.91,45,-2,62.56,54,1,74,24,1,72.94,48,-3
+2026,CL,Chile,https://immigrantinvest.com/passport-index/chile/,71.28,41,10,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.33,41,4,64.68,47,3,64.71,43,5,68.84,59,4
+2026,MH,Marshall Islands,https://immigrantinvest.com/passport-index/marshall-islands/,70.97,42,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.64,39,2,59.92,65,4,73.19,26,8,64.34,69,16
+2026,SK,Slovakia,https://immigrantinvest.com/passport-index/slovakia/,70.88,43,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.43,33,-1,59.27,67,-15,64.62,44,0,76.66,36,2
+2026,HR,Croatia,https://immigrantinvest.com/passport-index/croatia/,70.32,44,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.33,34,-2,59.11,68,7,62.82,52,7,75.49,39,-3
+2026,CR,Costa Rica,https://immigrantinvest.com/passport-index/costa-rica/,70.2,45,5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,70.64,58,1,65.03,46,12,74.08,23,5,78.94,30,3
+2026,PW,Palau,https://immigrantinvest.com/passport-index/palau/,69.79,46,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.11,38,-1,60.88,61,2,62.26,56,-4,69.42,56,-7
+2026,AE,United Arab Emirates,https://immigrantinvest.com/passport-index/united-arab-emirates/,69.03,47,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,73.4,53,-2,74.85,15,3,45.19,93,-1,81.01,24,2
+2026,CY,Cyprus,https://immigrantinvest.com/passport-index/cyprus/,68.98,48,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.22,57,-2,66.3,41,1,64.55,45,-3,75.84,38,6
+2026,GR,Greece,https://immigrantinvest.com/passport-index/greece/,68.72,49,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,80.22,43,-3,58.95,69,-4,62.91,51,-10,74.25,43,-3
+2026,BS,Bahamas,https://immigrantinvest.com/passport-index/bahamas/,68.65,50,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.64,56,-4,64.38,50,-2,66.43,40,-1,74.1,44,-10
+2026,HU,Hungary,https://immigrantinvest.com/passport-index/hungary/,68.47,51,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.37,40,-2,62.32,56,-3,52.4,72,-6,73.44,45,1
+2026,WS,Samoa,https://immigrantinvest.com/passport-index/samoa/,68.46,52,11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,77.65,46,11,60.14,64,30,70.7,33,7,60.9,79,-2
+2026,MU,Mauritius,https://immigrantinvest.com/passport-index/mauritius/,68.26,53,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.68,55,1,67.34,37,-1,61.94,57,1,68.66,60,2
+2026,SC,Seychelles,https://immigrantinvest.com/passport-index/seychelles/,67.88,54,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.92,54,0,64.31,51,16,62.74,53,7,73,47,6
+2026,KN,St. Kitts and Nevis,https://immigrantinvest.com/passport-index/st-kitts-and-nevis/,66.62,55,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.24,64,3,68.28,33,6,60.93,59,-3,70,54,-7
+2026,GD,Grenada,https://immigrantinvest.com/passport-index/grenada/,65.8,56,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,74.62,51,-2,57.86,75,1,63.34,49,2,67.59,63,-6
+2026,RO,Romania,https://immigrantinvest.com/passport-index/romania/,65.23,57,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,69.25,61,-3,65.48,43,0,55.1,68,-13,70.5,52,-4
+2026,VC,St. Vincent and Grenadines,https://immigrantinvest.com/passport-index/st-vincent-and-grenadines/,65.12,58,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.5,63,-1,61.01,60,2,66.95,39,-2,67.52,64,-6
+2026,MY,Malaysia,https://immigrantinvest.com/passport-index/malaysia/,64.38,59,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,69.75,59,2,65.12,44,5,52.81,71,1,66.12,67,1
+2026,DM,Dominica,https://immigrantinvest.com/passport-index/dominica/,63.67,60,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,65.19,67,1,57.73,76,-8,68.02,37,1,70.38,53,2
+2026,IL,Israel,https://immigrantinvest.com/passport-index/israel/,63.22,61,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.07,65,1,67.38,35,6,49.96,79,-5,61.74,78,5
+2026,TO,Tonga,https://immigrantinvest.com/passport-index/tonga/,63.08,62,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.61,49,-2,51.52,97,-5,63.04,50,-1,59.81,83,1
+2026,OM,Oman,https://immigrantinvest.com/passport-index/oman/,62.86,63,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,57.5,72,10,75.17,12,9,45.93,90,-3,72.38,49,2
+2026,LC,St. Lucia,https://immigrantinvest.com/passport-index/st-lucia/,60.12,64,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,58.15,70,-5,57.04,78,-6,64.16,47,-4,69.74,55,-3
+2026,BG,Bulgaria,https://immigrantinvest.com/passport-index/bulgaria/,60.09,65,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,66.54,66,-3,58.53,72,-1,46.95,88,-7,69.22,57,4
+2026,ME,Montenegro,https://immigrantinvest.com/passport-index/montenegro/,57.64,66,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,55.81,75,-2,59.52,66,-10,53.19,70,-6,66.35,66,1
+2026,SA,Saudi Arabia,https://immigrantinvest.com/passport-index/saudi-arabia/,57.13,67,9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.96,78,16,72.54,25,3,32.14,126,6,67.78,62,4
+2026,BT,Bhutan,https://immigrantinvest.com/passport-index/bhutan/,56.94,68,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.45,84,3,57.22,77,-3,62.3,55,-1,71.48,51,9
+2026,MK,North Macedonia,https://immigrantinvest.com/passport-index/north-macedonia/,56.89,69,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,53.02,76,3,62.18,58,2,51.22,76,0,63.3,72,2
+2026,KW,Kuwait,https://immigrantinvest.com/passport-index/kuwait/,56.77,70,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,56.1,73,12,63.52,53,-9,38.64,109,-8,71.76,50,4
+2026,AR,Argentina,https://immigrantinvest.com/passport-index/argentina/,56.05,71,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,63.21,68,3,49.86,103,0,51.28,75,-8,62.18,76,3
+2026,BW,Botswana,https://immigrantinvest.com/passport-index/botswana/,55.24,72,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,45.17,94,-19,58.46,73,12,60.7,60,5,68.32,61,4
+2026,BH,Bahrain,https://immigrantinvest.com/passport-index/bahrain/,55.19,73,8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.54,83,17,72.94,23,0,30.08,132,2,63.07,74,4
+2026,NR,Nauru,https://immigrantinvest.com/passport-index/nauru/,55.11,74,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.43,92,-20,55.12,80,0,65.94,41,4,63.82,70,2
+2026,AL,Albania,https://immigrantinvest.com/passport-index/albania/,54.32,75,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,51.26,80,1,58.59,71,-1,47.82,84,-1,63.1,73,-2
+2026,FJ,Fiji,https://immigrantinvest.com/passport-index/fiji/,53.8,76,19,1,travel_freedom+asset_protection+plan_b+quality_of_life,,51.18,81,2,53.87,89,32,56.5,63,19,57.36,89,1
+2026,SB,Solomon Islands,https://immigrantinvest.com/passport-index/solomon-islands/,53.04,77,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,68.44,62,2,39.14,144,-2,56.19,64,11,41.53,134,-2
+2026,BR,Brazil,https://immigrantinvest.com/passport-index/brazil/,52.9,78,6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,58.53,69,11,50.17,102,-6,46.95,88,1,54.59,95,2
+2026,BZ,Belize,https://immigrantinvest.com/passport-index/belize/,52.89,79,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.28,86,0,51.32,98,,58.3,61,,60.18,80,0
+2026,PY,Paraguay,https://immigrantinvest.com/passport-index/paraguay/,52.79,80,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,53,77,0,56.38,79,-1,45.23,92,-1,54.57,96,2
+2026,CV,Cape Verde,https://immigrantinvest.com/passport-index/cape-verde/,52.38,81,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,43.28,97,1,54.48,86,-5,61.65,58,-5,58.28,86,3
+2026,RS,Serbia,https://immigrantinvest.com/passport-index/serbia/,52.3,82,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,51.15,82,-8,58.9,70,-4,38.88,107,-13,60.03,82,-12
+2026,GE,Georgia,https://immigrantinvest.com/passport-index/georgia/,52.27,83,-15,1,travel_freedom+asset_protection+plan_b+quality_of_life,,48.44,87,-9,64.62,48,-2,37.3,113,-26,52.34,104,-16
+2026,PA,Panama,https://immigrantinvest.com/passport-index/panama/,52.16,84,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,57.52,71,-1,44.77,119,-9,47.22,85,-1,69.14,58,-2
+2026,DO,Dominican Republic,https://immigrantinvest.com/passport-index/dominican-republic/,51.91,85,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,39.02,104,4,58.36,74,3,57.33,62,0,63.62,71,-2
+2026,TT,Trinidad and Tobago,https://immigrantinvest.com/passport-index/trinidad-and-tobago/,51.87,86,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,48.41,88,-19,49.74,105,21,55.11,67,18,64.95,68,-4
+2026,PE,Peru,https://immigrantinvest.com/passport-index/peru/,51.73,87,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,55.97,74,10,53.93,87,-5,41.27,97,0,50.15,110,4
+2026,MD,Moldova,https://immigrantinvest.com/passport-index/moldova/,50.58,88,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.68,99,-2,60.77,62,2,47.2,87,-8,49.33,115,-5
+2026,GY,Guyana,https://immigrantinvest.com/passport-index/guyana/,50.07,89,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,45.79,93,0,49.59,106,2,50.01,78,-5,66.81,65,-6
+2026,NA,Namibia,https://immigrantinvest.com/passport-index/namibia/,50.07,89,7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,41.4,100,2,54.66,84,17,55.13,66,4,54.25,97,7
+2026,JM,Jamaica,https://immigrantinvest.com/passport-index/jamaica/,49.95,91,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,40.81,101,0,53.83,90,-6,56.15,65,-4,55.98,92,0
+2026,MV,Maldives,https://immigrantinvest.com/passport-index/maldives/,49.91,92,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.72,79,-3,52.28,95,,37.06,114,,57.52,88,-6
+2026,GT,Guatemala,https://immigrantinvest.com/passport-index/guatemala/,49.73,93,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.35,85,3,54.68,83,3,42.3,94,10,48.59,117,4
+2026,VU,Vanuatu,https://immigrantinvest.com/passport-index/vanuatu/,49.6,94,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.92,90,1,50.71,100,-1,52.18,73,-5,49.89,113,-7
+2026,AM,Armenia,https://immigrantinvest.com/passport-index/armenia/,48.49,95,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,35.4,116,-3,62.2,57,4,45.52,91,-5,52.22,105,-3
+2026,KZ,Kazakhstan,https://immigrantinvest.com/passport-index/kazakhstan/,48.29,96,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.85,107,2,60.63,63,-4,39.06,106,7,60.11,81,0
+2026,MN,Mongolia,https://immigrantinvest.com/passport-index/mongolia/,48.11,97,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,38.84,105,0,53.18,93,-2,50.25,77,-6,58.56,85,1
+2026,BA,Bosnia and Herzegovina,https://immigrantinvest.com/passport-index/bosnia-and-herzegovina/,46.83,98,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,47.49,89,0,50.38,101,-14,34.76,120,-9,56.21,91,0
+2026,TL,Timor-Leste,https://immigrantinvest.com/passport-index/timor-leste/,46.1,99,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.97,98,1,46.01,114,-5,52.11,74,-5,45.34,125,1
+2026,UA,Ukraine,https://immigrantinvest.com/passport-index/ukraine/,45.74,100,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,40.2,102,1,51.77,96,-1,41.17,99,10,53.14,100,12
+2026,SV,El Salvador,https://immigrantinvest.com/passport-index/el-salvador/,45.42,101,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,43.81,96,0,48.61,109,-5,40.39,102,1,49.93,112,-1
+2026,GH,Ghana,https://immigrantinvest.com/passport-index/ghana/,44.67,102,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.3,111,3,50.92,99,-2,49.59,80,0,42.3,131,4
+2026,MX,Mexico,https://immigrantinvest.com/passport-index/mexico/,44.67,102,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.85,91,-1,44.67,120,-6,36.83,115,0,52.75,102,6
+2026,SR,Suriname,https://immigrantinvest.com/passport-index/suriname/,44.41,104,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,44.35,95,0,37.91,147,-3,47.22,85,5,61.78,77,-2
+2026,TH,Thailand,https://immigrantinvest.com/passport-index/thailand/,44.14,105,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,38.11,106,0,53.28,92,-4,34.28,122,-4,52.99,101,-2
+2026,CO,Colombia,https://immigrantinvest.com/passport-index/colombia/,43.74,106,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.68,108,-4,49.77,104,-6,39.99,103,-1,51.31,107,0
+2026,UZ,Uzbekistan,https://immigrantinvest.com/passport-index/uzbekistan/,43.74,106,5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,35.98,114,21,53.91,88,1,36.8,116,1,49.2,116,2
+2026,ZA,South Africa,https://immigrantinvest.com/passport-index/south-africa/,43.2,108,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.57,117,1,48.87,108,-2,48.3,83,10,43.41,129,4
+2026,JO,Jordan,https://immigrantinvest.com/passport-index/jordan/,42.41,109,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.89,121,4,54.77,81,-2,33.05,125,-3,51.22,108,8
+2026,ID,Indonesia,https://immigrantinvest.com/passport-index/indonesia/,42.29,110,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.66,128,-4,54.71,82,-9,39.21,105,-5,42.21,132,-2
+2026,AZ,Azerbaijan,https://immigrantinvest.com/passport-index/azerbaijan/,42.24,111,8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.27,112,24,52.48,94,-1,28.39,136,6,55.03,94,11
+2026,IN,India,https://immigrantinvest.com/passport-index/india/,41.69,112,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.73,133,-3,54.59,85,-2,40.5,101,7,37.29,142,3
+2026,ST,São Tomé and Príncipe,https://immigrantinvest.com/passport-index/sao-tome-and-principe/,41.39,113,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,35.88,115,-3,40.82,135,-5,48.54,82,-4,48.4,118,1
+2026,CN,China,https://immigrantinvest.com/passport-index/china/,41.2,114,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,39.38,103,4,45.96,115,-8,27.88,137,0,57.58,87,6
+2026,RW,Rwanda,https://immigrantinvest.com/passport-index/rwanda/,41.03,115,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.22,118,-3,53.32,91,-1,34.64,121,-2,34.62,152,-1
+2026,ZM,Zambia,https://immigrantinvest.com/passport-index/zambia/,39.23,116,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.15,130,-2,46.28,113,5,42,95,3,37.24,143,-2
+2026,HN,Honduras,https://immigrantinvest.com/passport-index/honduras/,39.2,117,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.03,113,-2,43.73,124,-5,36,117,-1,40.83,137,0
+2026,LK,Sri Lanka,https://immigrantinvest.com/passport-index/sri-lanka/,39.04,118,11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.08,134,9,44.59,121,-1,38.31,111,13,52.47,103,20
+2026,SN,Senegal,https://immigrantinvest.com/passport-index/senegal/,38.39,119,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.53,129,-7,43.97,123,-7,41.34,96,-1,36.99,146,-6
+2026,MW,Malawi,https://immigrantinvest.com/passport-index/malawi/,38.33,120,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.69,123,-3,45.64,116,-5,41.2,98,-2,26.77,164,3
+2026,EC,Ecuador,https://immigrantinvest.com/passport-index/ecuador/,38.24,121,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.11,125,-9,40.89,134,-10,38.7,108,-9,49.54,114,-11
+2026,MA,Morocco,https://immigrantinvest.com/passport-index/morocco/,37.53,122,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.95,132,0,46.59,112,-10,30.33,128,-2,43.25,130,1
+2026,LS,Lesotho,https://immigrantinvest.com/passport-index/lesotho/,37.5,123,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.75,127,-1,43.42,126,-3,40.63,100,6,30.63,158,5
+2026,BY,Belarus,https://immigrantinvest.com/passport-index/belarus/,37.35,124,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.06,131,-4,44.98,117,-4,25.39,145,-4,56.56,90,-3
+2026,GM,Gambia,https://immigrantinvest.com/passport-index/gambia/,37.21,125,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,33.56,119,0,40.13,139,-10,39.45,104,1,35.25,148,-1
+2026,KG,Kyrgyzstan,https://immigrantinvest.com/passport-index/kyrgyzstan/,36.89,126,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.18,145,3,49.22,107,-7,31.92,127,-4,41.16,135,-1
+2026,CU,Cuba,https://immigrantinvest.com/passport-index/cuba/,36.44,127,-15,0.9,travel_freedom+asset_protection+plan_b,,32.74,122,-5,38.95,145,-13,38.5,110,-3,,,
+2026,PH,Philippines,https://immigrantinvest.com/passport-index/philippines/,36.41,128,7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.96,146,-4,48.23,111,6,33.32,124,3,37.84,140,2
+2026,NP,Nepal,https://immigrantinvest.com/passport-index/nepal/,35.67,129,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.69,135,3,41.06,133,-2,35.39,119,-7,38.25,139,9
+2026,BJ,Benin,https://immigrantinvest.com/passport-index/benin/,35.63,130,7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.91,137,-4,44.41,122,17,33.47,123,-2,32.71,156,3
+2026,TM,Turkmenistan,https://immigrantinvest.com/passport-index/turkmenistan/,35.56,131,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.15,142,-1,41.91,131,-3,29.35,133,0,55.24,93,1
+2026,TN,Tunisia,https://immigrantinvest.com/passport-index/tunisia/,35.39,132,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.3,141,-2,43.47,125,-13,30.17,130,-5,45.83,123,1
+2026,NI,Nicaragua,https://immigrantinvest.com/passport-index/nicaragua/,35.33,133,-16,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.84,109,-17,35.69,157,-4,25.65,143,-8,48.15,120,-3
+2026,TR,Türkiye,https://immigrantinvest.com/passport-index/turkey/,35.07,134,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.62,138,-5,42.57,129,-7,24.13,151,-6,53.22,99,1
+2026,KH,Cambodia,https://immigrantinvest.com/passport-index/cambodia/,34.74,135,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.06,136,1,42.23,130,-5,26.47,139,-3,44.94,126,3
+2026,TZ,Tanzania,https://immigrantinvest.com/passport-index/tanzania/,34.43,136,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.5,139,-10,42.79,128,6,30.29,129,1,34.22,153,-3
+2026,BO,Bolivia,https://immigrantinvest.com/passport-index/bolivia/,34.35,137,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.93,147,-2,39.19,142,-15,35.52,118,-8,44.57,127,-5
+2026,EG,Egypt,https://immigrantinvest.com/passport-index/egypt/,34.08,138,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.68,161,0,48.4,110,-5,22.04,155,1,44.42,128,0
+2026,PG,Papua New Guinea,https://immigrantinvest.com/passport-index/papua-new-guinea/,34.02,139,-13,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.7,110,0,35.42,159,-14,29.02,134,-14,29.72,160,0
+2026,LA,Laos,https://immigrantinvest.com/passport-index/laos/,33.9,140,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.64,124,-1,36.23,153,-7,25.06,147,-16,47.79,121,-6
+2026,VN,Vietnam,https://immigrantinvest.com/passport-index/vietnam/,33.25,141,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,33.21,120,1,36.12,154,-13,19.62,164,-16,50.58,109,4
+2026,TJ,Tajikistan,https://immigrantinvest.com/passport-index/tajikistan/,33.11,142,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.49,155,1,44.9,118,-3,25.53,144,-4,37.19,145,1
+2026,DZ,Algeria,https://immigrantinvest.com/passport-index/algeria/,32.79,143,6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.64,149,5,39.57,141,19,25.67,142,16,48.3,119,1
+2026,CI,Côte d’Ivoire,https://immigrantinvest.com/passport-index/cote-divoire/,32.43,144,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.27,152,-2,43.42,126,10,26.4,140,9,31.1,157,-1
+2026,RU,Russia,https://immigrantinvest.com/passport-index/russia/,32.12,145,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.86,126,14,35.36,160,-17,16.16,170,-4,53.61,98,-2
+2026,LR,Liberia,https://immigrantinvest.com/passport-index/liberia/,32.11,146,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.53,143,1,36.78,149,5,37.66,112,2,24.17,172,-1
+2026,KE,Kenya,https://immigrantinvest.com/passport-index/kenya/,31.39,147,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.52,144,2,40.17,138,-5,24.98,148,-9,30.52,159,3
+2026,GA,Gabon,https://immigrantinvest.com/passport-index/gabon/,31.2,148,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.7,148,-1,33.5,167,-4,26.4,140,10,52.03,106,-5
+2026,MG,Madagascar,https://immigrantinvest.com/passport-index/madagascar/,31.07,149,5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.6,151,14,40.37,136,11,28.7,135,9,22.38,175,5
+2026,SL,Sierra Leone,https://immigrantinvest.com/passport-index/sierra-leone/,30.01,150,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25,154,-1,35.96,155,1,30.1,131,-3,26.55,166,-2
+2026,KM,Comoros,https://immigrantinvest.com/passport-index/comoros/,29.42,151,8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.64,149,13,33.35,168,-4,26.53,138,14,34.71,151,7
+2026,BD,Bangladesh,https://immigrantinvest.com/passport-index/bangladesh/,29.29,152,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.84,170,-1,39.89,140,-4,24.46,150,-4,34.91,149,5
+2026,MR,Mauritania,https://immigrantinvest.com/passport-index/mauritania/,29.23,153,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.46,156,-4,35.07,162,-5,25.28,146,-8,33.36,154,-5
+2026,TG,Togo,https://immigrantinvest.com/passport-index/togo/,29.23,153,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.44,157,0,39.17,143,-3,21.94,156,-2,25.77,169,5
+2026,AO,Angola,https://immigrantinvest.com/passport-index/angola/,29.18,155,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.22,163,0,35.24,161,1,23.73,153,-10,39.7,138,1
+2026,LB,Lebanon,https://immigrantinvest.com/passport-index/lebanon/,28.69,156,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.37,173,1,36.59,151,-3,24.65,149,-2,41.78,133,3
+2026,UG,Uganda,https://immigrantinvest.com/passport-index/uganda/,28.48,157,6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.8,160,-1,37.62,148,11,21.57,157,8,26.65,165,8
+2026,BF,Burkina Faso,https://immigrantinvest.com/passport-index/burkina-faso/,28.35,158,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,21.23,166,1,41.73,132,3,21.27,159,2,20.64,176,2
+2026,NG,Nigeria,https://immigrantinvest.com/passport-index/nigeria/,28,159,5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.83,174,-1,40.3,137,15,23.29,154,6,26.46,167,1
+2026,SZ,Eswatini,https://immigrantinvest.com/passport-index/eswatini/,27.57,160,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.21,153,-2,34.33,165,-7,14.81,172,-3,37.7,141,3
+2026,GQ,Equatorial Guinea,https://immigrantinvest.com/passport-index/equatorial-guinea/,27.22,161,5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.1,159,5,29.9,172,0,18.03,167,1,47.16,122,5
+2026,GW,Guinea-Bissau,https://immigrantinvest.com/passport-index/guinea-bissau/,26.81,162,-11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,21.9,165,-5,33.79,166,-5,23.87,152,-23,25.45,170,-9
+2026,IQ,Iraq,https://immigrantinvest.com/passport-index/iraq/,26.52,163,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,15.14,188,1,38.3,146,-8,21.37,158,-7,35.45,147,6
+2026,DJ,Djibouti,https://immigrantinvest.com/passport-index/djibouti/,26.29,164,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.54,162,-4,30.26,170,-4,19.93,162,-5,34.78,150,2
+2026,GN,Guinea,https://immigrantinvest.com/passport-index/guinea/,26.16,165,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,20.67,167,1,36.74,150,1,17.83,168,-9,25.05,171,-2
+2026,ET,Ethiopia,https://immigrantinvest.com/passport-index/ethiopia/,25.64,166,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.78,171,1,36.28,152,-2,18.07,166,-2,24.01,173,4
+2026,CG,Congo (Brazzaville),https://immigrantinvest.com/passport-index/congo-brazzaville/,25.51,167,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.96,164,-9,27.93,174,-3,19.87,163,-10,37.2,144,-6
+2026,MZ,Mozambique,https://immigrantinvest.com/passport-index/mozambique/,25.31,168,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.73,172,-1,35.65,158,9,20.83,160,7,17.59,179,4
+2026,NE,Niger,https://immigrantinvest.com/passport-index/niger/,25.23,169,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,20.37,169,-3,35.8,156,-7,19.61,165,-10,16.53,180,2
+2026,ZW,Zimbabwe,https://immigrantinvest.com/passport-index/zimbabwe/,25.07,170,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,20.39,168,2,30.41,169,-1,19.97,161,1,32.96,155,2
+2026,PK,Pakistan,https://immigrantinvest.com/passport-index/pakistan/,24.49,171,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.6,182,-2,34.5,164,-9,17.54,169,-6,27.5,163,7
+2026,ML,Mali,https://immigrantinvest.com/passport-index/mali/,23.43,172,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.31,176,0,34.71,163,2,16.1,171,-1,16.49,181,0
+2026,CM,Cameroon,https://immigrantinvest.com/passport-index/cameroon/,22.12,173,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.18,178,-3,28.84,173,-3,14.45,173,0,27.77,162,3
+2026,TD,Chad,https://immigrantinvest.com/passport-index/chad/,20.97,174,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.16,179,3,30.05,171,-2,12.46,175,-1,16.08,182,2
+2026,VE,Venezuela,https://immigrantinvest.com/passport-index/venezuela/,20.82,175,-6,0.9,travel_freedom+asset_protection+plan_b,,28.33,140,-9,21.8,180,-4,5.97,179,-3,,,
+2026,HT,Haiti,https://immigrantinvest.com/passport-index/haiti/,19.76,176,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.84,181,-4,25.34,175,-2,11.62,176,-4,23.18,174,2
+2026,ER,Eritrea,https://immigrantinvest.com/passport-index/eritrea/,18.38,177,,0.9,travel_freedom+asset_protection+plan_b,,18.25,177,1,24.26,178,,8.31,178,,,,
+2026,CF,Central African Republic,https://immigrantinvest.com/passport-index/central-african-republic/,18.3,178,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,16.85,183,0,25.07,176,-2,12.9,174,-3,10.5,185,3
+2026,CD,Congo (Kinshasa),https://immigrantinvest.com/passport-index/congo-kinshasa/,17.07,179,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,15.39,186,-1,22.97,179,-2,11.12,177,-2,14.18,183,3
+2026,MM,Myanmar,https://immigrantinvest.com/passport-index/myanmar/,16.71,180,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,15.37,187,-3,24.38,177,-2,1.09,180,-3,25.82,168,7
+2026,AF,Afghanistan,https://immigrantinvest.com/passport-index/afghanistan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.6,192,0,,,,,,,17.82,177,8
+2026,BI,Burundi,https://immigrantinvest.com/passport-index/burundi/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",18.51,175,6,,,,,,,12.45,184,3
+2026,IR,Iran,https://immigrantinvest.com/passport-index/iran/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",18.14,180,-1,,,,,,,45.51,124,1
+2026,KI,Kiribati,https://immigrantinvest.com/passport-index/kiribati/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",69.68,60,0,,,,,,,50.14,111,-3
+2026,LY,Libya,https://immigrantinvest.com/passport-index/libya/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",15.52,185,2,,,,,,,40.96,136,7
+2026,FM,Micronesia,https://immigrantinvest.com/passport-index/micronesia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",84.26,36,-2,,,,,,,59.32,84,11
+2026,KP,North Korea,https://immigrantinvest.com/passport-index/north-korea/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",24.44,157,-8,,,,,,,,,
+2026,SO,Somalia,https://immigrantinvest.com/passport-index/somalia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.73,191,-1,,,,,,,10.09,186,3
+2026,SS,South Sudan,https://immigrantinvest.com/passport-index/south-sudan/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",15.65,184,2,,,,,,,,,
+2026,SD,Sudan,https://immigrantinvest.com/passport-index/sudan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",14.6,189,-2,,,,,,,17.71,178,1
+2026,SY,Syria,https://immigrantinvest.com/passport-index/syria/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.36,193,0,,,,,,,27.95,161,5
+2026,TV,Tuvalu,https://immigrantinvest.com/passport-index/tuvalu/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",74.04,52,-2,,,,,,,63.03,75,1
+2026,YE,Yemen,https://immigrantinvest.com/passport-index/yemen/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",13.18,190,1,,,,,,,,,
+2025,LI,Liechtenstein,https://immigrantinvest.com/passport-index/liechtenstein/,89.39,1,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,97.58,1,2,80.51,1,1,85.38,2,0,99.8,1,0
+2025,NZ,New Zealand,https://immigrantinvest.com/passport-index/new-zealand/,87.34,2,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,96.52,2,5,78.32,4,2,87.76,1,0,85.91,13,3
+2025,LU,Luxembourg,https://immigrantinvest.com/passport-index/luxembourg/,86.06,3,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.39,7,4,76.83,11,-4,84.22,3,1,92.86,4,0
+2025,AD,Andorra,https://immigrantinvest.com/passport-index/andorra/,86.02,4,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.79,4,6,79.79,3,0,76.34,17,-3,96.46,2,0
+2025,CH,Switzerland,https://immigrantinvest.com/passport-index/switzerland/,85.88,5,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.58,6,6,77.34,8,0,83.09,6,0,90.9,5,1
+2025,NO,Norway,https://immigrantinvest.com/passport-index/norway/,85.36,6,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.74,11,4,77,10,1,83.14,5,2,89.75,6,1
+2025,SM,San Marino,https://immigrantinvest.com/passport-index/san-marino/,84.55,7,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.9,10,-8,72.38,25,-2,83.71,4,1,96.07,3,0
+2025,IE,Ireland,https://immigrantinvest.com/passport-index/ireland/,83.34,8,7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,92,14,9,75.3,14,0,80.03,9,4,87.8,9,3
+2025,MC,Monaco,https://immigrantinvest.com/passport-index/monaco/,82.69,9,2,0.9,travel_freedom+asset_protection+plan_b,,94.7,5,8,77.27,9,-5,71.14,30,-5,,,
+2025,NL,Netherlands,https://immigrantinvest.com/passport-index/netherlands/,82.46,10,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.21,16,-12,74.67,15,0,80.07,8,2,83.9,20,-2
+2025,SG,Singapore,https://immigrantinvest.com/passport-index/singapore/,82.43,11,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.13,9,-8,80.05,2,-1,62.79,47,-5,89.07,8,0
+2025,EE,Estonia,https://immigrantinvest.com/passport-index/estonia/,82.36,12,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.91,18,2,77.69,5,0,75.74,21,-1,82.04,23,-1
+2025,FI,Finland,https://immigrantinvest.com/passport-index/finland/,82.3,13,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,92.43,13,-7,73.16,20,-2,79.65,11,-8,84.15,19,-10
+2025,AU,Australia,https://immigrantinvest.com/passport-index/australia/,82.15,14,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.47,15,3,74.04,16,5,78.98,12,3,84.25,18,-4
+2025,DK,Denmark,https://immigrantinvest.com/passport-index/denmark/,82.09,15,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.51,12,5,70.71,29,-4,80,10,2,86.13,12,3
+2025,IS,Iceland,https://immigrantinvest.com/passport-index/iceland/,81.34,16,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,94.22,8,1,67.95,33,-2,78.08,15,-4,89.64,7,-2
+2025,JP,Japan,https://immigrantinvest.com/passport-index/japan/,81.32,17,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,95.4,3,4,67.21,38,1,78.29,14,2,87.51,10,0
+2025,DE,Germany,https://immigrantinvest.com/passport-index/germany/,80.43,18,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90,20,-15,72.46,24,-4,76.26,18,-1,83.23,22,-5
+2025,SE,Sweden,https://immigrantinvest.com/passport-index/sweden/,80.31,19,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.11,28,-14,72.84,22,-3,80.77,7,1,85.21,15,-4
+2025,CZ,Czechia,https://immigrantinvest.com/passport-index/czechia/,80.04,20,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.46,27,-8,73.91,19,-2,77.03,16,6,85.02,16,2
+2025,AT,Austria,https://immigrantinvest.com/passport-index/austria/,78.85,21,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.12,17,5,67.38,37,-3,75.01,23,-2,83.77,21,0
+2025,CA,Canada,https://immigrantinvest.com/passport-index/canada/,78.82,22,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.49,36,-6,75.44,13,0,76.01,20,3,79.92,28,1
+2025,GB,United Kingdom,https://immigrantinvest.com/passport-index/united-kingdom/,78.15,23,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,81.21,42,-6,75.77,12,0,76.16,19,0,79.75,30,-2
+2025,LT,Lithuania,https://immigrantinvest.com/passport-index/lithuania/,77.97,24,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,85.66,29,-8,71.49,27,-2,74.32,24,0,81.05,25,1
+2025,BN,Brunei,https://immigrantinvest.com/passport-index/brunei/,77.74,25,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.7,24,-8,77.37,7,3,55.4,63,-2,85.33,14,9
+2025,KR,South Korea,https://immigrantinvest.com/passport-index/south-korea/,77.59,26,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.78,19,8,67.72,35,-2,70.32,32,0,80.54,27,3
+2025,PT,Portugal,https://immigrantinvest.com/passport-index/portugal/,77.24,27,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.25,21,4,65.44,45,-5,75.54,22,-4,79.9,29,-4
+2025,BE,Belgium,https://immigrantinvest.com/passport-index/belgium/,76.82,28,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.54,26,11,69.31,30,-1,72.13,27,-1,78.42,32,-1
+2025,LV,Latvia,https://immigrantinvest.com/passport-index/latvia/,76.78,29,3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.17,22,11,68.73,31,1,69.87,35,-1,75.38,42,1
+2025,MT,Malta,https://immigrantinvest.com/passport-index/malta/,76.21,30,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.74,23,9,63.69,51,-4,71.18,29,0,86.2,11,2
+2025,FR,France,https://immigrantinvest.com/passport-index/france/,76.17,31,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.64,35,-9,72.02,26,-4,70.86,31,-4,75.2,43,-6
+2025,SI,Slovenia,https://immigrantinvest.com/passport-index/slovenia/,74.84,32,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.52,25,10,62.23,54,-3,69.7,36,-1,81.36,24,3
+2025,ES,Spain,https://immigrantinvest.com/passport-index/spain/,74.83,33,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.26,31,-7,67.87,34,-4,70.04,33,-5,75.82,39,1
+2025,IT,Italy,https://immigrantinvest.com/passport-index/italy/,74.8,34,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.58,30,-2,65.23,47,-1,72.45,26,4,78.76,31,1
+2025,US,United States,https://immigrantinvest.com/passport-index/united-states/,72.54,35,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,76.48,44,-1,74.03,17,-1,63.05,46,-5,72.51,50,-1
+2025,QA,Qatar,https://immigrantinvest.com/passport-index/qatar/,72.01,36,10,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.38,46,20,77.52,6,3,49.98,77,-8,84.97,17,3
+2025,UY,Uruguay,https://immigrantinvest.com/passport-index/uruguay/,71.9,37,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.16,53,-4,66.78,40,-3,78.66,13,-4,75.43,41,-5
+2025,SK,Slovakia,https://immigrantinvest.com/passport-index/slovakia/,71.81,38,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.05,32,6,63,52,-7,63.66,44,-4,76.13,38,1
+2025,BB,Barbados,https://immigrantinvest.com/passport-index/barbados/,71.25,39,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,78.29,43,-2,62.06,55,5,73.11,25,8,75.05,45,2
+2025,GR,Greece,https://immigrantinvest.com/passport-index/greece/,70.47,40,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.33,40,5,60.01,65,-8,65.38,41,2,75.71,40,4
+2025,AG,Antigua and Barbuda,https://immigrantinvest.com/passport-index/antigua-and-barbuda/,70.26,41,12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,74.92,48,9,68.4,32,21,61.97,50,6,76.98,35,0
+2025,PL,Poland,https://immigrantinvest.com/passport-index/poland/,69.85,42,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.37,39,2,61.78,57,-8,58.94,57,-3,76.14,37,1
+2025,PW,Palau,https://immigrantinvest.com/passport-index/palau/,69.59,43,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.75,37,-6,60.13,63,-5,61.63,52,-8,72.52,49,1
+2025,BS,Bahamas,https://immigrantinvest.com/passport-index/bahamas/,69.29,44,12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.77,52,2,64.85,48,20,67.1,39,18,77.04,34,11
+2025,MH,Marshall Islands,https://immigrantinvest.com/passport-index/marshall-islands/,68.77,45,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82,41,-7,57.53,69,,69.96,34,,59.38,85,-1
+2025,CY,Cyprus,https://immigrantinvest.com/passport-index/cyprus/,68.59,46,2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,71.7,55,9,66.05,42,-1,64.32,42,-5,75.13,44,-2
+2025,HU,Hungary,https://immigrantinvest.com/passport-index/hungary/,68.59,46,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.56,38,2,62.28,53,-3,52.27,66,-7,74.41,46,-5
+2025,HR,Croatia,https://immigrantinvest.com/passport-index/croatia/,68.46,48,1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.05,32,6,56.37,75,-8,58.2,59,-6,76.72,36,-2
+2025,AE,United Arab Emirates,https://immigrantinvest.com/passport-index/united-arab-emirates/,68.36,49,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,73.29,51,-3,74.02,18,9,43.49,92,-7,81.02,26,-2
+2025,CR,Costa Rica,https://immigrantinvest.com/passport-index/costa-rica/,68.07,50,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,69.32,59,-4,61.75,58,-3,71.78,28,3,78.41,33,0
+2025,CL,Chile,https://immigrantinvest.com/passport-index/chile/,68.06,51,-11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.42,45,1,64.25,50,-8,62.59,48,-3,66.62,63,3
+2025,MU,Mauritius,https://immigrantinvest.com/passport-index/mauritius/,67.26,52,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,71.63,56,-5,67.47,36,0,58.71,58,-6,68.33,62,-3
+2025,RO,Romania,https://immigrantinvest.com/passport-index/romania/,67,53,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,70.78,58,7,65.76,43,-5,59.5,55,-5,73.1,48,0
+2025,KN,St. Kitts and Nevis,https://immigrantinvest.com/passport-index/st-kitts-and-nevis/,66.11,54,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,66.53,67,-5,67.18,39,-4,59.44,56,-5,74.18,47,-2
+2025,VC,St. Vincent and Grenadines,https://immigrantinvest.com/passport-index/st-vincent-and-grenadines/,65.67,55,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.82,62,-4,61.02,62,,68.29,37,,69.17,58,-1
+2025,GD,Grenada,https://immigrantinvest.com/passport-index/grenada/,65.16,56,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,74.62,49,-2,56.35,76,-6,61.73,51,-5,69.72,57,-2
+2025,SC,Seychelles,https://immigrantinvest.com/passport-index/seychelles/,64.62,57,4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,72.01,54,-2,59.29,67,12,57.67,60,7,71.32,53,3
+2025,DM,Dominica,https://immigrantinvest.com/passport-index/dominica/,64.27,58,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,65.86,68,-5,59.22,68,-5,67.16,38,1,70.58,55,-2
+2025,LC,St. Lucia,https://immigrantinvest.com/passport-index/st-lucia/,63.3,59,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,66.79,65,-4,57.02,72,1,64.13,43,4,71.44,52,-1
+2025,MY,Malaysia,https://immigrantinvest.com/passport-index/malaysia/,63.07,60,0,1,travel_freedom+asset_protection+plan_b+quality_of_life,,68.48,61,-1,64.43,49,3,50.58,72,2,64.3,68,1
+2025,TO,Tonga,https://immigrantinvest.com/passport-index/tonga/,62.91,61,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.08,47,-3,52.09,92,-8,62.02,49,-11,59.93,84,-9
+2025,IL,Israel,https://immigrantinvest.com/passport-index/israel/,62.59,62,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,66.66,66,-7,66.23,41,3,50.37,74,-6,60.03,83,-2
+2025,WS,Samoa,https://immigrantinvest.com/passport-index/samoa/,62.41,63,-4,1,travel_freedom+asset_protection+plan_b+quality_of_life,,71.59,57,-4,51.47,94,-8,65.58,40,-4,62.25,77,2
+2025,BG,Bulgaria,https://immigrantinvest.com/passport-index/bulgaria/,59.96,64,-2,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.32,63,4,57.05,71,-7,47.6,81,-10,69.09,61,0
+2025,OM,Oman,https://immigrantinvest.com/passport-index/oman/,59.44,65,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,50.12,82,-1,73.15,21,,45.38,87,,72.18,51,3
+2025,ME,Montenegro,https://immigrantinvest.com/passport-index/montenegro/,57.9,66,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,54.61,73,15,61.99,56,,52.92,64,,65.1,67,4
+2025,NR,Nauru,https://immigrantinvest.com/passport-index/nauru/,57.57,67,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,54.62,72,2,55.85,80,,63.1,45,,62.8,72,10
+2025,GE,Georgia,https://immigrantinvest.com/passport-index/georgia/,56.12,68,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.35,78,12,65.27,46,-3,45.38,87,-12,58.73,88,-2
+2025,MK,North Macedonia,https://immigrantinvest.com/passport-index/north-macedonia/,56.01,69,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.07,79,6,61.41,60,-12,50.17,76,-13,62.61,74,-4
+2025,BT,Bhutan,https://immigrantinvest.com/passport-index/bhutan/,55.76,70,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,48.04,87,-1,56.95,74,-8,60.5,54,-6,69.12,60,0
+2025,KW,Kuwait,https://immigrantinvest.com/passport-index/kuwait/,55.27,71,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,48.72,85,-1,65.65,44,,40.79,101,,70.81,54,4
+2025,BW,Botswana,https://immigrantinvest.com/passport-index/botswana/,54.6,72,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.84,75,-2,54.21,85,-2,52.61,65,-3,66.05,65,-3
+2025,RS,Serbia,https://immigrantinvest.com/passport-index/serbia/,54.1,73,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.96,74,3,59.55,66,-7,41.97,94,-3,63.28,70,10
+2025,AL,Albania,https://immigrantinvest.com/passport-index/albania/,53.52,74,-3,1,travel_freedom+asset_protection+plan_b+quality_of_life,,50.88,81,-3,57.19,70,5,46.97,83,-4,63,71,1
+2025,AR,Argentina,https://immigrantinvest.com/passport-index/argentina/,53.46,75,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,57.08,71,0,48.32,103,,52.22,67,,61.21,79,-6
+2025,SA,Saudi Arabia,https://immigrantinvest.com/passport-index/saudi-arabia/,52.57,76,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,44.38,94,1,70.99,28,0,28.15,132,-15,65.59,66,-1
+2025,PA,Panama,https://immigrantinvest.com/passport-index/panama/,52.51,77,-10,1,travel_freedom+asset_protection+plan_b+quality_of_life,,57.26,70,-1,45.9,110,-17,46.94,84,-14,70.21,56,-4
+2025,PY,Paraguay,https://immigrantinvest.com/passport-index/paraguay/,52.28,78,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.4,77,-2,56.03,78,-13,44.74,91,-10,53.81,98,4
+2025,CV,Cape Verde,https://immigrantinvest.com/passport-index/cape-verde/,52.15,79,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.2,98,0,54.89,81,-10,61.54,53,-4,58.65,89,-1
+2025,SB,Solomon Islands,https://immigrantinvest.com/passport-index/solomon-islands/,51.57,80,-1,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.27,64,4,38.89,142,-20,50.36,75,-11,43.37,132,-2
+2025,BH,Bahrain,https://immigrantinvest.com/passport-index/bahrain/,51.38,81,-8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,40.96,100,-1,72.53,23,1,27.62,134,-19,61.35,78,0
+2025,TT,Trinidad and Tobago,https://immigrantinvest.com/passport-index/trinidad-and-tobago/,50.77,82,-8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,57.39,69,1,42.12,126,-19,46.66,85,-9,66.09,64,-1
+2025,MD,Moldova,https://immigrantinvest.com/passport-index/moldova/,50.74,83,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.46,97,-1,60.1,64,-8,48.37,79,-7,51.68,110,-6
+2025,BR,Brazil,https://immigrantinvest.com/passport-index/brazil/,50.37,84,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,51.79,80,-4,50.93,96,-15,44.92,89,-9,54.31,97,2
+2025,DO,Dominican Republic,https://immigrantinvest.com/passport-index/dominican-republic/,50.22,85,-8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.23,108,-2,56.24,77,-8,55.54,62,-7,63.99,69,-3
+2025,JM,Jamaica,https://immigrantinvest.com/passport-index/jamaica/,50.16,86,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,40.36,101,0,54.24,84,6,56.85,61,-1,56.77,92,-2
+2025,PE,Peru,https://immigrantinvest.com/passport-index/peru/,49.51,87,-9,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.17,84,-5,54.4,82,-8,41.44,97,-13,49.73,114,0
+2025,VU,Vanuatu,https://immigrantinvest.com/passport-index/vanuatu/,49.49,88,-8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.26,91,1,50.56,99,-11,51.92,68,-3,52.23,106,-2
+2025,BA,Bosnia and Herzegovina,https://immigrantinvest.com/passport-index/bosnia-and-herzegovina/,48.8,89,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,47.64,89,-7,53.54,87,,37.9,111,,58.08,91,0
+2025,GY,Guyana,https://immigrantinvest.com/passport-index/guyana/,48.74,90,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,44.49,93,1,46.17,108,,50.47,73,,69.13,59,5
+2025,AM,Armenia,https://immigrantinvest.com/passport-index/armenia/,48.37,91,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,35.41,113,-4,61.29,61,0,46.1,86,-9,53.03,102,-2
+2025,GT,Guatemala,https://immigrantinvest.com/passport-index/guatemala/,48.33,92,-7,1,travel_freedom+asset_protection+plan_b+quality_of_life,,47.87,88,1,53.63,86,-9,40.29,104,-10,47.47,121,4
+2025,KZ,Kazakhstan,https://immigrantinvest.com/passport-index/kazakhstan/,48.01,93,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.06,109,6,61.64,59,-5,37.02,113,-9,60.59,81,11
+2025,MN,Mongolia,https://immigrantinvest.com/passport-index/mongolia/,47.79,94,-11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,38.05,105,-1,52.59,91,-9,50.78,71,-5,59.06,86,-1
+2025,FJ,Fiji,https://immigrantinvest.com/passport-index/fiji/,47.78,95,-8,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.27,83,-3,43.65,121,-13,47.15,82,1,58.32,90,-4
+2025,NA,Namibia,https://immigrantinvest.com/passport-index/namibia/,46.46,96,-14,1,travel_freedom+asset_protection+plan_b+quality_of_life,,39.26,102,1,49.43,101,-21,50.84,70,-12,52.48,104,6
+2025,TL,Timor-Leste,https://immigrantinvest.com/passport-index/timor-leste/,45.75,97,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,41.91,99,1,46.02,109,,51.9,69,,45.93,126,-2
+2025,SV,El Salvador,https://immigrantinvest.com/passport-index/el-salvador/,45.08,98,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.89,96,6,48.08,104,,40.45,103,,51.48,111,2
+2025,UA,Ukraine,https://immigrantinvest.com/passport-index/ukraine/,44.5,99,-5,1,travel_freedom+asset_protection+plan_b+quality_of_life,,39.06,103,4,51.15,95,-6,39,109,-13,51.24,112,7
+2025,MX,Mexico,https://immigrantinvest.com/passport-index/mexico/,44.47,100,-11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.31,90,1,45.05,114,-17,36.6,115,-20,51.76,108,-2
+2025,CO,Colombia,https://immigrantinvest.com/passport-index/colombia/,44.39,101,-17,1,travel_freedom+asset_protection+plan_b+quality_of_life,,38.13,104,-17,50.59,98,-13,40.61,102,-12,52.21,107,1
+2025,TH,Thailand,https://immigrantinvest.com/passport-index/thailand/,44.06,102,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.38,106,20,53.43,88,-10,34.5,118,-11,53.8,99,4
+2025,SR,Suriname,https://immigrantinvest.com/passport-index/suriname/,43.79,103,-13,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.93,95,2,38.7,144,-19,44.84,90,-12,62.54,75,0
+2025,GH,Ghana,https://immigrantinvest.com/passport-index/ghana/,43.6,104,-12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.48,114,3,50.76,97,-10,47.89,80,-7,41.88,135,4
+2025,ID,Indonesia,https://immigrantinvest.com/passport-index/indonesia/,43.44,105,-12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.35,124,3,56.96,73,-11,40.83,100,-11,43.67,130,2
+2025,JO,Jordan,https://immigrantinvest.com/passport-index/jordan/,41.79,106,-11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.11,125,-1,55.88,79,-7,31.89,122,-17,49.66,116,-4
+2025,ST,São Tomé and Príncipe,https://immigrantinvest.com/passport-index/sao-tome-and-principe/,41.32,107,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,35.49,112,0,40.91,130,,48.95,78,,47.94,119,2
+2025,ZA,South Africa,https://immigrantinvest.com/passport-index/south-africa/,40.94,108,-10,1,travel_freedom+asset_protection+plan_b+quality_of_life,,33.76,118,-2,46.31,106,-7,43.11,93,-5,42.97,133,-2
+2025,RW,Rwanda,https://immigrantinvest.com/passport-index/rwanda/,40.87,109,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.14,115,-1,52.67,90,,34.31,119,,36.26,151,-2
+2025,IN,India,https://immigrantinvest.com/passport-index/india/,40.76,110,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.06,130,-2,54.34,83,,39.31,108,,37.12,145,0
+2025,UZ,Uzbekistan,https://immigrantinvest.com/passport-index/uzbekistan/,40.46,111,-12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.36,135,-1,53.34,89,-13,35.11,117,-16,48.41,118,0
+2025,CN,China,https://immigrantinvest.com/passport-index/china/,40.23,112,-12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.29,107,1,46.19,107,-11,26.93,137,-12,56.28,93,3
+2025,CU,Cuba,https://immigrantinvest.com/passport-index/cuba/,40.23,112,-15,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.01,117,-4,40.45,132,-19,39.43,107,-15,62.8,72,-4
+2025,EC,Ecuador,https://immigrantinvest.com/passport-index/ecuador/,40.17,114,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.02,116,-11,42.24,124,-23,41.01,99,-17,52.82,103,-6
+2025,HN,Honduras,https://immigrantinvest.com/passport-index/honduras/,39.54,115,-15,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.05,111,0,44.35,119,-19,36.33,116,-17,41.33,137,3
+2025,SN,Senegal,https://immigrantinvest.com/passport-index/senegal/,39.36,116,-6,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.33,122,-1,44.69,116,3,41.92,95,2,40.16,140,3
+2025,NI,Nicaragua,https://immigrantinvest.com/passport-index/nicaragua/,38.91,117,-15,1,travel_freedom+asset_protection+plan_b+quality_of_life,,45.57,92,1,35.93,153,-20,27.37,135,-17,49.11,117,0
+2025,MW,Malawi,https://immigrantinvest.com/passport-index/malawi/,38.51,118,-14,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.55,120,-1,45.73,111,-9,41.73,96,-10,27.68,167,-1
+2025,AZ,Azerbaijan,https://immigrantinvest.com/passport-index/azerbaijan/,38.22,119,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.24,136,3,52,93,,24.53,142,,52.3,105,4
+2025,ZM,Zambia,https://immigrantinvest.com/passport-index/zambia/,38.19,120,-17,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.9,128,-3,44.4,118,-13,41.23,98,-11,39.37,141,0
+2025,GM,Gambia,https://immigrantinvest.com/passport-index/gambia/,38.02,121,-15,1,travel_freedom+asset_protection+plan_b+quality_of_life,,33.71,119,-1,41.57,129,-12,39.9,105,-12,36.89,147,0
+2025,MA,Morocco,https://immigrantinvest.com/passport-index/morocco/,37.73,122,-14,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.91,132,-2,48.73,102,-7,31.01,126,-16,43.52,131,-2
+2025,BY,Belarus,https://immigrantinvest.com/passport-index/belarus/,37.51,123,-16,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.41,127,1,45.51,113,-15,25.26,141,-13,58.88,87,2
+2025,KG,Kyrgyzstan,https://immigrantinvest.com/passport-index/kyrgyzstan/,36.67,124,-15,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.23,148,1,49.51,100,-9,31.6,123,-20,41.93,134,1
+2025,LS,Lesotho,https://immigrantinvest.com/passport-index/lesotho/,36.52,125,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.8,126,-3,42.45,123,,39.74,106,,29.33,163,1
+2025,PG,Papua New Guinea,https://immigrantinvest.com/passport-index/papua-new-guinea/,36.49,126,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37,110,0,38.63,145,,34.12,120,,31.93,160,0
+2025,TN,Tunisia,https://immigrantinvest.com/passport-index/tunisia/,36.47,127,-22,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.56,139,-7,45.56,112,-20,31.05,125,-19,46.69,124,-4
+2025,BO,Bolivia,https://immigrantinvest.com/passport-index/bolivia/,36.11,128,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.68,145,-10,42.06,127,,38.56,110,,46.87,122,-6
+2025,LK,Sri Lanka,https://immigrantinvest.com/passport-index/sri-lanka/,35.52,129,-18,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.02,143,5,44.24,120,-14,31.22,124,-15,46.85,123,4
+2025,TR,Türkiye,https://immigrantinvest.com/passport-index/turkey/,35.37,130,-13,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.72,133,0,43.16,122,-4,24.15,145,-6,53.79,100,1
+2025,LA,Laos,https://immigrantinvest.com/passport-index/laos/,35.13,131,-17,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.12,123,-1,37.85,146,-15,28.36,131,-17,49.7,115,0
+2025,NP,Nepal,https://immigrantinvest.com/passport-index/nepal/,35.08,132,-20,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.9,138,-2,40.52,131,-20,37.3,112,-14,36.72,148,2
+2025,TM,Turkmenistan,https://immigrantinvest.com/passport-index/turkmenistan/,34.92,133,-20,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.12,141,6,41.79,128,-18,28.01,133,-17,55.49,94,0
+2025,VN,Vietnam,https://immigrantinvest.com/passport-index/vietnam/,34.85,134,-19,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.53,121,-1,39.25,141,-17,23.35,148,-16,50.56,113,-2
+2025,PH,Philippines,https://immigrantinvest.com/passport-index/philippines/,34.73,135,-19,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.03,142,9,44.41,117,-14,30.76,127,-15,39.28,142,3
+2025,KH,Cambodia,https://immigrantinvest.com/passport-index/cambodia/,34.43,136,-18,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.99,137,7,42.19,125,-13,27.25,136,-12,44.14,129,4
+2025,BJ,Benin,https://immigrantinvest.com/passport-index/benin/,33.89,137,-16,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.72,133,4,39.94,139,-19,33.25,121,-13,32.11,159,4
+2025,TZ,Tanzania,https://immigrantinvest.com/passport-index/tanzania/,33.66,138,-12,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.24,129,12,40.2,134,-6,28.53,130,0,36.5,150,7
+2025,EG,Egypt,https://immigrantinvest.com/passport-index/egypt/,33.41,139,-20,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.75,161,1,47.67,105,-11,21.16,156,-19,45.31,128,0
+2025,TJ,Tajikistan,https://immigrantinvest.com/passport-index/tajikistan/,32.71,140,-17,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.54,156,5,44.86,115,-12,25.42,140,-9,36.9,146,8
+2025,RU,Russia,https://immigrantinvest.com/passport-index/russia/,31.93,141,-21,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.79,140,-2,38.87,143,-22,17.1,166,-26,55.25,96,-3
+2025,LR,Liberia,https://immigrantinvest.com/passport-index/liberia/,31.58,142,-14,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.84,144,8,35.87,154,-19,36.82,114,-14,26.16,171,4
+2025,KE,Kenya,https://immigrantinvest.com/passport-index/kenya/,31.29,143,-18,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.55,146,0,40.23,133,-18,26.03,139,-16,30.6,162,0
+2025,CI,Côte d’Ivoire,https://immigrantinvest.com/passport-index/cote-divoire/,30.82,144,-11,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.95,150,0,40.02,136,2,23.31,149,-29,34.16,156,-1
+2025,GA,Gabon,https://immigrantinvest.com/passport-index/gabon/,30.4,145,-21,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.41,147,-4,33.15,163,-23,22.99,150,-29,53.08,101,-3
+2025,MR,Mauritania,https://immigrantinvest.com/passport-index/mauritania/,29.57,146,-19,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.31,152,-7,34.59,157,-18,26.48,138,-27,36.64,149,-7
+2025,SL,Sierra Leone,https://immigrantinvest.com/passport-index/sierra-leone/,29.47,147,-25,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.08,153,-11,35.34,156,-20,29.24,128,-26,28.27,164,-5
+2025,BD,Bangladesh,https://immigrantinvest.com/passport-index/bangladesh/,29.14,148,-18,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.27,169,1,40.02,136,-27,24.02,146,-19,35.8,154,-3
+2025,DZ,Algeria,https://immigrantinvest.com/passport-index/algeria/,29.13,149,-17,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.95,154,4,34.06,160,-26,20.29,158,-23,47.64,120,2
+2025,TG,Togo,https://immigrantinvest.com/passport-index/togo/,28.84,150,-16,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.43,157,-2,39.42,140,-17,21.54,154,-21,25.36,174,-3
+2025,GW,Guinea-Bissau,https://immigrantinvest.com/passport-index/guinea-bissau/,28.7,151,-14,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.87,160,3,33.71,161,-19,28.84,129,-16,31.3,161,0
+2025,AO,Angola,https://immigrantinvest.com/passport-index/angola/,28.42,152,-21,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.42,163,2,33.3,162,-32,24.42,143,-17,40.37,139,5
+2025,LB,Lebanon,https://immigrantinvest.com/passport-index/lebanon/,28.3,153,-24,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.19,174,-1,37.15,148,-34,23.89,147,-25,41.51,136,-2
+2025,MG,Madagascar,https://immigrantinvest.com/passport-index/madagascar/,27.61,154,-18,1,travel_freedom+asset_protection+plan_b+quality_of_life,,21.88,165,-9,37.73,147,-18,24.35,144,-25,18.8,180,-1
+2025,BF,Burkina Faso,https://immigrantinvest.com/passport-index/burkina-faso/,27.24,155,-16,1,travel_freedom+asset_protection+plan_b+quality_of_life,,20.66,167,0,40.1,135,-19,19.46,161,-25,20.82,178,0
+2025,SZ,Eswatini,https://immigrantinvest.com/passport-index/eswatini/,27.2,156,-21,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.72,151,-11,34.48,158,-21,13.56,169,-24,37.65,144,-8
+2025,IQ,Iraq,https://immigrantinvest.com/passport-index/iraq/,26.83,157,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,13.53,189,0,39.97,138,,22.55,151,,35.92,153,-5
+2025,DJ,Djibouti,https://immigrantinvest.com/passport-index/djibouti/,26.73,158,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.02,158,-1,31.27,166,,20.6,157,,36.06,152,1
+2025,KM,Comoros,https://immigrantinvest.com/passport-index/comoros/,26.67,159,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.64,162,-2,31.62,164,,22.02,152,,32.72,158,0
+2025,GN,Guinea,https://immigrantinvest.com/passport-index/guinea/,26.53,160,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,20.53,168,0,36.38,151,,19.78,159,,26.56,169,0
+2025,CG,Congo (Brazzaville),https://immigrantinvest.com/passport-index/congo-brazzaville/,26.41,161,-21,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.93,155,-1,27.44,171,-22,21.94,153,-19,40.42,138,0
+2025,NE,Niger,https://immigrantinvest.com/passport-index/niger/,26.35,162,-24,1,travel_freedom+asset_protection+plan_b+quality_of_life,,20.85,166,-2,37,149,-23,21.37,155,-26,18.25,182,-1
+2025,UG,Uganda,https://immigrantinvest.com/passport-index/uganda/,26.21,163,-19,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.98,159,0,34.24,159,-15,17.96,165,-19,25.87,173,0
+2025,NG,Nigeria,https://immigrantinvest.com/passport-index/nigeria/,25.68,164,-19,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.29,173,5,36.02,152,-12,19.75,160,-16,27.25,168,2
+2025,ET,Ethiopia,https://immigrantinvest.com/passport-index/ethiopia/,25.37,165,-24,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.49,172,0,36.81,150,-23,18.23,164,-23,23.66,177,-1
+2025,GQ,Equatorial Guinea,https://immigrantinvest.com/passport-index/equatorial-guinea/,24.9,166,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.04,164,2,27.09,172,,15.69,168,,45.62,127,-1
+2025,PK,Pakistan,https://immigrantinvest.com/passport-index/pakistan/,24.84,167,-25,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.16,180,-6,35.4,155,-23,19.03,163,-25,26.42,170,-2
+2025,ZW,Zimbabwe,https://immigrantinvest.com/passport-index/zimbabwe/,24.32,168,-22,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.89,170,-1,30.16,168,-20,19.38,162,-20,32.76,157,-1
+2025,VE,Venezuela,https://immigrantinvest.com/passport-index/venezuela/,22.69,169,-26,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.94,131,0,21.65,176,-25,7.13,176,-24,35.56,155,-3
+2025,MZ,Mozambique,https://immigrantinvest.com/passport-index/mozambique/,22.41,170,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.81,171,0,30.56,167,-22,16.65,167,-24,18.04,183,0
+2025,ML,Mali,https://immigrantinvest.com/passport-index/mali/,21.77,171,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.84,176,-1,31.42,165,-22,13.3,170,-23,18.67,181,1
+2025,CM,Cameroon,https://immigrantinvest.com/passport-index/cameroon/,21.51,172,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.97,175,4,28.58,170,-23,12.11,173,-24,28,165,2
+2025,TD,Chad,https://immigrantinvest.com/passport-index/chad/,20.08,173,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,16.79,182,-1,29.45,169,-23,10.91,174,-23,17.09,184,0
+2025,HT,Haiti,https://immigrantinvest.com/passport-index/haiti/,19.87,174,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.73,177,-1,24.84,173,-20,12.48,172,-22,24.73,176,-2
+2025,CF,Central African Republic,https://immigrantinvest.com/passport-index/central-african-republic/,17.76,175,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,15.61,183,0,24.51,174,-22,12.62,171,-23,11.93,188,0
+2025,MM,Myanmar,https://immigrantinvest.com/passport-index/myanmar/,16.41,176,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,14.72,184,2,24.1,175,-25,1.47,177,-23,25.29,175,-3
+2025,CD,Congo (Kinshasa),https://immigrantinvest.com/passport-index/congo-kinshasa/,15.86,177,-23,1,travel_freedom+asset_protection+plan_b+quality_of_life,,14.71,185,0,20.81,177,-23,8.85,175,-22,16.59,186,0
+2025,AF,Afghanistan,https://immigrantinvest.com/passport-index/afghanistan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.06,192,0,,,,,,,17.03,185,0
+2025,BZ,Belize,https://immigrantinvest.com/passport-index/belize/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",48.65,86,-3,,,,,,,60.85,80,3
+2025,BI,Burundi,https://immigrantinvest.com/passport-index/burundi/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",17.09,181,-1,,,,,,,13.7,187,0
+2025,ER,Eritrea,https://immigrantinvest.com/passport-index/eritrea/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",17.46,178,4,,,,,,,25.93,172,5
+2025,IR,Iran,https://immigrantinvest.com/passport-index/iran/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",17.28,179,-2,,,,,,,46.5,125,-2
+2025,KI,Kiribati,https://immigrantinvest.com/passport-index/kiribati/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",68.84,60,-4,,,,,,,51.76,108,-1
+2025,LY,Libya,https://immigrantinvest.com/passport-index/libya/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",14.19,187,1,,,,,,,38.27,143,-6
+2025,MV,Maldives,https://immigrantinvest.com/passport-index/maldives/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",52.46,76,-4,,,,,,,60.08,82,-8
+2025,FM,Micronesia,https://immigrantinvest.com/passport-index/micronesia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",83.78,34,-5,,,,,,,55.26,95,0
+2025,KP,North Korea,https://immigrantinvest.com/passport-index/north-korea/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",25.14,149,4,,,,,,,,,
+2025,SO,Somalia,https://immigrantinvest.com/passport-index/somalia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.21,190,1,,,,,,,10.27,189,0
+2025,SS,South Sudan,https://immigrantinvest.com/passport-index/south-sudan/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",14.41,186,1,,,,,,,,,
+2025,SD,Sudan,https://immigrantinvest.com/passport-index/sudan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",14.19,187,-3,,,,,,,19.28,179,1
+2025,SY,Syria,https://immigrantinvest.com/passport-index/syria/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",11.46,193,0,,,,,,,27.73,166,-1
+2025,TV,Tuvalu,https://immigrantinvest.com/passport-index/tuvalu/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",73.44,50,0,,,,,,,62.34,76,1
+2025,YE,Yemen,https://immigrantinvest.com/passport-index/yemen/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",12.13,191,-1,,,,,,,,,
+2024,LI,Liechtenstein,https://immigrantinvest.com/passport-index/liechtenstein/,87.19,1,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,91.34,3,,80.42,2,,85.58,2,,99.56,1,
+2024,LU,Luxembourg,https://immigrantinvest.com/passport-index/luxembourg/,84.26,2,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.71,11,,77.29,7,,84.36,4,,92.85,4,
+2024,AD,Andorra,https://immigrantinvest.com/passport-index/andorra/,84.23,3,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.74,10,,79.69,3,,78.44,14,,95.95,2,
+2024,NZ,New Zealand,https://immigrantinvest.com/passport-index/new-zealand/,84.14,4,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.4,7,,77.49,6,,86.33,1,,84.6,16,
+2024,SM,San Marino,https://immigrantinvest.com/passport-index/san-marino/,84.09,5,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.28,2,,71.85,23,,83.51,5,,95.92,3,
+2024,CH,Switzerland,https://immigrantinvest.com/passport-index/switzerland/,83.77,6,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,88.58,12,,77.25,8,,83.42,6,,90.48,6,
+2024,NO,Norway,https://immigrantinvest.com/passport-index/norway/,82.92,7,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,87.4,15,,76.69,11,,82.8,7,,89.26,7,
+2024,FI,Finland,https://immigrantinvest.com/passport-index/finland/,82.69,8,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.51,6,,73.23,18,,84.38,3,,88.52,9,
+2024,SG,Singapore,https://immigrantinvest.com/passport-index/singapore/,82.59,9,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,93.75,1,,80.73,1,,63.32,42,,88.56,8,
+2024,NL,Netherlands,https://immigrantinvest.com/passport-index/netherlands/,82.26,10,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.93,4,,74.67,15,,79.93,10,,83.14,18,
+2024,MC,Monaco,https://immigrantinvest.com/passport-index/monaco/,81.45,11,,0.9,travel_freedom+asset_protection+plan_b,,88.55,13,,79.04,4,,73.25,25,,,,
+2024,SE,Sweden,https://immigrantinvest.com/passport-index/sweden/,81.4,12,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,87.7,14,,72.9,19,,82.61,8,,86.72,11,
+2024,DE,Germany,https://immigrantinvest.com/passport-index/germany/,80.79,13,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,90.28,5,,72.83,20,,76.81,17,,83.41,17,
+2024,EE,Estonia,https://immigrantinvest.com/passport-index/estonia/,80.49,14,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,85.32,20,,77.98,5,,75.79,20,,81.78,22,
+2024,IE,Ireland,https://immigrantinvest.com/passport-index/ireland/,80.37,15,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.87,23,,74.93,14,,78.91,13,,86.55,12,
+2024,IS,Iceland,https://immigrantinvest.com/passport-index/iceland/,80.1,16,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.19,9,,68.35,31,,79.47,11,,90.62,5,
+2024,DK,Denmark,https://immigrantinvest.com/passport-index/denmark/,79.55,17,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.89,17,,70.93,25,,79.19,12,,84.7,15,
+2024,AU,Australia,https://immigrantinvest.com/passport-index/australia/,79.47,18,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,85.56,18,,72.68,21,,78.03,15,,84.75,14,
+2024,CZ,Czechia,https://immigrantinvest.com/passport-index/czechia/,79.07,19,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,85.53,19,,73.92,17,,74.72,22,,83.14,18,
+2024,JP,Japan,https://immigrantinvest.com/passport-index/japan/,78.89,20,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,89.4,7,,66.58,39,,77.85,16,,87.26,10,
+2024,CA,Canada,https://immigrantinvest.com/passport-index/canada/,78.47,21,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.12,30,,75.94,13,,74.67,23,,78.64,29,
+2024,GB,United Kingdom,https://immigrantinvest.com/passport-index/united-kingdom/,78.44,22,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,81.4,36,,76.39,12,,76.4,19,,79.36,28,
+2024,LT,Lithuania,https://immigrantinvest.com/passport-index/lithuania/,77.47,23,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,85.13,21,,70.93,25,,74.32,24,,79.87,26,
+2024,FR,France,https://immigrantinvest.com/passport-index/france/,76.68,24,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.2,26,,72.36,22,,71.71,27,,75.38,37,
+2024,AT,Austria,https://immigrantinvest.com/passport-index/austria/,76.66,25,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.93,22,,67.62,34,,74.84,21,,82.96,21,
+2024,PT,Portugal,https://immigrantinvest.com/passport-index/portugal/,76.11,26,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.46,25,,66.18,40,,76.71,18,,80.41,25,
+2024,BN,Brunei,https://immigrantinvest.com/passport-index/brunei/,75.87,27,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,86.96,16,,76.84,10,,52,61,,81.43,23,
+2024,ES,Spain,https://immigrantinvest.com/passport-index/spain/,75.59,28,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,84.54,24,,69.25,30,,71.25,28,,75.11,40,
+2024,BE,Belgium,https://immigrantinvest.com/passport-index/belgium/,75.16,29,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,80.91,37,,69.92,29,,72.75,26,,78.23,31,
+2024,KR,South Korea,https://immigrantinvest.com/passport-index/south-korea/,74.94,30,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.98,27,,67.92,33,,69.59,32,,78.57,30,
+2024,MT,Malta,https://immigrantinvest.com/passport-index/malta/,73.99,31,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.59,32,,63.97,47,,70.85,29,,85.23,13,
+2024,LV,Latvia,https://immigrantinvest.com/passport-index/latvia/,73.63,32,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82,33,,68.23,32,,68.28,34,,73.97,43,
+2024,IT,Italy,https://immigrantinvest.com/passport-index/italy/,73.5,33,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,83.46,28,,64.04,46,,70.68,30,,77.37,32,
+2024,UY,Uruguay,https://immigrantinvest.com/passport-index/uruguay/,72.88,34,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,73.38,49,,66.97,37,,80.71,9,,76.18,36,
+2024,US,United States,https://immigrantinvest.com/passport-index/united-states/,72.74,35,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,76.95,43,,74.12,16,,63.39,41,,71.87,49,
+2024,SI,Slovenia,https://immigrantinvest.com/passport-index/slovenia/,71.72,36,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,81.43,35,,61.7,51,,68.23,35,,79.74,27,
+2024,SK,Slovakia,https://immigrantinvest.com/passport-index/slovakia/,70.24,37,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,78.37,38,,64.53,45,,63.55,40,,75.13,39,
+2024,PW,Palau,https://immigrantinvest.com/passport-index/palau/,69.55,38,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,82.69,31,,60.2,58,,62.13,44,,71.08,50,
+2024,BB,Barbados,https://immigrantinvest.com/passport-index/barbados/,68.14,39,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,77.02,41,,57.64,60,,68.48,33,,73.08,47,
+2024,CL,Chile,https://immigrantinvest.com/passport-index/chile/,67.83,40,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,74.95,46,,65.15,42,,62,45,,63.92,66,
+2024,PL,Poland,https://immigrantinvest.com/passport-index/poland/,67.82,41,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,77.02,41,,61.97,49,,58.22,54,,75.32,38,
+2024,GR,Greece,https://immigrantinvest.com/passport-index/greece/,67.55,42,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,75.68,45,,60.23,57,,63.21,43,,73.45,44,
+2024,MU,Mauritius,https://immigrantinvest.com/passport-index/mauritius/,67.29,43,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,71.57,51,,67.28,36,,59.41,52,,68.14,59,
+2024,CR,Costa Rica,https://immigrantinvest.com/passport-index/costa-rica/,67.25,44,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,69.41,55,,60.59,55,,70.35,31,,76.84,33,
+2024,AE,United Arab Emirates,https://immigrantinvest.com/passport-index/united-arab-emirates/,67.18,45,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,73.85,48,,70.61,27,,42.57,85,,81.1,24,
+2024,QA,Qatar,https://immigrantinvest.com/passport-index/qatar/,66.91,46,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,62.44,66,,77.23,9,,48.58,69,,83.06,20,
+2024,HU,Hungary,https://immigrantinvest.com/passport-index/hungary/,66.55,47,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,77.16,40,,61.75,50,,52.4,59,,74.55,41,
+2024,CY,Cyprus,https://immigrantinvest.com/passport-index/cyprus/,66.39,48,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,65.83,64,,65.64,41,,64.66,37,,74.44,42,
+2024,HR,Croatia,https://immigrantinvest.com/passport-index/croatia/,66.29,49,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,78.37,38,,55.84,67,,58.37,53,,76.44,34,
+2024,KN,St. Kitts and Nevis,https://immigrantinvest.com/passport-index/st-kitts-and-nevis/,66.25,50,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,66.72,62,,67.4,35,,59.86,51,,73.33,45,
+2024,RO,Romania,https://immigrantinvest.com/passport-index/romania/,65.54,51,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,65.38,65,,66.7,38,,60.2,50,,72.7,48,
+2024,GD,Grenada,https://immigrantinvest.com/passport-index/grenada/,64.5,52,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,74.16,47,,55.26,70,,61.33,46,,69.43,55,
+2024,AG,Antigua and Barbuda,https://immigrantinvest.com/passport-index/antigua-and-barbuda/,64.13,53,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,68.64,57,,61.12,53,,55.44,56,,76.27,35,
+2024,TO,Tonga,https://immigrantinvest.com/passport-index/tonga/,63.77,54,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,76.09,44,,51.68,84,,64.43,38,,61.67,75,
+2024,DM,Dominica,https://immigrantinvest.com/passport-index/dominica/,62.76,55,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,66.14,63,,56.47,63,,64.08,39,,70.27,53,
+2024,BS,Bahamas,https://immigrantinvest.com/passport-index/bahamas/,62.55,56,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,70.53,54,,55.76,68,,55.06,57,,73.33,45,
+2024,IL,Israel,https://immigrantinvest.com/passport-index/israel/,62.53,57,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,68.1,59,,64.64,44,,50.03,68,,60.64,81,
+2024,LC,St. Lucia,https://immigrantinvest.com/passport-index/st-lucia/,61.95,58,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.16,61,,54.6,73,,61.18,47,,70.97,51,
+2024,WS,Samoa,https://immigrantinvest.com/passport-index/samoa/,61.84,59,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,70.88,53,,50.91,86,,65.45,36,,61.21,79,
+2024,MY,Malaysia,https://immigrantinvest.com/passport-index/malaysia/,60.97,60,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,67.92,60,,61.5,52,,46.94,74,,62.82,69,
+2024,SC,Seychelles,https://immigrantinvest.com/passport-index/seychelles/,60.29,61,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,70.92,52,,52.85,79,,50.35,67,,69,56,
+2024,BG,Bulgaria,https://immigrantinvest.com/passport-index/bulgaria/,57.45,62,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,61.23,67,,56.45,64,,47.47,71,,67.73,61,
+2024,BT,Bhutan,https://immigrantinvest.com/passport-index/bhutan/,55.17,63,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,47.28,86,,56.29,66,,60.55,48,,68.1,60,
+2024,MK,North Macedonia,https://immigrantinvest.com/passport-index/north-macedonia/,54.98,64,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,47.47,85,,62.25,48,,51.48,63,,62.8,70,
+2024,GE,Georgia,https://immigrantinvest.com/passport-index/georgia/,54.3,65,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.67,90,,65.05,43,,46.92,75,,58.2,86,
+2024,BW,Botswana,https://immigrantinvest.com/passport-index/botswana/,53.93,66,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,53.59,73,,51.8,83,,51.62,62,,67.17,62,
+2024,PA,Panama,https://immigrantinvest.com/passport-index/panama/,53.46,67,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,58.38,69,,46.9,93,,47.75,70,,70.6,52,
+2024,RS,Serbia,https://immigrantinvest.com/passport-index/serbia/,53.39,68,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,52.68,77,,59.35,59,,40.34,91,,61.06,80,
+2024,PY,Paraguay,https://immigrantinvest.com/passport-index/paraguay/,52.33,69,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,53.05,75,,56.37,65,,43.9,81,,52.52,102,
+2024,SA,Saudi Arabia,https://immigrantinvest.com/passport-index/saudi-arabia/,51.87,70,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,43.82,95,,70.25,28,,27.45,117,,64.52,65,
+2024,AL,Albania,https://immigrantinvest.com/passport-index/albania/,51.83,71,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,50.92,78,,54.03,75,,44.49,79,,62.02,72,
+2024,CV,Cape Verde,https://immigrantinvest.com/passport-index/cape-verde/,51.77,72,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,41.92,98,,55.14,71,,60.42,49,,57.13,88,
+2024,BH,Bahrain,https://immigrantinvest.com/passport-index/bahrain/,51.24,73,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,41.09,99,,71.79,24,,28.05,115,,61.25,78,
+2024,TT,Trinidad and Tobago,https://immigrantinvest.com/passport-index/trinidad-and-tobago/,51.18,74,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,57.71,70,,43.34,107,,46.22,76,,65.74,63,
+2024,BR,Brazil,https://immigrantinvest.com/passport-index/brazil/,51.04,75,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,53,76,,52.15,81,,43.93,80,,54.54,99,
+2024,MD,Moldova,https://immigrantinvest.com/passport-index/moldova/,50.65,76,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.68,96,,60.24,56,,47.15,72,,51.96,104,
+2024,DO,Dominican Republic,https://immigrantinvest.com/passport-index/dominican-republic/,50.01,77,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.04,106,,55.68,69,,55.82,55,,63.92,66,
+2024,PE,Peru,https://immigrantinvest.com/passport-index/peru/,49.78,78,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.54,79,,54.12,74,,42.77,84,,49.48,114,
+2024,SB,Solomon Islands,https://immigrantinvest.com/passport-index/solomon-islands/,49.61,79,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,61.22,68,,38.79,122,,51.46,64,,43.2,130,
+2024,VU,Vanuatu,https://immigrantinvest.com/passport-index/vanuatu/,49.55,80,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.58,92,,50.8,88,,51.36,65,,51.96,104,
+2024,JM,Jamaica,https://immigrantinvest.com/passport-index/jamaica/,47.86,81,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,40.45,101,,50.38,90,,52.09,60,,56.46,90,
+2024,NA,Namibia,https://immigrantinvest.com/passport-index/namibia/,47.77,82,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,38.98,103,,52.67,80,,53.33,58,,50.21,110,
+2024,MN,Mongolia,https://immigrantinvest.com/passport-index/mongolia/,47.75,83,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,38.52,104,,52.03,82,,51.08,66,,58.43,85,
+2024,CO,Colombia,https://immigrantinvest.com/passport-index/colombia/,47.64,84,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,47.03,87,,51.59,85,,40.35,90,,50.53,108,
+2024,GT,Guatemala,https://immigrantinvest.com/passport-index/guatemala/,47.37,85,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.88,89,,53.58,77,,38.41,94,,45.22,125,
+2024,AM,Armenia,https://immigrantinvest.com/passport-index/armenia/,47.2,86,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.2,109,,57.52,61,,45.32,77,,53.32,100,
+2024,FJ,Fiji,https://immigrantinvest.com/passport-index/fiji/,46.81,87,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,49.27,80,,43.25,108,,43.04,83,,58.2,86,
+2024,KZ,Kazakhstan,https://immigrantinvest.com/passport-index/kazakhstan/,45.31,88,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.01,115,,61.02,54,,32.35,104,,55.75,92,
+2024,MX,Mexico,https://immigrantinvest.com/passport-index/mexico/,44.98,89,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,46.59,91,,45.89,97,,37.3,95,,51.5,106,
+2024,SR,Suriname,https://immigrantinvest.com/passport-index/suriname/,43.33,90,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,42.13,97,,38.55,125,,44.64,78,,61.67,75,
+2024,EC,Ecuador,https://immigrantinvest.com/passport-index/ecuador/,43.29,91,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,37.48,105,,45.49,101,,43.89,82,,54.74,97,
+2024,GH,Ghana,https://immigrantinvest.com/passport-index/ghana/,43,92,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,33.73,117,,50.82,87,,47.07,73,,39.97,139,
+2024,ID,Indonesia,https://immigrantinvest.com/passport-index/indonesia/,42.74,93,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.35,127,,56.49,62,,40.7,89,,42.02,132,
+2024,UA,Ukraine,https://immigrantinvest.com/passport-index/ukraine/,42.6,94,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.67,107,,50.73,89,,36.41,96,,47.24,119,
+2024,JO,Jordan,https://immigrantinvest.com/passport-index/jordan/,41.57,95,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.03,124,,55.1,72,,32.33,105,,49.57,112,
+2024,TH,Thailand,https://immigrantinvest.com/passport-index/thailand/,40.83,96,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.45,126,,53.18,78,,31.78,107,,52.01,103,
+2024,CU,Cuba,https://immigrantinvest.com/passport-index/cuba/,40.69,97,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,34.95,113,,40.56,113,,39.49,92,,63.65,68,
+2024,ZA,South Africa,https://immigrantinvest.com/passport-index/south-africa/,40.4,98,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,33.95,116,,45.56,99,,41.61,88,,42.53,131,
+2024,UZ,Uzbekistan,https://immigrantinvest.com/passport-index/uzbekistan/,40.14,99,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.18,134,,53.68,76,,33.75,101,,47.43,118,
+2024,CN,China,https://immigrantinvest.com/passport-index/china/,39.37,100,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,36.48,108,,45.91,96,,25.29,125,,54.76,96,
+2024,HN,Honduras,https://immigrantinvest.com/passport-index/honduras/,39.37,100,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,35.77,111,,45.54,100,,34.69,99,,39.77,140,
+2024,NI,Nicaragua,https://immigrantinvest.com/passport-index/nicaragua/,38.67,102,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,45.1,93,,36.15,133,,27.28,118,,47.8,117,
+2024,ZM,Zambia,https://immigrantinvest.com/passport-index/zambia/,38.4,103,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,30.46,125,,43.93,105,,41.93,87,,39.74,141,
+2024,MW,Malawi,https://immigrantinvest.com/passport-index/malawi/,38.28,104,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.31,119,,45.14,102,,41.96,86,,27.82,166,
+2024,TN,Tunisia,https://immigrantinvest.com/passport-index/tunisia/,37.72,105,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.59,132,,47.44,92,,32.24,106,,46.61,120,
+2024,GM,Gambia,https://immigrantinvest.com/passport-index/gambia/,36.96,106,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.91,118,,40.02,117,,39.18,93,,35.98,147,
+2024,BY,Belarus,https://immigrantinvest.com/passport-index/belarus/,36.93,107,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.47,128,,45.87,98,,24.53,128,,56.54,89,
+2024,MA,Morocco,https://immigrantinvest.com/passport-index/morocco/,36.89,108,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,29.19,130,,46.54,95,,30.08,110,,43.7,129,
+2024,KG,Kyrgyzstan,https://immigrantinvest.com/passport-index/kyrgyzstan/,36.57,109,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.17,149,,49.03,91,,32.5,103,,40.97,135,
+2024,SN,Senegal,https://immigrantinvest.com/passport-index/senegal/,36.19,110,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.14,121,,39.82,119,,35.77,97,,38.52,143,
+2024,LK,Sri Lanka,https://immigrantinvest.com/passport-index/sri-lanka/,34.78,111,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.28,148,,43.9,106,,30.27,109,,45.1,127,
+2024,NP,Nepal,https://immigrantinvest.com/passport-index/nepal/,34.77,112,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.43,136,,41.46,111,,35.52,98,,35.51,150,
+2024,TM,Turkmenistan,https://immigrantinvest.com/passport-index/turkmenistan/,34.64,113,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.63,147,,41.67,110,,27.98,116,,54.83,94,
+2024,LA,Laos,https://immigrantinvest.com/passport-index/laos/,34.53,114,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,31.69,122,,36.66,131,,28.54,114,,49.01,115,
+2024,VN,Vietnam,https://immigrantinvest.com/passport-index/vietnam/,34.48,115,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,32.16,120,,38.71,124,,23.47,132,,49.77,111,
+2024,PH,Philippines,https://immigrantinvest.com/passport-index/philippines/,33.65,116,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.82,151,,44.2,103,,29.05,112,,36.82,145,
+2024,TR,Türkiye,https://immigrantinvest.com/passport-index/turkey/,33.18,117,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.44,133,,39.97,118,,19.58,139,,53.18,101,
+2024,KH,Cambodia,https://immigrantinvest.com/passport-index/cambodia/,32.95,118,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.25,144,,41.19,112,,25.74,124,,41.92,133,
+2024,EG,Egypt,https://immigrantinvest.com/passport-index/egypt/,32.67,119,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.29,162,,46.6,94,,20.55,137,,44.5,128,
+2024,RU,Russia,https://immigrantinvest.com/passport-index/russia/,32.6,120,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.26,138,,39.06,121,,19.32,140,,55.29,93,
+2024,BJ,Benin,https://immigrantinvest.com/passport-index/benin/,32.44,121,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,27.32,137,,39.16,120,,30.82,108,,30.1,163,
+2024,SL,Sierra Leone,https://immigrantinvest.com/passport-index/sierra-leone/,31.64,122,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.7,142,,35.65,136,,33.59,102,,31.01,159,
+2024,TJ,Tajikistan,https://immigrantinvest.com/passport-index/tajikistan/,31.56,123,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.55,161,,44.2,103,,23.53,131,,34.93,154,
+2024,GA,Gabon,https://immigrantinvest.com/passport-index/gabon/,31.51,124,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.48,143,,32.96,140,,26.24,121,,54.6,98,
+2024,KE,Kenya,https://immigrantinvest.com/passport-index/kenya/,31.27,125,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.68,146,,40.3,115,,25.82,123,,30.11,162,
+2024,TZ,Tanzania,https://immigrantinvest.com/passport-index/tanzania/,30.71,126,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.85,141,,37.64,128,,23.86,130,,33.63,157,
+2024,MR,Mauritania,https://immigrantinvest.com/passport-index/mauritania/,30.55,127,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.84,145,,33.59,139,,29.31,111,,38.87,142,
+2024,LR,Liberia,https://immigrantinvest.com/passport-index/liberia/,30.5,128,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,24.75,152,,35.91,135,,34.26,100,,24.15,175,
+2024,LB,Lebanon,https://immigrantinvest.com/passport-index/lebanon/,29.9,129,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.19,173,,40.4,114,,26.14,122,,41.64,134,
+2024,BD,Bangladesh,https://immigrantinvest.com/passport-index/bangladesh/,29.84,130,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.18,170,,41.84,109,,24.71,127,,35.45,151,
+2024,AO,Angola,https://immigrantinvest.com/passport-index/angola/,29.5,131,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,21.86,165,,37.14,130,,25.06,126,,38.44,144,
+2024,DZ,Algeria,https://immigrantinvest.com/passport-index/algeria/,29.45,132,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.77,158,,36.03,134,,21.26,135,,46.2,122,
+2024,CI,Côte d’Ivoire,https://immigrantinvest.com/passport-index/cote-divoire/,29.4,133,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,25.08,150,,34.05,138,,26.44,120,,34.19,155,
+2024,TG,Togo,https://immigrantinvest.com/passport-index/togo/,28.97,134,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.65,155,,38.76,123,,22.71,133,,25.86,171,
+2024,SZ,Eswatini,https://immigrantinvest.com/passport-index/eswatini/,28.9,135,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,26.95,140,,34.42,137,,16.8,145,,40.58,136,
+2024,MG,Madagascar,https://immigrantinvest.com/passport-index/madagascar/,28.7,136,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.13,156,,37.48,129,,27.1,119,,20.71,179,
+2024,GW,Guinea-Bissau,https://immigrantinvest.com/passport-index/guinea-bissau/,28.06,137,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.21,163,,32.74,142,,28.91,113,,30.41,161,
+2024,NE,Niger,https://immigrantinvest.com/passport-index/niger/,27.79,138,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.01,164,,38.25,126,,24.44,129,,18.13,181,
+2024,BF,Burkina Faso,https://immigrantinvest.com/passport-index/burkina-faso/,27.78,139,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,21.41,167,,40.13,116,,20.82,136,,20.78,178,
+2024,CG,Congo (Brazzaville),https://immigrantinvest.com/passport-index/congo-brazzaville/,26.14,140,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,23.69,154,,26.9,149,,22.01,134,,40.32,138,
+2024,ET,Ethiopia,https://immigrantinvest.com/passport-index/ethiopia/,25.88,141,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,18.87,172,,37.65,127,,19.14,141,,22.73,176,
+2024,PK,Pakistan,https://immigrantinvest.com/passport-index/pakistan/,25.74,142,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.91,174,,36.46,132,,20.34,138,,26.39,168,
+2024,VE,Venezuela,https://immigrantinvest.com/passport-index/venezuela/,24.22,143,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,28.79,131,,24.75,151,,9.71,152,,35.37,152,
+2024,UG,Uganda,https://immigrantinvest.com/passport-index/uganda/,24.15,144,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,22.61,159,,31.24,144,,14.1,146,,24.85,173,
+2024,NG,Nigeria,https://immigrantinvest.com/passport-index/nigeria/,23.68,145,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.54,178,,32.96,140,,16.96,144,,26.15,170,
+2024,ZW,Zimbabwe,https://immigrantinvest.com/passport-index/zimbabwe/,23.67,146,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19.52,169,,27.8,148,,18.62,142,,33.79,156,
+2024,MZ,Mozambique,https://immigrantinvest.com/passport-index/mozambique/,22.5,147,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,19,171,,30.49,145,,17.06,143,,17.64,183,
+2024,ML,Mali,https://immigrantinvest.com/passport-index/mali/,21.94,148,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.88,175,,31.7,143,,13.87,147,,18.11,182,
+2024,CM,Cameroon,https://immigrantinvest.com/passport-index/cameroon/,20.97,149,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.5,179,,28.3,147,,11.31,149,,26.76,167,
+2024,TD,Chad,https://immigrantinvest.com/passport-index/chad/,19.99,150,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,16.83,181,,29.52,146,,10.45,151,,16.8,184,
+2024,HT,Haiti,https://immigrantinvest.com/passport-index/haiti/,19.02,151,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,17.82,176,,23.26,153,,10.8,150,,24.84,174,
+2024,CF,Central African Republic,https://immigrantinvest.com/passport-index/central-african-republic/,17.25,152,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,15.18,183,,24.5,152,,12.72,148,,8.15,188,
+2024,MM,Myanmar,https://immigrantinvest.com/passport-index/myanmar/,16.79,153,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,14.66,186,,25.32,150,,1.47,154,,25.06,172,
+2024,CD,Congo (Kinshasa),https://immigrantinvest.com/passport-index/congo-kinshasa/,15.65,154,,1,travel_freedom+asset_protection+plan_b+quality_of_life,,14.71,185,,20.47,154,,8.74,153,,15.89,186,
+2024,AF,Afghanistan,https://immigrantinvest.com/passport-index/afghanistan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.06,192,,,,,,,,16.59,185,
+2024,AR,Argentina,https://immigrantinvest.com/passport-index/argentina/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",57.54,71,,,,,,,,61.86,73,
+2024,AZ,Azerbaijan,https://immigrantinvest.com/passport-index/azerbaijan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",27.15,139,,,,,,,,50.52,109,
+2024,BZ,Belize,https://immigrantinvest.com/passport-index/belize/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",48.09,83,,,,,,,,59.45,83,
+2024,BO,Bolivia,https://immigrantinvest.com/passport-index/bolivia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",27.46,135,,,,,,,,48.2,116,
+2024,BA,Bosnia and Herzegovina,https://immigrantinvest.com/passport-index/bosnia-and-herzegovina/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",48.2,82,,,,,,,,56.43,91,
+2024,BI,Burundi,https://immigrantinvest.com/passport-index/burundi/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",16.94,180,,,,,,,,13.03,187,
+2024,KM,Comoros,https://immigrantinvest.com/passport-index/comoros/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",22.59,160,,,,,,,,32.96,158,
+2024,DJ,Djibouti,https://immigrantinvest.com/passport-index/djibouti/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",22.96,157,,,,,,,,35.19,153,
+2024,SV,El Salvador,https://immigrantinvest.com/passport-index/el-salvador/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",40.12,102,,,,,,,,49.49,113,
+2024,GQ,Equatorial Guinea,https://immigrantinvest.com/passport-index/equatorial-guinea/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",21.67,166,,,,,,,,45.15,126,
+2024,ER,Eritrea,https://immigrantinvest.com/passport-index/eritrea/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",16.34,182,,,,,,,,22.53,177,
+2024,GN,Guinea,https://immigrantinvest.com/passport-index/guinea/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",20.72,168,,,,,,,,26.25,169,
+2024,GY,Guyana,https://immigrantinvest.com/passport-index/guyana/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",44.4,94,,,,,,,,65.69,64,
+2024,IN,India,https://immigrantinvest.com/passport-index/india/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",29.47,128,,,,,,,,36.82,145,
+2024,IR,Iran,https://immigrantinvest.com/passport-index/iran/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",17.55,177,,,,,,,,45.84,123,
+2024,IQ,Iraq,https://immigrantinvest.com/passport-index/iraq/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",13.2,189,,,,,,,,35.91,148,
+2024,KI,Kiribati,https://immigrantinvest.com/passport-index/kiribati/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",69.06,56,,,,,,,,51.33,107,
+2024,KW,Kuwait,https://immigrantinvest.com/passport-index/kuwait/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",47.73,84,,,,,,,,68.43,58,
+2024,LS,Lesotho,https://immigrantinvest.com/passport-index/lesotho/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",31.12,123,,,,,,,,29.09,164,
+2024,LY,Libya,https://immigrantinvest.com/passport-index/libya/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",13.76,188,,,,,,,,40.35,137,
+2024,MV,Maldives,https://immigrantinvest.com/passport-index/maldives/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",54.08,72,,,,,,,,61.72,74,
+2024,MH,Marshall Islands,https://immigrantinvest.com/passport-index/marshall-islands/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",81.85,34,,,,,,,,58.5,84,
+2024,FM,Micronesia,https://immigrantinvest.com/passport-index/micronesia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",83.44,29,,,,,,,,54.79,95,
+2024,ME,Montenegro,https://immigrantinvest.com/passport-index/montenegro/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",46.93,88,,,,,,,,62.23,71,
+2024,NR,Nauru,https://immigrantinvest.com/passport-index/nauru/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",53.16,74,,,,,,,,60.07,82,
+2024,KP,North Korea,https://immigrantinvest.com/passport-index/north-korea/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",24.68,153,,,,,,,,,,
+2024,OM,Oman,https://immigrantinvest.com/passport-index/oman/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",49.03,81,,,,,,,,70.19,54,
+2024,PG,Papua New Guinea,https://immigrantinvest.com/passport-index/papua-new-guinea/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",35.95,110,,,,,,,,30.61,160,
+2024,RW,Rwanda,https://immigrantinvest.com/passport-index/rwanda/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",34.27,114,,,,,,,,35.79,149,
+2024,SO,Somalia,https://immigrantinvest.com/passport-index/somalia/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",12.11,191,,,,,,,,7.49,189,
+2024,SS,South Sudan,https://immigrantinvest.com/passport-index/south-sudan/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",14.08,187,,,,,,,,,,
+2024,VC,St. Vincent and Grenadines,https://immigrantinvest.com/passport-index/st-vincent-and-grenadines/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",68.47,58,,,,,,,,68.67,57,
+2024,SD,Sudan,https://immigrantinvest.com/passport-index/sudan/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",14.88,184,,,,,,,,20.45,180,
+2024,SY,Syria,https://immigrantinvest.com/passport-index/syria/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",11.46,193,,,,,,,,28.24,165,
+2024,ST,São Tomé and Príncipe,https://immigrantinvest.com/passport-index/sao-tome-and-principe/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",34.96,112,,,,,,,,46.58,121,
+2024,TL,Timor-Leste,https://immigrantinvest.com/passport-index/timor-leste/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",40.92,100,,,,,,,,45.53,124,
+2024,TV,Tuvalu,https://immigrantinvest.com/passport-index/tuvalu/,,,,0.45,travel_freedom+quality_of_life,"available ratings cover 45% of the index weight, below the 50% threshold",72.26,50,,,,,,,,61.44,77,
+2024,YE,Yemen,https://immigrantinvest.com/passport-index/yemen/,,,,0.35,travel_freedom,"available ratings cover 35% of the index weight, below the 50% threshold",12.13,190,,,,,,,,,,

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Passport Ranking by Immigrant Invest"
+abstract: >-
+  Ranking of the ordinary passports of 193 countries on travel freedom,
+  asset protection, Plan B resilience and quality of life. Includes the
+  composite Passport Index score, the four sub-index scores, their ranks
+  and year-on-year rank changes. Input values from third-party sources are
+  not included.
+authors:
+  - name: "Immigrant Invest Research"
+  - given-names: Elena
+    family-names: Ruda
+    affiliation: "Immigrant Invest"
+version: "2026.2"
+doi: 10.5281/zenodo.24782079
+date-released: "2026-12-14"
+license: CC-BY-4.0
+url: "https://immigrantinvest.com/passport-index/"
+repository: "https://github.com/immigrantinvest/passport-ranking"
+keywords:
+  - passport ranking
+  - passport index
+  - visa-free travel
+  - travel freedom
+  - asset protection
+  - plan b
+  - quality of life
+  - open data
+references:
+  - type: report
+    title: "Passport Ranking by Immigrant Invest 2026: Methodology"
+    version: "2.0"
+    authors:
+      - name: "Immigrant Invest Research"
+    url: "https://immigrantinvest.com/passport-index/methodology/"
+preferred-citation:
+  type: dataset
+  title: "Passport Ranking by Immigrant Invest 2026"
+  authors:
+    - name: "Immigrant Invest Research"
+  publisher:
+    name: "Immigrant Invest"
+  year: 2026
+  version: "2026.2"
+  doi: 10.5281/zenodo.24782079
+  url: "https://immigrantinvest.com/passport-index/"
+  license: CC-BY-4.0
+  notes: "Methodology version 2.0, release 2026.2"

@@ -1,0 +1,6388 @@
+{
+  "title": "Passport Ranking by Immigrant Invest, 2025 edition",
+  "edition": 2025,
+  "methodology_version": "2.0",
+  "data_revision": "2025.1",
+  "schema_version": "2.0.0",
+  "recomputed": true,
+  "publisher": "Immigrant Invest",
+  "homepage": "https://immigrantinvest.com/passport-index/",
+  "methodology": "https://immigrantinvest.com/passport-index/methodology/",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Passport Ranking by Immigrant Invest, 2025 edition (methodology v2.0). Immigrant Invest. https://immigrantinvest.com/passport-index/methodology/",
+  "third_party_notices": [
+    "FATF (2026), Consolidated assessment ratings (2013 methodology), https://www.fatf-gafi.org/en/publications/Mutualevaluations/Assessment-ratings.html (accessed on 3 November 2026). This is an adaptation of an original work by the Financial Action Task Force (FATF). The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the FATF or of its Members or of its Secretariat."
+  ],
+  "countries": [
+    {
+      "iso2": "LI",
+      "country": "Liechtenstein",
+      "profile_url": "https://immigrantinvest.com/passport-index/liechtenstein/",
+      "passport_index": {
+        "score": 89.39,
+        "rank": 1,
+        "rank_change": 0,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 97.58,
+        "rank": 1,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 80.51,
+        "rank": 1,
+        "rank_change": 1
+      },
+      "plan_b": {
+        "score": 85.38,
+        "rank": 2,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 99.8,
+        "rank": 1,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "NZ",
+      "country": "New Zealand",
+      "profile_url": "https://immigrantinvest.com/passport-index/new-zealand/",
+      "passport_index": {
+        "score": 87.34,
+        "rank": 2,
+        "rank_change": 2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 96.52,
+        "rank": 2,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 78.32,
+        "rank": 4,
+        "rank_change": 2
+      },
+      "plan_b": {
+        "score": 87.76,
+        "rank": 1,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 85.91,
+        "rank": 13,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "LU",
+      "country": "Luxembourg",
+      "profile_url": "https://immigrantinvest.com/passport-index/luxembourg/",
+      "passport_index": {
+        "score": 86.06,
+        "rank": 3,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 94.39,
+        "rank": 7,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 76.83,
+        "rank": 11,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 84.22,
+        "rank": 3,
+        "rank_change": 1
+      },
+      "quality_of_life": {
+        "score": 92.86,
+        "rank": 4,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "AD",
+      "country": "Andorra",
+      "profile_url": "https://immigrantinvest.com/passport-index/andorra/",
+      "passport_index": {
+        "score": 86.02,
+        "rank": 4,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 94.79,
+        "rank": 4,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 79.79,
+        "rank": 3,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 76.34,
+        "rank": 17,
+        "rank_change": -3
+      },
+      "quality_of_life": {
+        "score": 96.46,
+        "rank": 2,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "CH",
+      "country": "Switzerland",
+      "profile_url": "https://immigrantinvest.com/passport-index/switzerland/",
+      "passport_index": {
+        "score": 85.88,
+        "rank": 5,
+        "rank_change": 1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 94.58,
+        "rank": 6,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 77.34,
+        "rank": 8,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 83.09,
+        "rank": 6,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 90.9,
+        "rank": 5,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "NO",
+      "country": "Norway",
+      "profile_url": "https://immigrantinvest.com/passport-index/norway/",
+      "passport_index": {
+        "score": 85.36,
+        "rank": 6,
+        "rank_change": 1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 93.74,
+        "rank": 11,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 77,
+        "rank": 10,
+        "rank_change": 1
+      },
+      "plan_b": {
+        "score": 83.14,
+        "rank": 5,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 89.75,
+        "rank": 6,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "SM",
+      "country": "San Marino",
+      "profile_url": "https://immigrantinvest.com/passport-index/san-marino/",
+      "passport_index": {
+        "score": 84.55,
+        "rank": 7,
+        "rank_change": -2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 93.9,
+        "rank": 10,
+        "rank_change": -8
+      },
+      "asset_protection": {
+        "score": 72.38,
+        "rank": 25,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 83.71,
+        "rank": 4,
+        "rank_change": 1
+      },
+      "quality_of_life": {
+        "score": 96.07,
+        "rank": 3,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "IE",
+      "country": "Ireland",
+      "profile_url": "https://immigrantinvest.com/passport-index/ireland/",
+      "passport_index": {
+        "score": 83.34,
+        "rank": 8,
+        "rank_change": 7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 92,
+        "rank": 14,
+        "rank_change": 9
+      },
+      "asset_protection": {
+        "score": 75.3,
+        "rank": 14,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 80.03,
+        "rank": 9,
+        "rank_change": 4
+      },
+      "quality_of_life": {
+        "score": 87.8,
+        "rank": 9,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "MC",
+      "country": "Monaco",
+      "profile_url": "https://immigrantinvest.com/passport-index/monaco/",
+      "passport_index": {
+        "score": 82.69,
+        "rank": 9,
+        "rank_change": 2,
+        "weight_applied": 0.9,
+        "components_used": "travel_freedom+asset_protection+plan_b",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 94.7,
+        "rank": 5,
+        "rank_change": 8
+      },
+      "asset_protection": {
+        "score": 77.27,
+        "rank": 9,
+        "rank_change": -5
+      },
+      "plan_b": {
+        "score": 71.14,
+        "rank": 30,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      }
+    },
+    {
+      "iso2": "NL",
+      "country": "Netherlands",
+      "profile_url": "https://immigrantinvest.com/passport-index/netherlands/",
+      "passport_index": {
+        "score": 82.46,
+        "rank": 10,
+        "rank_change": 0,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 91.21,
+        "rank": 16,
+        "rank_change": -12
+      },
+      "asset_protection": {
+        "score": 74.67,
+        "rank": 15,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 80.07,
+        "rank": 8,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 83.9,
+        "rank": 20,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "SG",
+      "country": "Singapore",
+      "profile_url": "https://immigrantinvest.com/passport-index/singapore/",
+      "passport_index": {
+        "score": 82.43,
+        "rank": 11,
+        "rank_change": -2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 94.13,
+        "rank": 9,
+        "rank_change": -8
+      },
+      "asset_protection": {
+        "score": 80.05,
+        "rank": 2,
+        "rank_change": -1
+      },
+      "plan_b": {
+        "score": 62.79,
+        "rank": 47,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 89.07,
+        "rank": 8,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "EE",
+      "country": "Estonia",
+      "profile_url": "https://immigrantinvest.com/passport-index/estonia/",
+      "passport_index": {
+        "score": 82.36,
+        "rank": 12,
+        "rank_change": 2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 90.91,
+        "rank": 18,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 77.69,
+        "rank": 5,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 75.74,
+        "rank": 21,
+        "rank_change": -1
+      },
+      "quality_of_life": {
+        "score": 82.04,
+        "rank": 23,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "FI",
+      "country": "Finland",
+      "profile_url": "https://immigrantinvest.com/passport-index/finland/",
+      "passport_index": {
+        "score": 82.3,
+        "rank": 13,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 92.43,
+        "rank": 13,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 73.16,
+        "rank": 20,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 79.65,
+        "rank": 11,
+        "rank_change": -8
+      },
+      "quality_of_life": {
+        "score": 84.15,
+        "rank": 19,
+        "rank_change": -10
+      }
+    },
+    {
+      "iso2": "AU",
+      "country": "Australia",
+      "profile_url": "https://immigrantinvest.com/passport-index/australia/",
+      "passport_index": {
+        "score": 82.15,
+        "rank": 14,
+        "rank_change": 4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 91.47,
+        "rank": 15,
+        "rank_change": 3
+      },
+      "asset_protection": {
+        "score": 74.04,
+        "rank": 16,
+        "rank_change": 5
+      },
+      "plan_b": {
+        "score": 78.98,
+        "rank": 12,
+        "rank_change": 3
+      },
+      "quality_of_life": {
+        "score": 84.25,
+        "rank": 18,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "DK",
+      "country": "Denmark",
+      "profile_url": "https://immigrantinvest.com/passport-index/denmark/",
+      "passport_index": {
+        "score": 82.09,
+        "rank": 15,
+        "rank_change": 2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 93.51,
+        "rank": 12,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 70.71,
+        "rank": 29,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 80,
+        "rank": 10,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 86.13,
+        "rank": 12,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "IS",
+      "country": "Iceland",
+      "profile_url": "https://immigrantinvest.com/passport-index/iceland/",
+      "passport_index": {
+        "score": 81.34,
+        "rank": 16,
+        "rank_change": 0,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 94.22,
+        "rank": 8,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 67.95,
+        "rank": 33,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 78.08,
+        "rank": 15,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 89.64,
+        "rank": 7,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "JP",
+      "country": "Japan",
+      "profile_url": "https://immigrantinvest.com/passport-index/japan/",
+      "passport_index": {
+        "score": 81.32,
+        "rank": 17,
+        "rank_change": 3,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 95.4,
+        "rank": 3,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 67.21,
+        "rank": 38,
+        "rank_change": 1
+      },
+      "plan_b": {
+        "score": 78.29,
+        "rank": 14,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 87.51,
+        "rank": 10,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "DE",
+      "country": "Germany",
+      "profile_url": "https://immigrantinvest.com/passport-index/germany/",
+      "passport_index": {
+        "score": 80.43,
+        "rank": 18,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 90,
+        "rank": 20,
+        "rank_change": -15
+      },
+      "asset_protection": {
+        "score": 72.46,
+        "rank": 24,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 76.26,
+        "rank": 18,
+        "rank_change": -1
+      },
+      "quality_of_life": {
+        "score": 83.23,
+        "rank": 22,
+        "rank_change": -5
+      }
+    },
+    {
+      "iso2": "SE",
+      "country": "Sweden",
+      "profile_url": "https://immigrantinvest.com/passport-index/sweden/",
+      "passport_index": {
+        "score": 80.31,
+        "rank": 19,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 86.11,
+        "rank": 28,
+        "rank_change": -14
+      },
+      "asset_protection": {
+        "score": 72.84,
+        "rank": 22,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 80.77,
+        "rank": 7,
+        "rank_change": 1
+      },
+      "quality_of_life": {
+        "score": 85.21,
+        "rank": 15,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "CZ",
+      "country": "Czechia",
+      "profile_url": "https://immigrantinvest.com/passport-index/czechia/",
+      "passport_index": {
+        "score": 80.04,
+        "rank": 20,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 86.46,
+        "rank": 27,
+        "rank_change": -8
+      },
+      "asset_protection": {
+        "score": 73.91,
+        "rank": 19,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 77.03,
+        "rank": 16,
+        "rank_change": 6
+      },
+      "quality_of_life": {
+        "score": 85.02,
+        "rank": 16,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "AT",
+      "country": "Austria",
+      "profile_url": "https://immigrantinvest.com/passport-index/austria/",
+      "passport_index": {
+        "score": 78.85,
+        "rank": 21,
+        "rank_change": 4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 91.12,
+        "rank": 17,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 67.38,
+        "rank": 37,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 75.01,
+        "rank": 23,
+        "rank_change": -2
+      },
+      "quality_of_life": {
+        "score": 83.77,
+        "rank": 21,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "CA",
+      "country": "Canada",
+      "profile_url": "https://immigrantinvest.com/passport-index/canada/",
+      "passport_index": {
+        "score": 78.82,
+        "rank": 22,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 83.49,
+        "rank": 36,
+        "rank_change": -6
+      },
+      "asset_protection": {
+        "score": 75.44,
+        "rank": 13,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 76.01,
+        "rank": 20,
+        "rank_change": 3
+      },
+      "quality_of_life": {
+        "score": 79.92,
+        "rank": 28,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "GB",
+      "country": "United Kingdom",
+      "profile_url": "https://immigrantinvest.com/passport-index/united-kingdom/",
+      "passport_index": {
+        "score": 78.15,
+        "rank": 23,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 81.21,
+        "rank": 42,
+        "rank_change": -6
+      },
+      "asset_protection": {
+        "score": 75.77,
+        "rank": 12,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 76.16,
+        "rank": 19,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 79.75,
+        "rank": 30,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "LT",
+      "country": "Lithuania",
+      "profile_url": "https://immigrantinvest.com/passport-index/lithuania/",
+      "passport_index": {
+        "score": 77.97,
+        "rank": 24,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 85.66,
+        "rank": 29,
+        "rank_change": -8
+      },
+      "asset_protection": {
+        "score": 71.49,
+        "rank": 27,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 74.32,
+        "rank": 24,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 81.05,
+        "rank": 25,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "BN",
+      "country": "Brunei",
+      "profile_url": "https://immigrantinvest.com/passport-index/brunei/",
+      "passport_index": {
+        "score": 77.74,
+        "rank": 25,
+        "rank_change": 2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 88.7,
+        "rank": 24,
+        "rank_change": -8
+      },
+      "asset_protection": {
+        "score": 77.37,
+        "rank": 7,
+        "rank_change": 3
+      },
+      "plan_b": {
+        "score": 55.4,
+        "rank": 63,
+        "rank_change": -2
+      },
+      "quality_of_life": {
+        "score": 85.33,
+        "rank": 14,
+        "rank_change": 9
+      }
+    },
+    {
+      "iso2": "KR",
+      "country": "South Korea",
+      "profile_url": "https://immigrantinvest.com/passport-index/south-korea/",
+      "passport_index": {
+        "score": 77.59,
+        "rank": 26,
+        "rank_change": 4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 90.78,
+        "rank": 19,
+        "rank_change": 8
+      },
+      "asset_protection": {
+        "score": 67.72,
+        "rank": 35,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 70.32,
+        "rank": 32,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 80.54,
+        "rank": 27,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "PT",
+      "country": "Portugal",
+      "profile_url": "https://immigrantinvest.com/passport-index/portugal/",
+      "passport_index": {
+        "score": 77.24,
+        "rank": 27,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 89.25,
+        "rank": 21,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 65.44,
+        "rank": 45,
+        "rank_change": -5
+      },
+      "plan_b": {
+        "score": 75.54,
+        "rank": 22,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 79.9,
+        "rank": 29,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "BE",
+      "country": "Belgium",
+      "profile_url": "https://immigrantinvest.com/passport-index/belgium/",
+      "passport_index": {
+        "score": 76.82,
+        "rank": 28,
+        "rank_change": 1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 86.54,
+        "rank": 26,
+        "rank_change": 11
+      },
+      "asset_protection": {
+        "score": 69.31,
+        "rank": 30,
+        "rank_change": -1
+      },
+      "plan_b": {
+        "score": 72.13,
+        "rank": 27,
+        "rank_change": -1
+      },
+      "quality_of_life": {
+        "score": 78.42,
+        "rank": 32,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "LV",
+      "country": "Latvia",
+      "profile_url": "https://immigrantinvest.com/passport-index/latvia/",
+      "passport_index": {
+        "score": 76.78,
+        "rank": 29,
+        "rank_change": 3,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 89.17,
+        "rank": 22,
+        "rank_change": 11
+      },
+      "asset_protection": {
+        "score": 68.73,
+        "rank": 31,
+        "rank_change": 1
+      },
+      "plan_b": {
+        "score": 69.87,
+        "rank": 35,
+        "rank_change": -1
+      },
+      "quality_of_life": {
+        "score": 75.38,
+        "rank": 42,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "MT",
+      "country": "Malta",
+      "profile_url": "https://immigrantinvest.com/passport-index/malta/",
+      "passport_index": {
+        "score": 76.21,
+        "rank": 30,
+        "rank_change": 1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 88.74,
+        "rank": 23,
+        "rank_change": 9
+      },
+      "asset_protection": {
+        "score": 63.69,
+        "rank": 51,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 71.18,
+        "rank": 29,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 86.2,
+        "rank": 11,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "FR",
+      "country": "France",
+      "profile_url": "https://immigrantinvest.com/passport-index/france/",
+      "passport_index": {
+        "score": 76.17,
+        "rank": 31,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 83.64,
+        "rank": 35,
+        "rank_change": -9
+      },
+      "asset_protection": {
+        "score": 72.02,
+        "rank": 26,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 70.86,
+        "rank": 31,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 75.2,
+        "rank": 43,
+        "rank_change": -6
+      }
+    },
+    {
+      "iso2": "SI",
+      "country": "Slovenia",
+      "profile_url": "https://immigrantinvest.com/passport-index/slovenia/",
+      "passport_index": {
+        "score": 74.84,
+        "rank": 32,
+        "rank_change": 4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 88.52,
+        "rank": 25,
+        "rank_change": 10
+      },
+      "asset_protection": {
+        "score": 62.23,
+        "rank": 54,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 69.7,
+        "rank": 36,
+        "rank_change": -1
+      },
+      "quality_of_life": {
+        "score": 81.36,
+        "rank": 24,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "ES",
+      "country": "Spain",
+      "profile_url": "https://immigrantinvest.com/passport-index/spain/",
+      "passport_index": {
+        "score": 74.83,
+        "rank": 33,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 84.26,
+        "rank": 31,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 67.87,
+        "rank": 34,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 70.04,
+        "rank": 33,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 75.82,
+        "rank": 39,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "IT",
+      "country": "Italy",
+      "profile_url": "https://immigrantinvest.com/passport-index/italy/",
+      "passport_index": {
+        "score": 74.8,
+        "rank": 34,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 84.58,
+        "rank": 30,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 65.23,
+        "rank": 47,
+        "rank_change": -1
+      },
+      "plan_b": {
+        "score": 72.45,
+        "rank": 26,
+        "rank_change": 4
+      },
+      "quality_of_life": {
+        "score": 78.76,
+        "rank": 31,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "US",
+      "country": "United States",
+      "profile_url": "https://immigrantinvest.com/passport-index/united-states/",
+      "passport_index": {
+        "score": 72.54,
+        "rank": 35,
+        "rank_change": 0,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 76.48,
+        "rank": 44,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 74.03,
+        "rank": 17,
+        "rank_change": -1
+      },
+      "plan_b": {
+        "score": 63.05,
+        "rank": 46,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 72.51,
+        "rank": 50,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "QA",
+      "country": "Qatar",
+      "profile_url": "https://immigrantinvest.com/passport-index/qatar/",
+      "passport_index": {
+        "score": 72.01,
+        "rank": 36,
+        "rank_change": 10,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 75.38,
+        "rank": 46,
+        "rank_change": 20
+      },
+      "asset_protection": {
+        "score": 77.52,
+        "rank": 6,
+        "rank_change": 3
+      },
+      "plan_b": {
+        "score": 49.98,
+        "rank": 77,
+        "rank_change": -8
+      },
+      "quality_of_life": {
+        "score": 84.97,
+        "rank": 17,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "UY",
+      "country": "Uruguay",
+      "profile_url": "https://immigrantinvest.com/passport-index/uruguay/",
+      "passport_index": {
+        "score": 71.9,
+        "rank": 37,
+        "rank_change": -3,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 72.16,
+        "rank": 53,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 66.78,
+        "rank": 40,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 78.66,
+        "rank": 13,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 75.43,
+        "rank": 41,
+        "rank_change": -5
+      }
+    },
+    {
+      "iso2": "SK",
+      "country": "Slovakia",
+      "profile_url": "https://immigrantinvest.com/passport-index/slovakia/",
+      "passport_index": {
+        "score": 71.81,
+        "rank": 38,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 84.05,
+        "rank": 32,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 63,
+        "rank": 52,
+        "rank_change": -7
+      },
+      "plan_b": {
+        "score": 63.66,
+        "rank": 44,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 76.13,
+        "rank": 38,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "BB",
+      "country": "Barbados",
+      "profile_url": "https://immigrantinvest.com/passport-index/barbados/",
+      "passport_index": {
+        "score": 71.25,
+        "rank": 39,
+        "rank_change": 0,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 78.29,
+        "rank": 43,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 62.06,
+        "rank": 55,
+        "rank_change": 5
+      },
+      "plan_b": {
+        "score": 73.11,
+        "rank": 25,
+        "rank_change": 8
+      },
+      "quality_of_life": {
+        "score": 75.05,
+        "rank": 45,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "GR",
+      "country": "Greece",
+      "profile_url": "https://immigrantinvest.com/passport-index/greece/",
+      "passport_index": {
+        "score": 70.47,
+        "rank": 40,
+        "rank_change": 2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 82.33,
+        "rank": 40,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 60.01,
+        "rank": 65,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 65.38,
+        "rank": 41,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 75.71,
+        "rank": 40,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "AG",
+      "country": "Antigua and Barbuda",
+      "profile_url": "https://immigrantinvest.com/passport-index/antigua-and-barbuda/",
+      "passport_index": {
+        "score": 70.26,
+        "rank": 41,
+        "rank_change": 12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 74.92,
+        "rank": 48,
+        "rank_change": 9
+      },
+      "asset_protection": {
+        "score": 68.4,
+        "rank": 32,
+        "rank_change": 21
+      },
+      "plan_b": {
+        "score": 61.97,
+        "rank": 50,
+        "rank_change": 6
+      },
+      "quality_of_life": {
+        "score": 76.98,
+        "rank": 35,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "PL",
+      "country": "Poland",
+      "profile_url": "https://immigrantinvest.com/passport-index/poland/",
+      "passport_index": {
+        "score": 69.85,
+        "rank": 42,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 82.37,
+        "rank": 39,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 61.78,
+        "rank": 57,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 58.94,
+        "rank": 57,
+        "rank_change": -3
+      },
+      "quality_of_life": {
+        "score": 76.14,
+        "rank": 37,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "PW",
+      "country": "Palau",
+      "profile_url": "https://immigrantinvest.com/passport-index/palau/",
+      "passport_index": {
+        "score": 69.59,
+        "rank": 43,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 82.75,
+        "rank": 37,
+        "rank_change": -6
+      },
+      "asset_protection": {
+        "score": 60.13,
+        "rank": 63,
+        "rank_change": -5
+      },
+      "plan_b": {
+        "score": 61.63,
+        "rank": 52,
+        "rank_change": -8
+      },
+      "quality_of_life": {
+        "score": 72.52,
+        "rank": 49,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "BS",
+      "country": "Bahamas",
+      "profile_url": "https://immigrantinvest.com/passport-index/bahamas/",
+      "passport_index": {
+        "score": 69.29,
+        "rank": 44,
+        "rank_change": 12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 72.77,
+        "rank": 52,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 64.85,
+        "rank": 48,
+        "rank_change": 20
+      },
+      "plan_b": {
+        "score": 67.1,
+        "rank": 39,
+        "rank_change": 18
+      },
+      "quality_of_life": {
+        "score": 77.04,
+        "rank": 34,
+        "rank_change": 11
+      }
+    },
+    {
+      "iso2": "MH",
+      "country": "Marshall Islands",
+      "profile_url": "https://immigrantinvest.com/passport-index/marshall-islands/",
+      "passport_index": {
+        "score": 68.77,
+        "rank": 45,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 82,
+        "rank": 41,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 57.53,
+        "rank": 69,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 69.96,
+        "rank": 34,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 59.38,
+        "rank": 85,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "CY",
+      "country": "Cyprus",
+      "profile_url": "https://immigrantinvest.com/passport-index/cyprus/",
+      "passport_index": {
+        "score": 68.59,
+        "rank": 46,
+        "rank_change": 2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 71.7,
+        "rank": 55,
+        "rank_change": 9
+      },
+      "asset_protection": {
+        "score": 66.05,
+        "rank": 42,
+        "rank_change": -1
+      },
+      "plan_b": {
+        "score": 64.32,
+        "rank": 42,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 75.13,
+        "rank": 44,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "HU",
+      "country": "Hungary",
+      "profile_url": "https://immigrantinvest.com/passport-index/hungary/",
+      "passport_index": {
+        "score": 68.59,
+        "rank": 46,
+        "rank_change": 1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 82.56,
+        "rank": 38,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 62.28,
+        "rank": 53,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 52.27,
+        "rank": 66,
+        "rank_change": -7
+      },
+      "quality_of_life": {
+        "score": 74.41,
+        "rank": 46,
+        "rank_change": -5
+      }
+    },
+    {
+      "iso2": "HR",
+      "country": "Croatia",
+      "profile_url": "https://immigrantinvest.com/passport-index/croatia/",
+      "passport_index": {
+        "score": 68.46,
+        "rank": 48,
+        "rank_change": 1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 84.05,
+        "rank": 32,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 56.37,
+        "rank": 75,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 58.2,
+        "rank": 59,
+        "rank_change": -6
+      },
+      "quality_of_life": {
+        "score": 76.72,
+        "rank": 36,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "AE",
+      "country": "United Arab Emirates",
+      "profile_url": "https://immigrantinvest.com/passport-index/united-arab-emirates/",
+      "passport_index": {
+        "score": 68.36,
+        "rank": 49,
+        "rank_change": -4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 73.29,
+        "rank": 51,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": 74.02,
+        "rank": 18,
+        "rank_change": 9
+      },
+      "plan_b": {
+        "score": 43.49,
+        "rank": 92,
+        "rank_change": -7
+      },
+      "quality_of_life": {
+        "score": 81.02,
+        "rank": 26,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "CR",
+      "country": "Costa Rica",
+      "profile_url": "https://immigrantinvest.com/passport-index/costa-rica/",
+      "passport_index": {
+        "score": 68.07,
+        "rank": 50,
+        "rank_change": -6,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 69.32,
+        "rank": 59,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 61.75,
+        "rank": 58,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 71.78,
+        "rank": 28,
+        "rank_change": 3
+      },
+      "quality_of_life": {
+        "score": 78.41,
+        "rank": 33,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "CL",
+      "country": "Chile",
+      "profile_url": "https://immigrantinvest.com/passport-index/chile/",
+      "passport_index": {
+        "score": 68.06,
+        "rank": 51,
+        "rank_change": -11,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 75.42,
+        "rank": 45,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 64.25,
+        "rank": 50,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 62.59,
+        "rank": 48,
+        "rank_change": -3
+      },
+      "quality_of_life": {
+        "score": 66.62,
+        "rank": 63,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "MU",
+      "country": "Mauritius",
+      "profile_url": "https://immigrantinvest.com/passport-index/mauritius/",
+      "passport_index": {
+        "score": 67.26,
+        "rank": 52,
+        "rank_change": -9,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 71.63,
+        "rank": 56,
+        "rank_change": -5
+      },
+      "asset_protection": {
+        "score": 67.47,
+        "rank": 36,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 58.71,
+        "rank": 58,
+        "rank_change": -6
+      },
+      "quality_of_life": {
+        "score": 68.33,
+        "rank": 62,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "RO",
+      "country": "Romania",
+      "profile_url": "https://immigrantinvest.com/passport-index/romania/",
+      "passport_index": {
+        "score": 67,
+        "rank": 53,
+        "rank_change": -2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 70.78,
+        "rank": 58,
+        "rank_change": 7
+      },
+      "asset_protection": {
+        "score": 65.76,
+        "rank": 43,
+        "rank_change": -5
+      },
+      "plan_b": {
+        "score": 59.5,
+        "rank": 55,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 73.1,
+        "rank": 48,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "KN",
+      "country": "St. Kitts and Nevis",
+      "profile_url": "https://immigrantinvest.com/passport-index/st-kitts-and-nevis/",
+      "passport_index": {
+        "score": 66.11,
+        "rank": 54,
+        "rank_change": -4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 66.53,
+        "rank": 67,
+        "rank_change": -5
+      },
+      "asset_protection": {
+        "score": 67.18,
+        "rank": 39,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 59.44,
+        "rank": 56,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 74.18,
+        "rank": 47,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "VC",
+      "country": "St. Vincent and Grenadines",
+      "profile_url": "https://immigrantinvest.com/passport-index/st-vincent-and-grenadines/",
+      "passport_index": {
+        "score": 65.67,
+        "rank": 55,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 67.82,
+        "rank": 62,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 61.02,
+        "rank": 62,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 68.29,
+        "rank": 37,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 69.17,
+        "rank": 58,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "GD",
+      "country": "Grenada",
+      "profile_url": "https://immigrantinvest.com/passport-index/grenada/",
+      "passport_index": {
+        "score": 65.16,
+        "rank": 56,
+        "rank_change": -4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 74.62,
+        "rank": 49,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 56.35,
+        "rank": 76,
+        "rank_change": -6
+      },
+      "plan_b": {
+        "score": 61.73,
+        "rank": 51,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 69.72,
+        "rank": 57,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "SC",
+      "country": "Seychelles",
+      "profile_url": "https://immigrantinvest.com/passport-index/seychelles/",
+      "passport_index": {
+        "score": 64.62,
+        "rank": 57,
+        "rank_change": 4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 72.01,
+        "rank": 54,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 59.29,
+        "rank": 67,
+        "rank_change": 12
+      },
+      "plan_b": {
+        "score": 57.67,
+        "rank": 60,
+        "rank_change": 7
+      },
+      "quality_of_life": {
+        "score": 71.32,
+        "rank": 53,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "DM",
+      "country": "Dominica",
+      "profile_url": "https://immigrantinvest.com/passport-index/dominica/",
+      "passport_index": {
+        "score": 64.27,
+        "rank": 58,
+        "rank_change": -3,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 65.86,
+        "rank": 68,
+        "rank_change": -5
+      },
+      "asset_protection": {
+        "score": 59.22,
+        "rank": 68,
+        "rank_change": -5
+      },
+      "plan_b": {
+        "score": 67.16,
+        "rank": 38,
+        "rank_change": 1
+      },
+      "quality_of_life": {
+        "score": 70.58,
+        "rank": 55,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "LC",
+      "country": "St. Lucia",
+      "profile_url": "https://immigrantinvest.com/passport-index/st-lucia/",
+      "passport_index": {
+        "score": 63.3,
+        "rank": 59,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 66.79,
+        "rank": 65,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 57.02,
+        "rank": 72,
+        "rank_change": 1
+      },
+      "plan_b": {
+        "score": 64.13,
+        "rank": 43,
+        "rank_change": 4
+      },
+      "quality_of_life": {
+        "score": 71.44,
+        "rank": 52,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "MY",
+      "country": "Malaysia",
+      "profile_url": "https://immigrantinvest.com/passport-index/malaysia/",
+      "passport_index": {
+        "score": 63.07,
+        "rank": 60,
+        "rank_change": 0,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 68.48,
+        "rank": 61,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 64.43,
+        "rank": 49,
+        "rank_change": 3
+      },
+      "plan_b": {
+        "score": 50.58,
+        "rank": 72,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 64.3,
+        "rank": 68,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "TO",
+      "country": "Tonga",
+      "profile_url": "https://immigrantinvest.com/passport-index/tonga/",
+      "passport_index": {
+        "score": 62.91,
+        "rank": 61,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 75.08,
+        "rank": 47,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": 52.09,
+        "rank": 92,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 62.02,
+        "rank": 49,
+        "rank_change": -11
+      },
+      "quality_of_life": {
+        "score": 59.93,
+        "rank": 84,
+        "rank_change": -9
+      }
+    },
+    {
+      "iso2": "IL",
+      "country": "Israel",
+      "profile_url": "https://immigrantinvest.com/passport-index/israel/",
+      "passport_index": {
+        "score": 62.59,
+        "rank": 62,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 66.66,
+        "rank": 66,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 66.23,
+        "rank": 41,
+        "rank_change": 3
+      },
+      "plan_b": {
+        "score": 50.37,
+        "rank": 74,
+        "rank_change": -6
+      },
+      "quality_of_life": {
+        "score": 60.03,
+        "rank": 83,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "WS",
+      "country": "Samoa",
+      "profile_url": "https://immigrantinvest.com/passport-index/samoa/",
+      "passport_index": {
+        "score": 62.41,
+        "rank": 63,
+        "rank_change": -4,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 71.59,
+        "rank": 57,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 51.47,
+        "rank": 94,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 65.58,
+        "rank": 40,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 62.25,
+        "rank": 77,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "BG",
+      "country": "Bulgaria",
+      "profile_url": "https://immigrantinvest.com/passport-index/bulgaria/",
+      "passport_index": {
+        "score": 59.96,
+        "rank": 64,
+        "rank_change": -2,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 67.32,
+        "rank": 63,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 57.05,
+        "rank": 71,
+        "rank_change": -7
+      },
+      "plan_b": {
+        "score": 47.6,
+        "rank": 81,
+        "rank_change": -10
+      },
+      "quality_of_life": {
+        "score": 69.09,
+        "rank": 61,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "OM",
+      "country": "Oman",
+      "profile_url": "https://immigrantinvest.com/passport-index/oman/",
+      "passport_index": {
+        "score": 59.44,
+        "rank": 65,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 50.12,
+        "rank": 82,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 73.15,
+        "rank": 21,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 45.38,
+        "rank": 87,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 72.18,
+        "rank": 51,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "ME",
+      "country": "Montenegro",
+      "profile_url": "https://immigrantinvest.com/passport-index/montenegro/",
+      "passport_index": {
+        "score": 57.9,
+        "rank": 66,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 54.61,
+        "rank": 73,
+        "rank_change": 15
+      },
+      "asset_protection": {
+        "score": 61.99,
+        "rank": 56,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 52.92,
+        "rank": 64,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 65.1,
+        "rank": 67,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "NR",
+      "country": "Nauru",
+      "profile_url": "https://immigrantinvest.com/passport-index/nauru/",
+      "passport_index": {
+        "score": 57.57,
+        "rank": 67,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 54.62,
+        "rank": 72,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 55.85,
+        "rank": 80,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 63.1,
+        "rank": 45,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 62.8,
+        "rank": 72,
+        "rank_change": 10
+      }
+    },
+    {
+      "iso2": "GE",
+      "country": "Georgia",
+      "profile_url": "https://immigrantinvest.com/passport-index/georgia/",
+      "passport_index": {
+        "score": 56.12,
+        "rank": 68,
+        "rank_change": -3,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 52.35,
+        "rank": 78,
+        "rank_change": 12
+      },
+      "asset_protection": {
+        "score": 65.27,
+        "rank": 46,
+        "rank_change": -3
+      },
+      "plan_b": {
+        "score": 45.38,
+        "rank": 87,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 58.73,
+        "rank": 88,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "MK",
+      "country": "North Macedonia",
+      "profile_url": "https://immigrantinvest.com/passport-index/north-macedonia/",
+      "passport_index": {
+        "score": 56.01,
+        "rank": 69,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 52.07,
+        "rank": 79,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 61.41,
+        "rank": 60,
+        "rank_change": -12
+      },
+      "plan_b": {
+        "score": 50.17,
+        "rank": 76,
+        "rank_change": -13
+      },
+      "quality_of_life": {
+        "score": 62.61,
+        "rank": 74,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "BT",
+      "country": "Bhutan",
+      "profile_url": "https://immigrantinvest.com/passport-index/bhutan/",
+      "passport_index": {
+        "score": 55.76,
+        "rank": 70,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 48.04,
+        "rank": 87,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 56.95,
+        "rank": 74,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 60.5,
+        "rank": 54,
+        "rank_change": -6
+      },
+      "quality_of_life": {
+        "score": 69.12,
+        "rank": 60,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "KW",
+      "country": "Kuwait",
+      "profile_url": "https://immigrantinvest.com/passport-index/kuwait/",
+      "passport_index": {
+        "score": 55.27,
+        "rank": 71,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 48.72,
+        "rank": 85,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 65.65,
+        "rank": 44,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 40.79,
+        "rank": 101,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 70.81,
+        "rank": 54,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "BW",
+      "country": "Botswana",
+      "profile_url": "https://immigrantinvest.com/passport-index/botswana/",
+      "passport_index": {
+        "score": 54.6,
+        "rank": 72,
+        "rank_change": -6,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 52.84,
+        "rank": 75,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 54.21,
+        "rank": 85,
+        "rank_change": -2
+      },
+      "plan_b": {
+        "score": 52.61,
+        "rank": 65,
+        "rank_change": -3
+      },
+      "quality_of_life": {
+        "score": 66.05,
+        "rank": 65,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "RS",
+      "country": "Serbia",
+      "profile_url": "https://immigrantinvest.com/passport-index/serbia/",
+      "passport_index": {
+        "score": 54.1,
+        "rank": 73,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 52.96,
+        "rank": 74,
+        "rank_change": 3
+      },
+      "asset_protection": {
+        "score": 59.55,
+        "rank": 66,
+        "rank_change": -7
+      },
+      "plan_b": {
+        "score": 41.97,
+        "rank": 94,
+        "rank_change": -3
+      },
+      "quality_of_life": {
+        "score": 63.28,
+        "rank": 70,
+        "rank_change": 10
+      }
+    },
+    {
+      "iso2": "AL",
+      "country": "Albania",
+      "profile_url": "https://immigrantinvest.com/passport-index/albania/",
+      "passport_index": {
+        "score": 53.52,
+        "rank": 74,
+        "rank_change": -3,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 50.88,
+        "rank": 81,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": 57.19,
+        "rank": 70,
+        "rank_change": 5
+      },
+      "plan_b": {
+        "score": 46.97,
+        "rank": 83,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 63,
+        "rank": 71,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "AR",
+      "country": "Argentina",
+      "profile_url": "https://immigrantinvest.com/passport-index/argentina/",
+      "passport_index": {
+        "score": 53.46,
+        "rank": 75,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 57.08,
+        "rank": 71,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 48.32,
+        "rank": 103,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 52.22,
+        "rank": 67,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 61.21,
+        "rank": 79,
+        "rank_change": -6
+      }
+    },
+    {
+      "iso2": "SA",
+      "country": "Saudi Arabia",
+      "profile_url": "https://immigrantinvest.com/passport-index/saudi-arabia/",
+      "passport_index": {
+        "score": 52.57,
+        "rank": 76,
+        "rank_change": -6,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 44.38,
+        "rank": 94,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 70.99,
+        "rank": 28,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 28.15,
+        "rank": 132,
+        "rank_change": -15
+      },
+      "quality_of_life": {
+        "score": 65.59,
+        "rank": 66,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "PA",
+      "country": "Panama",
+      "profile_url": "https://immigrantinvest.com/passport-index/panama/",
+      "passport_index": {
+        "score": 52.51,
+        "rank": 77,
+        "rank_change": -10,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 57.26,
+        "rank": 70,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 45.9,
+        "rank": 110,
+        "rank_change": -17
+      },
+      "plan_b": {
+        "score": 46.94,
+        "rank": 84,
+        "rank_change": -14
+      },
+      "quality_of_life": {
+        "score": 70.21,
+        "rank": 56,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "PY",
+      "country": "Paraguay",
+      "profile_url": "https://immigrantinvest.com/passport-index/paraguay/",
+      "passport_index": {
+        "score": 52.28,
+        "rank": 78,
+        "rank_change": -9,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 52.4,
+        "rank": 77,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 56.03,
+        "rank": 78,
+        "rank_change": -13
+      },
+      "plan_b": {
+        "score": 44.74,
+        "rank": 91,
+        "rank_change": -10
+      },
+      "quality_of_life": {
+        "score": 53.81,
+        "rank": 98,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "CV",
+      "country": "Cape Verde",
+      "profile_url": "https://immigrantinvest.com/passport-index/cape-verde/",
+      "passport_index": {
+        "score": 52.15,
+        "rank": 79,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 42.2,
+        "rank": 98,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 54.89,
+        "rank": 81,
+        "rank_change": -10
+      },
+      "plan_b": {
+        "score": 61.54,
+        "rank": 53,
+        "rank_change": -4
+      },
+      "quality_of_life": {
+        "score": 58.65,
+        "rank": 89,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "SB",
+      "country": "Solomon Islands",
+      "profile_url": "https://immigrantinvest.com/passport-index/solomon-islands/",
+      "passport_index": {
+        "score": 51.57,
+        "rank": 80,
+        "rank_change": -1,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 67.27,
+        "rank": 64,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 38.89,
+        "rank": 142,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 50.36,
+        "rank": 75,
+        "rank_change": -11
+      },
+      "quality_of_life": {
+        "score": 43.37,
+        "rank": 132,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "BH",
+      "country": "Bahrain",
+      "profile_url": "https://immigrantinvest.com/passport-index/bahrain/",
+      "passport_index": {
+        "score": 51.38,
+        "rank": 81,
+        "rank_change": -8,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 40.96,
+        "rank": 100,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 72.53,
+        "rank": 23,
+        "rank_change": 1
+      },
+      "plan_b": {
+        "score": 27.62,
+        "rank": 134,
+        "rank_change": -19
+      },
+      "quality_of_life": {
+        "score": 61.35,
+        "rank": 78,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "TT",
+      "country": "Trinidad and Tobago",
+      "profile_url": "https://immigrantinvest.com/passport-index/trinidad-and-tobago/",
+      "passport_index": {
+        "score": 50.77,
+        "rank": 82,
+        "rank_change": -8,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 57.39,
+        "rank": 69,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 42.12,
+        "rank": 126,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 46.66,
+        "rank": 85,
+        "rank_change": -9
+      },
+      "quality_of_life": {
+        "score": 66.09,
+        "rank": 64,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "MD",
+      "country": "Moldova",
+      "profile_url": "https://immigrantinvest.com/passport-index/moldova/",
+      "passport_index": {
+        "score": 50.74,
+        "rank": 83,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 42.46,
+        "rank": 97,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 60.1,
+        "rank": 64,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 48.37,
+        "rank": 79,
+        "rank_change": -7
+      },
+      "quality_of_life": {
+        "score": 51.68,
+        "rank": 110,
+        "rank_change": -6
+      }
+    },
+    {
+      "iso2": "BR",
+      "country": "Brazil",
+      "profile_url": "https://immigrantinvest.com/passport-index/brazil/",
+      "passport_index": {
+        "score": 50.37,
+        "rank": 84,
+        "rank_change": -9,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 51.79,
+        "rank": 80,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 50.93,
+        "rank": 96,
+        "rank_change": -15
+      },
+      "plan_b": {
+        "score": 44.92,
+        "rank": 89,
+        "rank_change": -9
+      },
+      "quality_of_life": {
+        "score": 54.31,
+        "rank": 97,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "DO",
+      "country": "Dominican Republic",
+      "profile_url": "https://immigrantinvest.com/passport-index/dominican-republic/",
+      "passport_index": {
+        "score": 50.22,
+        "rank": 85,
+        "rank_change": -8,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 37.23,
+        "rank": 108,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 56.24,
+        "rank": 77,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 55.54,
+        "rank": 62,
+        "rank_change": -7
+      },
+      "quality_of_life": {
+        "score": 63.99,
+        "rank": 69,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "JM",
+      "country": "Jamaica",
+      "profile_url": "https://immigrantinvest.com/passport-index/jamaica/",
+      "passport_index": {
+        "score": 50.16,
+        "rank": 86,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 40.36,
+        "rank": 101,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 54.24,
+        "rank": 84,
+        "rank_change": 6
+      },
+      "plan_b": {
+        "score": 56.85,
+        "rank": 61,
+        "rank_change": -1
+      },
+      "quality_of_life": {
+        "score": 56.77,
+        "rank": 92,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "PE",
+      "country": "Peru",
+      "profile_url": "https://immigrantinvest.com/passport-index/peru/",
+      "passport_index": {
+        "score": 49.51,
+        "rank": 87,
+        "rank_change": -9,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 49.17,
+        "rank": 84,
+        "rank_change": -5
+      },
+      "asset_protection": {
+        "score": 54.4,
+        "rank": 82,
+        "rank_change": -8
+      },
+      "plan_b": {
+        "score": 41.44,
+        "rank": 97,
+        "rank_change": -13
+      },
+      "quality_of_life": {
+        "score": 49.73,
+        "rank": 114,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "VU",
+      "country": "Vanuatu",
+      "profile_url": "https://immigrantinvest.com/passport-index/vanuatu/",
+      "passport_index": {
+        "score": 49.49,
+        "rank": 88,
+        "rank_change": -8,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 46.26,
+        "rank": 91,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 50.56,
+        "rank": 99,
+        "rank_change": -11
+      },
+      "plan_b": {
+        "score": 51.92,
+        "rank": 68,
+        "rank_change": -3
+      },
+      "quality_of_life": {
+        "score": 52.23,
+        "rank": 106,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "BA",
+      "country": "Bosnia and Herzegovina",
+      "profile_url": "https://immigrantinvest.com/passport-index/bosnia-and-herzegovina/",
+      "passport_index": {
+        "score": 48.8,
+        "rank": 89,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 47.64,
+        "rank": 89,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 53.54,
+        "rank": 87,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 37.9,
+        "rank": 111,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 58.08,
+        "rank": 91,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "GY",
+      "country": "Guyana",
+      "profile_url": "https://immigrantinvest.com/passport-index/guyana/",
+      "passport_index": {
+        "score": 48.74,
+        "rank": 90,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 44.49,
+        "rank": 93,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 46.17,
+        "rank": 108,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 50.47,
+        "rank": 73,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 69.13,
+        "rank": 59,
+        "rank_change": 5
+      }
+    },
+    {
+      "iso2": "AM",
+      "country": "Armenia",
+      "profile_url": "https://immigrantinvest.com/passport-index/armenia/",
+      "passport_index": {
+        "score": 48.37,
+        "rank": 91,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 35.41,
+        "rank": 113,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 61.29,
+        "rank": 61,
+        "rank_change": 0
+      },
+      "plan_b": {
+        "score": 46.1,
+        "rank": 86,
+        "rank_change": -9
+      },
+      "quality_of_life": {
+        "score": 53.03,
+        "rank": 102,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "GT",
+      "country": "Guatemala",
+      "profile_url": "https://immigrantinvest.com/passport-index/guatemala/",
+      "passport_index": {
+        "score": 48.33,
+        "rank": 92,
+        "rank_change": -7,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 47.87,
+        "rank": 88,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 53.63,
+        "rank": 86,
+        "rank_change": -9
+      },
+      "plan_b": {
+        "score": 40.29,
+        "rank": 104,
+        "rank_change": -10
+      },
+      "quality_of_life": {
+        "score": 47.47,
+        "rank": 121,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "KZ",
+      "country": "Kazakhstan",
+      "profile_url": "https://immigrantinvest.com/passport-index/kazakhstan/",
+      "passport_index": {
+        "score": 48.01,
+        "rank": 93,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 37.06,
+        "rank": 109,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 61.64,
+        "rank": 59,
+        "rank_change": -5
+      },
+      "plan_b": {
+        "score": 37.02,
+        "rank": 113,
+        "rank_change": -9
+      },
+      "quality_of_life": {
+        "score": 60.59,
+        "rank": 81,
+        "rank_change": 11
+      }
+    },
+    {
+      "iso2": "MN",
+      "country": "Mongolia",
+      "profile_url": "https://immigrantinvest.com/passport-index/mongolia/",
+      "passport_index": {
+        "score": 47.79,
+        "rank": 94,
+        "rank_change": -11,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 38.05,
+        "rank": 105,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 52.59,
+        "rank": 91,
+        "rank_change": -9
+      },
+      "plan_b": {
+        "score": 50.78,
+        "rank": 71,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 59.06,
+        "rank": 86,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "FJ",
+      "country": "Fiji",
+      "profile_url": "https://immigrantinvest.com/passport-index/fiji/",
+      "passport_index": {
+        "score": 47.78,
+        "rank": 95,
+        "rank_change": -8,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 49.27,
+        "rank": 83,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": 43.65,
+        "rank": 121,
+        "rank_change": -13
+      },
+      "plan_b": {
+        "score": 47.15,
+        "rank": 82,
+        "rank_change": 1
+      },
+      "quality_of_life": {
+        "score": 58.32,
+        "rank": 90,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "NA",
+      "country": "Namibia",
+      "profile_url": "https://immigrantinvest.com/passport-index/namibia/",
+      "passport_index": {
+        "score": 46.46,
+        "rank": 96,
+        "rank_change": -14,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 39.26,
+        "rank": 102,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 49.43,
+        "rank": 101,
+        "rank_change": -21
+      },
+      "plan_b": {
+        "score": 50.84,
+        "rank": 70,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 52.48,
+        "rank": 104,
+        "rank_change": 6
+      }
+    },
+    {
+      "iso2": "TL",
+      "country": "Timor-Leste",
+      "profile_url": "https://immigrantinvest.com/passport-index/timor-leste/",
+      "passport_index": {
+        "score": 45.75,
+        "rank": 97,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 41.91,
+        "rank": 99,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 46.02,
+        "rank": 109,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 51.9,
+        "rank": 69,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 45.93,
+        "rank": 126,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "SV",
+      "country": "El Salvador",
+      "profile_url": "https://immigrantinvest.com/passport-index/el-salvador/",
+      "passport_index": {
+        "score": 45.08,
+        "rank": 98,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 42.89,
+        "rank": 96,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 48.08,
+        "rank": 104,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 40.45,
+        "rank": 103,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 51.48,
+        "rank": 111,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "UA",
+      "country": "Ukraine",
+      "profile_url": "https://immigrantinvest.com/passport-index/ukraine/",
+      "passport_index": {
+        "score": 44.5,
+        "rank": 99,
+        "rank_change": -5,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 39.06,
+        "rank": 103,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 51.15,
+        "rank": 95,
+        "rank_change": -6
+      },
+      "plan_b": {
+        "score": 39,
+        "rank": 109,
+        "rank_change": -13
+      },
+      "quality_of_life": {
+        "score": 51.24,
+        "rank": 112,
+        "rank_change": 7
+      }
+    },
+    {
+      "iso2": "MX",
+      "country": "Mexico",
+      "profile_url": "https://immigrantinvest.com/passport-index/mexico/",
+      "passport_index": {
+        "score": 44.47,
+        "rank": 100,
+        "rank_change": -11,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 46.31,
+        "rank": 90,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 45.05,
+        "rank": 114,
+        "rank_change": -17
+      },
+      "plan_b": {
+        "score": 36.6,
+        "rank": 115,
+        "rank_change": -20
+      },
+      "quality_of_life": {
+        "score": 51.76,
+        "rank": 108,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "CO",
+      "country": "Colombia",
+      "profile_url": "https://immigrantinvest.com/passport-index/colombia/",
+      "passport_index": {
+        "score": 44.39,
+        "rank": 101,
+        "rank_change": -17,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 38.13,
+        "rank": 104,
+        "rank_change": -17
+      },
+      "asset_protection": {
+        "score": 50.59,
+        "rank": 98,
+        "rank_change": -13
+      },
+      "plan_b": {
+        "score": 40.61,
+        "rank": 102,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 52.21,
+        "rank": 107,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "TH",
+      "country": "Thailand",
+      "profile_url": "https://immigrantinvest.com/passport-index/thailand/",
+      "passport_index": {
+        "score": 44.06,
+        "rank": 102,
+        "rank_change": -6,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 37.38,
+        "rank": 106,
+        "rank_change": 20
+      },
+      "asset_protection": {
+        "score": 53.43,
+        "rank": 88,
+        "rank_change": -10
+      },
+      "plan_b": {
+        "score": 34.5,
+        "rank": 118,
+        "rank_change": -11
+      },
+      "quality_of_life": {
+        "score": 53.8,
+        "rank": 99,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "SR",
+      "country": "Suriname",
+      "profile_url": "https://immigrantinvest.com/passport-index/suriname/",
+      "passport_index": {
+        "score": 43.79,
+        "rank": 103,
+        "rank_change": -13,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 42.93,
+        "rank": 95,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 38.7,
+        "rank": 144,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 44.84,
+        "rank": 90,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 62.54,
+        "rank": 75,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "GH",
+      "country": "Ghana",
+      "profile_url": "https://immigrantinvest.com/passport-index/ghana/",
+      "passport_index": {
+        "score": 43.6,
+        "rank": 104,
+        "rank_change": -12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 34.48,
+        "rank": 114,
+        "rank_change": 3
+      },
+      "asset_protection": {
+        "score": 50.76,
+        "rank": 97,
+        "rank_change": -10
+      },
+      "plan_b": {
+        "score": 47.89,
+        "rank": 80,
+        "rank_change": -7
+      },
+      "quality_of_life": {
+        "score": 41.88,
+        "rank": 135,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "ID",
+      "country": "Indonesia",
+      "profile_url": "https://immigrantinvest.com/passport-index/indonesia/",
+      "passport_index": {
+        "score": 43.44,
+        "rank": 105,
+        "rank_change": -12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 31.35,
+        "rank": 124,
+        "rank_change": 3
+      },
+      "asset_protection": {
+        "score": 56.96,
+        "rank": 73,
+        "rank_change": -11
+      },
+      "plan_b": {
+        "score": 40.83,
+        "rank": 100,
+        "rank_change": -11
+      },
+      "quality_of_life": {
+        "score": 43.67,
+        "rank": 130,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "JO",
+      "country": "Jordan",
+      "profile_url": "https://immigrantinvest.com/passport-index/jordan/",
+      "passport_index": {
+        "score": 41.79,
+        "rank": 106,
+        "rank_change": -11,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 31.11,
+        "rank": 125,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 55.88,
+        "rank": 79,
+        "rank_change": -7
+      },
+      "plan_b": {
+        "score": 31.89,
+        "rank": 122,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 49.66,
+        "rank": 116,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "ST",
+      "country": "São Tomé and Príncipe",
+      "profile_url": "https://immigrantinvest.com/passport-index/sao-tome-and-principe/",
+      "passport_index": {
+        "score": 41.32,
+        "rank": 107,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 35.49,
+        "rank": 112,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 40.91,
+        "rank": 130,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 48.95,
+        "rank": 78,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 47.94,
+        "rank": 119,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "ZA",
+      "country": "South Africa",
+      "profile_url": "https://immigrantinvest.com/passport-index/south-africa/",
+      "passport_index": {
+        "score": 40.94,
+        "rank": 108,
+        "rank_change": -10,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 33.76,
+        "rank": 118,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 46.31,
+        "rank": 106,
+        "rank_change": -7
+      },
+      "plan_b": {
+        "score": 43.11,
+        "rank": 93,
+        "rank_change": -5
+      },
+      "quality_of_life": {
+        "score": 42.97,
+        "rank": 133,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "RW",
+      "country": "Rwanda",
+      "profile_url": "https://immigrantinvest.com/passport-index/rwanda/",
+      "passport_index": {
+        "score": 40.87,
+        "rank": 109,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 34.14,
+        "rank": 115,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 52.67,
+        "rank": 90,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 34.31,
+        "rank": 119,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 36.26,
+        "rank": 151,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "IN",
+      "country": "India",
+      "profile_url": "https://immigrantinvest.com/passport-index/india/",
+      "passport_index": {
+        "score": 40.76,
+        "rank": 110,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 29.06,
+        "rank": 130,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 54.34,
+        "rank": 83,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 39.31,
+        "rank": 108,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 37.12,
+        "rank": 145,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "UZ",
+      "country": "Uzbekistan",
+      "profile_url": "https://immigrantinvest.com/passport-index/uzbekistan/",
+      "passport_index": {
+        "score": 40.46,
+        "rank": 111,
+        "rank_change": -12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 28.36,
+        "rank": 135,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 53.34,
+        "rank": 89,
+        "rank_change": -13
+      },
+      "plan_b": {
+        "score": 35.11,
+        "rank": 117,
+        "rank_change": -16
+      },
+      "quality_of_life": {
+        "score": 48.41,
+        "rank": 118,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "CN",
+      "country": "China",
+      "profile_url": "https://immigrantinvest.com/passport-index/china/",
+      "passport_index": {
+        "score": 40.23,
+        "rank": 112,
+        "rank_change": -12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 37.29,
+        "rank": 107,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 46.19,
+        "rank": 107,
+        "rank_change": -11
+      },
+      "plan_b": {
+        "score": 26.93,
+        "rank": 137,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 56.28,
+        "rank": 93,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "CU",
+      "country": "Cuba",
+      "profile_url": "https://immigrantinvest.com/passport-index/cuba/",
+      "passport_index": {
+        "score": 40.23,
+        "rank": 112,
+        "rank_change": -15,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 34.01,
+        "rank": 117,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 40.45,
+        "rank": 132,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 39.43,
+        "rank": 107,
+        "rank_change": -15
+      },
+      "quality_of_life": {
+        "score": 62.8,
+        "rank": 72,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "EC",
+      "country": "Ecuador",
+      "profile_url": "https://immigrantinvest.com/passport-index/ecuador/",
+      "passport_index": {
+        "score": 40.17,
+        "rank": 114,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 34.02,
+        "rank": 116,
+        "rank_change": -11
+      },
+      "asset_protection": {
+        "score": 42.24,
+        "rank": 124,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 41.01,
+        "rank": 99,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 52.82,
+        "rank": 103,
+        "rank_change": -6
+      }
+    },
+    {
+      "iso2": "HN",
+      "country": "Honduras",
+      "profile_url": "https://immigrantinvest.com/passport-index/honduras/",
+      "passport_index": {
+        "score": 39.54,
+        "rank": 115,
+        "rank_change": -15,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 36.05,
+        "rank": 111,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 44.35,
+        "rank": 119,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 36.33,
+        "rank": 116,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 41.33,
+        "rank": 137,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "SN",
+      "country": "Senegal",
+      "profile_url": "https://immigrantinvest.com/passport-index/senegal/",
+      "passport_index": {
+        "score": 39.36,
+        "rank": 116,
+        "rank_change": -6,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 32.33,
+        "rank": 122,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 44.69,
+        "rank": 116,
+        "rank_change": 3
+      },
+      "plan_b": {
+        "score": 41.92,
+        "rank": 95,
+        "rank_change": 2
+      },
+      "quality_of_life": {
+        "score": 40.16,
+        "rank": 140,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "NI",
+      "country": "Nicaragua",
+      "profile_url": "https://immigrantinvest.com/passport-index/nicaragua/",
+      "passport_index": {
+        "score": 38.91,
+        "rank": 117,
+        "rank_change": -15,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 45.57,
+        "rank": 92,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 35.93,
+        "rank": 153,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 27.37,
+        "rank": 135,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 49.11,
+        "rank": 117,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "MW",
+      "country": "Malawi",
+      "profile_url": "https://immigrantinvest.com/passport-index/malawi/",
+      "passport_index": {
+        "score": 38.51,
+        "rank": 118,
+        "rank_change": -14,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 32.55,
+        "rank": 120,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 45.73,
+        "rank": 111,
+        "rank_change": -9
+      },
+      "plan_b": {
+        "score": 41.73,
+        "rank": 96,
+        "rank_change": -10
+      },
+      "quality_of_life": {
+        "score": 27.68,
+        "rank": 167,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "AZ",
+      "country": "Azerbaijan",
+      "profile_url": "https://immigrantinvest.com/passport-index/azerbaijan/",
+      "passport_index": {
+        "score": 38.22,
+        "rank": 119,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 28.24,
+        "rank": 136,
+        "rank_change": 3
+      },
+      "asset_protection": {
+        "score": 52,
+        "rank": 93,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 24.53,
+        "rank": 142,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 52.3,
+        "rank": 105,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "ZM",
+      "country": "Zambia",
+      "profile_url": "https://immigrantinvest.com/passport-index/zambia/",
+      "passport_index": {
+        "score": 38.19,
+        "rank": 120,
+        "rank_change": -17,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 29.9,
+        "rank": 128,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": 44.4,
+        "rank": 118,
+        "rank_change": -13
+      },
+      "plan_b": {
+        "score": 41.23,
+        "rank": 98,
+        "rank_change": -11
+      },
+      "quality_of_life": {
+        "score": 39.37,
+        "rank": 141,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "GM",
+      "country": "Gambia",
+      "profile_url": "https://immigrantinvest.com/passport-index/gambia/",
+      "passport_index": {
+        "score": 38.02,
+        "rank": 121,
+        "rank_change": -15,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 33.71,
+        "rank": 119,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 41.57,
+        "rank": 129,
+        "rank_change": -12
+      },
+      "plan_b": {
+        "score": 39.9,
+        "rank": 105,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 36.89,
+        "rank": 147,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "MA",
+      "country": "Morocco",
+      "profile_url": "https://immigrantinvest.com/passport-index/morocco/",
+      "passport_index": {
+        "score": 37.73,
+        "rank": 122,
+        "rank_change": -14,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 28.91,
+        "rank": 132,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 48.73,
+        "rank": 102,
+        "rank_change": -7
+      },
+      "plan_b": {
+        "score": 31.01,
+        "rank": 126,
+        "rank_change": -16
+      },
+      "quality_of_life": {
+        "score": 43.52,
+        "rank": 131,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "BY",
+      "country": "Belarus",
+      "profile_url": "https://immigrantinvest.com/passport-index/belarus/",
+      "passport_index": {
+        "score": 37.51,
+        "rank": 123,
+        "rank_change": -16,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 30.41,
+        "rank": 127,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 45.51,
+        "rank": 113,
+        "rank_change": -15
+      },
+      "plan_b": {
+        "score": 25.26,
+        "rank": 141,
+        "rank_change": -13
+      },
+      "quality_of_life": {
+        "score": 58.88,
+        "rank": 87,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "KG",
+      "country": "Kyrgyzstan",
+      "profile_url": "https://immigrantinvest.com/passport-index/kyrgyzstan/",
+      "passport_index": {
+        "score": 36.67,
+        "rank": 124,
+        "rank_change": -15,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 25.23,
+        "rank": 148,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 49.51,
+        "rank": 100,
+        "rank_change": -9
+      },
+      "plan_b": {
+        "score": 31.6,
+        "rank": 123,
+        "rank_change": -20
+      },
+      "quality_of_life": {
+        "score": 41.93,
+        "rank": 134,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "LS",
+      "country": "Lesotho",
+      "profile_url": "https://immigrantinvest.com/passport-index/lesotho/",
+      "passport_index": {
+        "score": 36.52,
+        "rank": 125,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 30.8,
+        "rank": 126,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": 42.45,
+        "rank": 123,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 39.74,
+        "rank": 106,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 29.33,
+        "rank": 163,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "PG",
+      "country": "Papua New Guinea",
+      "profile_url": "https://immigrantinvest.com/passport-index/papua-new-guinea/",
+      "passport_index": {
+        "score": 36.49,
+        "rank": 126,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 37,
+        "rank": 110,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 38.63,
+        "rank": 145,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 34.12,
+        "rank": 120,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 31.93,
+        "rank": 160,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "TN",
+      "country": "Tunisia",
+      "profile_url": "https://immigrantinvest.com/passport-index/tunisia/",
+      "passport_index": {
+        "score": 36.47,
+        "rank": 127,
+        "rank_change": -22,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 27.56,
+        "rank": 139,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 45.56,
+        "rank": 112,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 31.05,
+        "rank": 125,
+        "rank_change": -19
+      },
+      "quality_of_life": {
+        "score": 46.69,
+        "rank": 124,
+        "rank_change": -4
+      }
+    },
+    {
+      "iso2": "BO",
+      "country": "Bolivia",
+      "profile_url": "https://immigrantinvest.com/passport-index/bolivia/",
+      "passport_index": {
+        "score": 36.11,
+        "rank": 128,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 25.68,
+        "rank": 145,
+        "rank_change": -10
+      },
+      "asset_protection": {
+        "score": 42.06,
+        "rank": 127,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 38.56,
+        "rank": 110,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 46.87,
+        "rank": 122,
+        "rank_change": -6
+      }
+    },
+    {
+      "iso2": "LK",
+      "country": "Sri Lanka",
+      "profile_url": "https://immigrantinvest.com/passport-index/sri-lanka/",
+      "passport_index": {
+        "score": 35.52,
+        "rank": 129,
+        "rank_change": -18,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 26.02,
+        "rank": 143,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 44.24,
+        "rank": 120,
+        "rank_change": -14
+      },
+      "plan_b": {
+        "score": 31.22,
+        "rank": 124,
+        "rank_change": -15
+      },
+      "quality_of_life": {
+        "score": 46.85,
+        "rank": 123,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "TR",
+      "country": "Türkiye",
+      "profile_url": "https://immigrantinvest.com/passport-index/turkey/",
+      "passport_index": {
+        "score": 35.37,
+        "rank": 130,
+        "rank_change": -13,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 28.72,
+        "rank": 133,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 43.16,
+        "rank": 122,
+        "rank_change": -4
+      },
+      "plan_b": {
+        "score": 24.15,
+        "rank": 145,
+        "rank_change": -6
+      },
+      "quality_of_life": {
+        "score": 53.79,
+        "rank": 100,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "LA",
+      "country": "Laos",
+      "profile_url": "https://immigrantinvest.com/passport-index/laos/",
+      "passport_index": {
+        "score": 35.13,
+        "rank": 131,
+        "rank_change": -17,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 32.12,
+        "rank": 123,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 37.85,
+        "rank": 146,
+        "rank_change": -15
+      },
+      "plan_b": {
+        "score": 28.36,
+        "rank": 131,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 49.7,
+        "rank": 115,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "NP",
+      "country": "Nepal",
+      "profile_url": "https://immigrantinvest.com/passport-index/nepal/",
+      "passport_index": {
+        "score": 35.08,
+        "rank": 132,
+        "rank_change": -20,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 27.9,
+        "rank": 138,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 40.52,
+        "rank": 131,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 37.3,
+        "rank": 112,
+        "rank_change": -14
+      },
+      "quality_of_life": {
+        "score": 36.72,
+        "rank": 148,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "TM",
+      "country": "Turkmenistan",
+      "profile_url": "https://immigrantinvest.com/passport-index/turkmenistan/",
+      "passport_index": {
+        "score": 34.92,
+        "rank": 133,
+        "rank_change": -20,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 26.12,
+        "rank": 141,
+        "rank_change": 6
+      },
+      "asset_protection": {
+        "score": 41.79,
+        "rank": 128,
+        "rank_change": -18
+      },
+      "plan_b": {
+        "score": 28.01,
+        "rank": 133,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 55.49,
+        "rank": 94,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "VN",
+      "country": "Vietnam",
+      "profile_url": "https://immigrantinvest.com/passport-index/vietnam/",
+      "passport_index": {
+        "score": 34.85,
+        "rank": 134,
+        "rank_change": -19,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 32.53,
+        "rank": 121,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 39.25,
+        "rank": 141,
+        "rank_change": -17
+      },
+      "plan_b": {
+        "score": 23.35,
+        "rank": 148,
+        "rank_change": -16
+      },
+      "quality_of_life": {
+        "score": 50.56,
+        "rank": 113,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "PH",
+      "country": "Philippines",
+      "profile_url": "https://immigrantinvest.com/passport-index/philippines/",
+      "passport_index": {
+        "score": 34.73,
+        "rank": 135,
+        "rank_change": -19,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 26.03,
+        "rank": 142,
+        "rank_change": 9
+      },
+      "asset_protection": {
+        "score": 44.41,
+        "rank": 117,
+        "rank_change": -14
+      },
+      "plan_b": {
+        "score": 30.76,
+        "rank": 127,
+        "rank_change": -15
+      },
+      "quality_of_life": {
+        "score": 39.28,
+        "rank": 142,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "KH",
+      "country": "Cambodia",
+      "profile_url": "https://immigrantinvest.com/passport-index/cambodia/",
+      "passport_index": {
+        "score": 34.43,
+        "rank": 136,
+        "rank_change": -18,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 27.99,
+        "rank": 137,
+        "rank_change": 7
+      },
+      "asset_protection": {
+        "score": 42.19,
+        "rank": 125,
+        "rank_change": -13
+      },
+      "plan_b": {
+        "score": 27.25,
+        "rank": 136,
+        "rank_change": -12
+      },
+      "quality_of_life": {
+        "score": 44.14,
+        "rank": 129,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "BJ",
+      "country": "Benin",
+      "profile_url": "https://immigrantinvest.com/passport-index/benin/",
+      "passport_index": {
+        "score": 33.89,
+        "rank": 137,
+        "rank_change": -16,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 28.72,
+        "rank": 133,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 39.94,
+        "rank": 139,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 33.25,
+        "rank": 121,
+        "rank_change": -13
+      },
+      "quality_of_life": {
+        "score": 32.11,
+        "rank": 159,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "TZ",
+      "country": "Tanzania",
+      "profile_url": "https://immigrantinvest.com/passport-index/tanzania/",
+      "passport_index": {
+        "score": 33.66,
+        "rank": 138,
+        "rank_change": -12,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 29.24,
+        "rank": 129,
+        "rank_change": 12
+      },
+      "asset_protection": {
+        "score": 40.2,
+        "rank": 134,
+        "rank_change": -6
+      },
+      "plan_b": {
+        "score": 28.53,
+        "rank": 130,
+        "rank_change": 0
+      },
+      "quality_of_life": {
+        "score": 36.5,
+        "rank": 150,
+        "rank_change": 7
+      }
+    },
+    {
+      "iso2": "EG",
+      "country": "Egypt",
+      "profile_url": "https://immigrantinvest.com/passport-index/egypt/",
+      "passport_index": {
+        "score": 33.41,
+        "rank": 139,
+        "rank_change": -20,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 22.75,
+        "rank": 161,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 47.67,
+        "rank": 105,
+        "rank_change": -11
+      },
+      "plan_b": {
+        "score": 21.16,
+        "rank": 156,
+        "rank_change": -19
+      },
+      "quality_of_life": {
+        "score": 45.31,
+        "rank": 128,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "TJ",
+      "country": "Tajikistan",
+      "profile_url": "https://immigrantinvest.com/passport-index/tajikistan/",
+      "passport_index": {
+        "score": 32.71,
+        "rank": 140,
+        "rank_change": -17,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 23.54,
+        "rank": 156,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 44.86,
+        "rank": 115,
+        "rank_change": -12
+      },
+      "plan_b": {
+        "score": 25.42,
+        "rank": 140,
+        "rank_change": -9
+      },
+      "quality_of_life": {
+        "score": 36.9,
+        "rank": 146,
+        "rank_change": 8
+      }
+    },
+    {
+      "iso2": "RU",
+      "country": "Russia",
+      "profile_url": "https://immigrantinvest.com/passport-index/russia/",
+      "passport_index": {
+        "score": 31.93,
+        "rank": 141,
+        "rank_change": -21,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 26.79,
+        "rank": 140,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 38.87,
+        "rank": 143,
+        "rank_change": -22
+      },
+      "plan_b": {
+        "score": 17.1,
+        "rank": 166,
+        "rank_change": -26
+      },
+      "quality_of_life": {
+        "score": 55.25,
+        "rank": 96,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "LR",
+      "country": "Liberia",
+      "profile_url": "https://immigrantinvest.com/passport-index/liberia/",
+      "passport_index": {
+        "score": 31.58,
+        "rank": 142,
+        "rank_change": -14,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 25.84,
+        "rank": 144,
+        "rank_change": 8
+      },
+      "asset_protection": {
+        "score": 35.87,
+        "rank": 154,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 36.82,
+        "rank": 114,
+        "rank_change": -14
+      },
+      "quality_of_life": {
+        "score": 26.16,
+        "rank": 171,
+        "rank_change": 4
+      }
+    },
+    {
+      "iso2": "KE",
+      "country": "Kenya",
+      "profile_url": "https://immigrantinvest.com/passport-index/kenya/",
+      "passport_index": {
+        "score": 31.29,
+        "rank": 143,
+        "rank_change": -18,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 25.55,
+        "rank": 146,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 40.23,
+        "rank": 133,
+        "rank_change": -18
+      },
+      "plan_b": {
+        "score": 26.03,
+        "rank": 139,
+        "rank_change": -16
+      },
+      "quality_of_life": {
+        "score": 30.6,
+        "rank": 162,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "CI",
+      "country": "Côte d’Ivoire",
+      "profile_url": "https://immigrantinvest.com/passport-index/cote-divoire/",
+      "passport_index": {
+        "score": 30.82,
+        "rank": 144,
+        "rank_change": -11,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 24.95,
+        "rank": 150,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 40.02,
+        "rank": 136,
+        "rank_change": 2
+      },
+      "plan_b": {
+        "score": 23.31,
+        "rank": 149,
+        "rank_change": -29
+      },
+      "quality_of_life": {
+        "score": 34.16,
+        "rank": 156,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "GA",
+      "country": "Gabon",
+      "profile_url": "https://immigrantinvest.com/passport-index/gabon/",
+      "passport_index": {
+        "score": 30.4,
+        "rank": 145,
+        "rank_change": -21,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 25.41,
+        "rank": 147,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": 33.15,
+        "rank": 163,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 22.99,
+        "rank": 150,
+        "rank_change": -29
+      },
+      "quality_of_life": {
+        "score": 53.08,
+        "rank": 101,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "MR",
+      "country": "Mauritania",
+      "profile_url": "https://immigrantinvest.com/passport-index/mauritania/",
+      "passport_index": {
+        "score": 29.57,
+        "rank": 146,
+        "rank_change": -19,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 24.31,
+        "rank": 152,
+        "rank_change": -7
+      },
+      "asset_protection": {
+        "score": 34.59,
+        "rank": 157,
+        "rank_change": -18
+      },
+      "plan_b": {
+        "score": 26.48,
+        "rank": 138,
+        "rank_change": -27
+      },
+      "quality_of_life": {
+        "score": 36.64,
+        "rank": 149,
+        "rank_change": -7
+      }
+    },
+    {
+      "iso2": "SL",
+      "country": "Sierra Leone",
+      "profile_url": "https://immigrantinvest.com/passport-index/sierra-leone/",
+      "passport_index": {
+        "score": 29.47,
+        "rank": 147,
+        "rank_change": -25,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 24.08,
+        "rank": 153,
+        "rank_change": -11
+      },
+      "asset_protection": {
+        "score": 35.34,
+        "rank": 156,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 29.24,
+        "rank": 128,
+        "rank_change": -26
+      },
+      "quality_of_life": {
+        "score": 28.27,
+        "rank": 164,
+        "rank_change": -5
+      }
+    },
+    {
+      "iso2": "BD",
+      "country": "Bangladesh",
+      "profile_url": "https://immigrantinvest.com/passport-index/bangladesh/",
+      "passport_index": {
+        "score": 29.14,
+        "rank": 148,
+        "rank_change": -18,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 19.27,
+        "rank": 169,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": 40.02,
+        "rank": 136,
+        "rank_change": -27
+      },
+      "plan_b": {
+        "score": 24.02,
+        "rank": 146,
+        "rank_change": -19
+      },
+      "quality_of_life": {
+        "score": 35.8,
+        "rank": 154,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "DZ",
+      "country": "Algeria",
+      "profile_url": "https://immigrantinvest.com/passport-index/algeria/",
+      "passport_index": {
+        "score": 29.13,
+        "rank": 149,
+        "rank_change": -17,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 23.95,
+        "rank": 154,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 34.06,
+        "rank": 160,
+        "rank_change": -26
+      },
+      "plan_b": {
+        "score": 20.29,
+        "rank": 158,
+        "rank_change": -23
+      },
+      "quality_of_life": {
+        "score": 47.64,
+        "rank": 120,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "TG",
+      "country": "Togo",
+      "profile_url": "https://immigrantinvest.com/passport-index/togo/",
+      "passport_index": {
+        "score": 28.84,
+        "rank": 150,
+        "rank_change": -16,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 23.43,
+        "rank": 157,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 39.42,
+        "rank": 140,
+        "rank_change": -17
+      },
+      "plan_b": {
+        "score": 21.54,
+        "rank": 154,
+        "rank_change": -21
+      },
+      "quality_of_life": {
+        "score": 25.36,
+        "rank": 174,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "GW",
+      "country": "Guinea-Bissau",
+      "profile_url": "https://immigrantinvest.com/passport-index/guinea-bissau/",
+      "passport_index": {
+        "score": 28.7,
+        "rank": 151,
+        "rank_change": -14,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 22.87,
+        "rank": 160,
+        "rank_change": 3
+      },
+      "asset_protection": {
+        "score": 33.71,
+        "rank": 161,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 28.84,
+        "rank": 129,
+        "rank_change": -16
+      },
+      "quality_of_life": {
+        "score": 31.3,
+        "rank": 161,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "AO",
+      "country": "Angola",
+      "profile_url": "https://immigrantinvest.com/passport-index/angola/",
+      "passport_index": {
+        "score": 28.42,
+        "rank": 152,
+        "rank_change": -21,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 22.42,
+        "rank": 163,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 33.3,
+        "rank": 162,
+        "rank_change": -32
+      },
+      "plan_b": {
+        "score": 24.42,
+        "rank": 143,
+        "rank_change": -17
+      },
+      "quality_of_life": {
+        "score": 40.37,
+        "rank": 139,
+        "rank_change": 5
+      }
+    },
+    {
+      "iso2": "LB",
+      "country": "Lebanon",
+      "profile_url": "https://immigrantinvest.com/passport-index/lebanon/",
+      "passport_index": {
+        "score": 28.3,
+        "rank": 153,
+        "rank_change": -24,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 18.19,
+        "rank": 174,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 37.15,
+        "rank": 148,
+        "rank_change": -34
+      },
+      "plan_b": {
+        "score": 23.89,
+        "rank": 147,
+        "rank_change": -25
+      },
+      "quality_of_life": {
+        "score": 41.51,
+        "rank": 136,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "MG",
+      "country": "Madagascar",
+      "profile_url": "https://immigrantinvest.com/passport-index/madagascar/",
+      "passport_index": {
+        "score": 27.61,
+        "rank": 154,
+        "rank_change": -18,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 21.88,
+        "rank": 165,
+        "rank_change": -9
+      },
+      "asset_protection": {
+        "score": 37.73,
+        "rank": 147,
+        "rank_change": -18
+      },
+      "plan_b": {
+        "score": 24.35,
+        "rank": 144,
+        "rank_change": -25
+      },
+      "quality_of_life": {
+        "score": 18.8,
+        "rank": 180,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "BF",
+      "country": "Burkina Faso",
+      "profile_url": "https://immigrantinvest.com/passport-index/burkina-faso/",
+      "passport_index": {
+        "score": 27.24,
+        "rank": 155,
+        "rank_change": -16,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 20.66,
+        "rank": 167,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 40.1,
+        "rank": 135,
+        "rank_change": -19
+      },
+      "plan_b": {
+        "score": 19.46,
+        "rank": 161,
+        "rank_change": -25
+      },
+      "quality_of_life": {
+        "score": 20.82,
+        "rank": 178,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "SZ",
+      "country": "Eswatini",
+      "profile_url": "https://immigrantinvest.com/passport-index/eswatini/",
+      "passport_index": {
+        "score": 27.2,
+        "rank": 156,
+        "rank_change": -21,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 24.72,
+        "rank": 151,
+        "rank_change": -11
+      },
+      "asset_protection": {
+        "score": 34.48,
+        "rank": 158,
+        "rank_change": -21
+      },
+      "plan_b": {
+        "score": 13.56,
+        "rank": 169,
+        "rank_change": -24
+      },
+      "quality_of_life": {
+        "score": 37.65,
+        "rank": 144,
+        "rank_change": -8
+      }
+    },
+    {
+      "iso2": "IQ",
+      "country": "Iraq",
+      "profile_url": "https://immigrantinvest.com/passport-index/iraq/",
+      "passport_index": {
+        "score": 26.83,
+        "rank": 157,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 13.53,
+        "rank": 189,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 39.97,
+        "rank": 138,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 22.55,
+        "rank": 151,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 35.92,
+        "rank": 153,
+        "rank_change": -5
+      }
+    },
+    {
+      "iso2": "DJ",
+      "country": "Djibouti",
+      "profile_url": "https://immigrantinvest.com/passport-index/djibouti/",
+      "passport_index": {
+        "score": 26.73,
+        "rank": 158,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 23.02,
+        "rank": 158,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 31.27,
+        "rank": 166,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 20.6,
+        "rank": 157,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 36.06,
+        "rank": 152,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "KM",
+      "country": "Comoros",
+      "profile_url": "https://immigrantinvest.com/passport-index/comoros/",
+      "passport_index": {
+        "score": 26.67,
+        "rank": 159,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 22.64,
+        "rank": 162,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 31.62,
+        "rank": 164,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 22.02,
+        "rank": 152,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 32.72,
+        "rank": 158,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "GN",
+      "country": "Guinea",
+      "profile_url": "https://immigrantinvest.com/passport-index/guinea/",
+      "passport_index": {
+        "score": 26.53,
+        "rank": 160,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 20.53,
+        "rank": 168,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 36.38,
+        "rank": 151,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 19.78,
+        "rank": 159,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 26.56,
+        "rank": 169,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "CG",
+      "country": "Congo (Brazzaville)",
+      "profile_url": "https://immigrantinvest.com/passport-index/congo-brazzaville/",
+      "passport_index": {
+        "score": 26.41,
+        "rank": 161,
+        "rank_change": -21,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 23.93,
+        "rank": 155,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 27.44,
+        "rank": 171,
+        "rank_change": -22
+      },
+      "plan_b": {
+        "score": 21.94,
+        "rank": 153,
+        "rank_change": -19
+      },
+      "quality_of_life": {
+        "score": 40.42,
+        "rank": 138,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "NE",
+      "country": "Niger",
+      "profile_url": "https://immigrantinvest.com/passport-index/niger/",
+      "passport_index": {
+        "score": 26.35,
+        "rank": 162,
+        "rank_change": -24,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 20.85,
+        "rank": 166,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": 37,
+        "rank": 149,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 21.37,
+        "rank": 155,
+        "rank_change": -26
+      },
+      "quality_of_life": {
+        "score": 18.25,
+        "rank": 182,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "UG",
+      "country": "Uganda",
+      "profile_url": "https://immigrantinvest.com/passport-index/uganda/",
+      "passport_index": {
+        "score": 26.21,
+        "rank": 163,
+        "rank_change": -19,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 22.98,
+        "rank": 159,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 34.24,
+        "rank": 159,
+        "rank_change": -15
+      },
+      "plan_b": {
+        "score": 17.96,
+        "rank": 165,
+        "rank_change": -19
+      },
+      "quality_of_life": {
+        "score": 25.87,
+        "rank": 173,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "NG",
+      "country": "Nigeria",
+      "profile_url": "https://immigrantinvest.com/passport-index/nigeria/",
+      "passport_index": {
+        "score": 25.68,
+        "rank": 164,
+        "rank_change": -19,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 18.29,
+        "rank": 173,
+        "rank_change": 5
+      },
+      "asset_protection": {
+        "score": 36.02,
+        "rank": 152,
+        "rank_change": -12
+      },
+      "plan_b": {
+        "score": 19.75,
+        "rank": 160,
+        "rank_change": -16
+      },
+      "quality_of_life": {
+        "score": 27.25,
+        "rank": 168,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "ET",
+      "country": "Ethiopia",
+      "profile_url": "https://immigrantinvest.com/passport-index/ethiopia/",
+      "passport_index": {
+        "score": 25.37,
+        "rank": 165,
+        "rank_change": -24,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 18.49,
+        "rank": 172,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 36.81,
+        "rank": 150,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 18.23,
+        "rank": 164,
+        "rank_change": -23
+      },
+      "quality_of_life": {
+        "score": 23.66,
+        "rank": 177,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "GQ",
+      "country": "Equatorial Guinea",
+      "profile_url": "https://immigrantinvest.com/passport-index/equatorial-guinea/",
+      "passport_index": {
+        "score": 24.9,
+        "rank": 166,
+        "rank_change": null,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 22.04,
+        "rank": 164,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 27.09,
+        "rank": 172,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": 15.69,
+        "rank": 168,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 45.62,
+        "rank": 127,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "PK",
+      "country": "Pakistan",
+      "profile_url": "https://immigrantinvest.com/passport-index/pakistan/",
+      "passport_index": {
+        "score": 24.84,
+        "rank": 167,
+        "rank_change": -25,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 17.16,
+        "rank": 180,
+        "rank_change": -6
+      },
+      "asset_protection": {
+        "score": 35.4,
+        "rank": 155,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 19.03,
+        "rank": 163,
+        "rank_change": -25
+      },
+      "quality_of_life": {
+        "score": 26.42,
+        "rank": 170,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "ZW",
+      "country": "Zimbabwe",
+      "profile_url": "https://immigrantinvest.com/passport-index/zimbabwe/",
+      "passport_index": {
+        "score": 24.32,
+        "rank": 168,
+        "rank_change": -22,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 18.89,
+        "rank": 170,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 30.16,
+        "rank": 168,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 19.38,
+        "rank": 162,
+        "rank_change": -20
+      },
+      "quality_of_life": {
+        "score": 32.76,
+        "rank": 157,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "VE",
+      "country": "Venezuela",
+      "profile_url": "https://immigrantinvest.com/passport-index/venezuela/",
+      "passport_index": {
+        "score": 22.69,
+        "rank": 169,
+        "rank_change": -26,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 28.94,
+        "rank": 131,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 21.65,
+        "rank": 176,
+        "rank_change": -25
+      },
+      "plan_b": {
+        "score": 7.13,
+        "rank": 176,
+        "rank_change": -24
+      },
+      "quality_of_life": {
+        "score": 35.56,
+        "rank": 155,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "MZ",
+      "country": "Mozambique",
+      "profile_url": "https://immigrantinvest.com/passport-index/mozambique/",
+      "passport_index": {
+        "score": 22.41,
+        "rank": 170,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 18.81,
+        "rank": 171,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 30.56,
+        "rank": 167,
+        "rank_change": -22
+      },
+      "plan_b": {
+        "score": 16.65,
+        "rank": 167,
+        "rank_change": -24
+      },
+      "quality_of_life": {
+        "score": 18.04,
+        "rank": 183,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "ML",
+      "country": "Mali",
+      "profile_url": "https://immigrantinvest.com/passport-index/mali/",
+      "passport_index": {
+        "score": 21.77,
+        "rank": 171,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 17.84,
+        "rank": 176,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 31.42,
+        "rank": 165,
+        "rank_change": -22
+      },
+      "plan_b": {
+        "score": 13.3,
+        "rank": 170,
+        "rank_change": -23
+      },
+      "quality_of_life": {
+        "score": 18.67,
+        "rank": 181,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "CM",
+      "country": "Cameroon",
+      "profile_url": "https://immigrantinvest.com/passport-index/cameroon/",
+      "passport_index": {
+        "score": 21.51,
+        "rank": 172,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 17.97,
+        "rank": 175,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": 28.58,
+        "rank": 170,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 12.11,
+        "rank": 173,
+        "rank_change": -24
+      },
+      "quality_of_life": {
+        "score": 28,
+        "rank": 165,
+        "rank_change": 2
+      }
+    },
+    {
+      "iso2": "TD",
+      "country": "Chad",
+      "profile_url": "https://immigrantinvest.com/passport-index/chad/",
+      "passport_index": {
+        "score": 20.08,
+        "rank": 173,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 16.79,
+        "rank": 182,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 29.45,
+        "rank": 169,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 10.91,
+        "rank": 174,
+        "rank_change": -23
+      },
+      "quality_of_life": {
+        "score": 17.09,
+        "rank": 184,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "HT",
+      "country": "Haiti",
+      "profile_url": "https://immigrantinvest.com/passport-index/haiti/",
+      "passport_index": {
+        "score": 19.87,
+        "rank": 174,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 17.73,
+        "rank": 177,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": 24.84,
+        "rank": 173,
+        "rank_change": -20
+      },
+      "plan_b": {
+        "score": 12.48,
+        "rank": 172,
+        "rank_change": -22
+      },
+      "quality_of_life": {
+        "score": 24.73,
+        "rank": 176,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "CF",
+      "country": "Central African Republic",
+      "profile_url": "https://immigrantinvest.com/passport-index/central-african-republic/",
+      "passport_index": {
+        "score": 17.76,
+        "rank": 175,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 15.61,
+        "rank": 183,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 24.51,
+        "rank": 174,
+        "rank_change": -22
+      },
+      "plan_b": {
+        "score": 12.62,
+        "rank": 171,
+        "rank_change": -23
+      },
+      "quality_of_life": {
+        "score": 11.93,
+        "rank": 188,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "MM",
+      "country": "Myanmar",
+      "profile_url": "https://immigrantinvest.com/passport-index/myanmar/",
+      "passport_index": {
+        "score": 16.41,
+        "rank": 176,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 14.72,
+        "rank": 184,
+        "rank_change": 2
+      },
+      "asset_protection": {
+        "score": 24.1,
+        "rank": 175,
+        "rank_change": -25
+      },
+      "plan_b": {
+        "score": 1.47,
+        "rank": 177,
+        "rank_change": -23
+      },
+      "quality_of_life": {
+        "score": 25.29,
+        "rank": 175,
+        "rank_change": -3
+      }
+    },
+    {
+      "iso2": "CD",
+      "country": "Congo (Kinshasa)",
+      "profile_url": "https://immigrantinvest.com/passport-index/congo-kinshasa/",
+      "passport_index": {
+        "score": 15.86,
+        "rank": 177,
+        "rank_change": -23,
+        "weight_applied": 1,
+        "components_used": "travel_freedom+asset_protection+plan_b+quality_of_life",
+        "unscored_reason": null
+      },
+      "travel_freedom": {
+        "score": 14.71,
+        "rank": 185,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": 20.81,
+        "rank": 177,
+        "rank_change": -23
+      },
+      "plan_b": {
+        "score": 8.85,
+        "rank": 175,
+        "rank_change": -22
+      },
+      "quality_of_life": {
+        "score": 16.59,
+        "rank": 186,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "AF",
+      "country": "Afghanistan",
+      "profile_url": "https://immigrantinvest.com/passport-index/afghanistan/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 12.06,
+        "rank": 192,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 17.03,
+        "rank": 185,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "BZ",
+      "country": "Belize",
+      "profile_url": "https://immigrantinvest.com/passport-index/belize/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 48.65,
+        "rank": 86,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 60.85,
+        "rank": 80,
+        "rank_change": 3
+      }
+    },
+    {
+      "iso2": "BI",
+      "country": "Burundi",
+      "profile_url": "https://immigrantinvest.com/passport-index/burundi/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 17.09,
+        "rank": 181,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 13.7,
+        "rank": 187,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "ER",
+      "country": "Eritrea",
+      "profile_url": "https://immigrantinvest.com/passport-index/eritrea/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 17.46,
+        "rank": 178,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 25.93,
+        "rank": 172,
+        "rank_change": 5
+      }
+    },
+    {
+      "iso2": "IR",
+      "country": "Iran",
+      "profile_url": "https://immigrantinvest.com/passport-index/iran/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 17.28,
+        "rank": 179,
+        "rank_change": -2
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 46.5,
+        "rank": 125,
+        "rank_change": -2
+      }
+    },
+    {
+      "iso2": "KI",
+      "country": "Kiribati",
+      "profile_url": "https://immigrantinvest.com/passport-index/kiribati/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 68.84,
+        "rank": 60,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 51.76,
+        "rank": 108,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "LY",
+      "country": "Libya",
+      "profile_url": "https://immigrantinvest.com/passport-index/libya/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 14.19,
+        "rank": 187,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 38.27,
+        "rank": 143,
+        "rank_change": -6
+      }
+    },
+    {
+      "iso2": "MV",
+      "country": "Maldives",
+      "profile_url": "https://immigrantinvest.com/passport-index/maldives/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 52.46,
+        "rank": 76,
+        "rank_change": -4
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 60.08,
+        "rank": 82,
+        "rank_change": -8
+      }
+    },
+    {
+      "iso2": "FM",
+      "country": "Micronesia",
+      "profile_url": "https://immigrantinvest.com/passport-index/micronesia/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 83.78,
+        "rank": 34,
+        "rank_change": -5
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 55.26,
+        "rank": 95,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "KP",
+      "country": "North Korea",
+      "profile_url": "https://immigrantinvest.com/passport-index/north-korea/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.35,
+        "components_used": "travel_freedom",
+        "unscored_reason": "available ratings cover 35% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 25.14,
+        "rank": 149,
+        "rank_change": 4
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      }
+    },
+    {
+      "iso2": "SO",
+      "country": "Somalia",
+      "profile_url": "https://immigrantinvest.com/passport-index/somalia/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 12.21,
+        "rank": 190,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 10.27,
+        "rank": 189,
+        "rank_change": 0
+      }
+    },
+    {
+      "iso2": "SS",
+      "country": "South Sudan",
+      "profile_url": "https://immigrantinvest.com/passport-index/south-sudan/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.35,
+        "components_used": "travel_freedom",
+        "unscored_reason": "available ratings cover 35% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 14.41,
+        "rank": 186,
+        "rank_change": 1
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      }
+    },
+    {
+      "iso2": "SD",
+      "country": "Sudan",
+      "profile_url": "https://immigrantinvest.com/passport-index/sudan/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 14.19,
+        "rank": 187,
+        "rank_change": -3
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 19.28,
+        "rank": 179,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "SY",
+      "country": "Syria",
+      "profile_url": "https://immigrantinvest.com/passport-index/syria/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 11.46,
+        "rank": 193,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 27.73,
+        "rank": 166,
+        "rank_change": -1
+      }
+    },
+    {
+      "iso2": "TV",
+      "country": "Tuvalu",
+      "profile_url": "https://immigrantinvest.com/passport-index/tuvalu/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.45,
+        "components_used": "travel_freedom+quality_of_life",
+        "unscored_reason": "available ratings cover 45% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 73.44,
+        "rank": 50,
+        "rank_change": 0
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": 62.34,
+        "rank": 76,
+        "rank_change": 1
+      }
+    },
+    {
+      "iso2": "YE",
+      "country": "Yemen",
+      "profile_url": "https://immigrantinvest.com/passport-index/yemen/",
+      "passport_index": {
+        "score": null,
+        "rank": null,
+        "rank_change": null,
+        "weight_applied": 0.35,
+        "components_used": "travel_freedom",
+        "unscored_reason": "available ratings cover 35% of the index weight, below the 50% threshold"
+      },
+      "travel_freedom": {
+        "score": 12.13,
+        "rank": 191,
+        "rank_change": -1
+      },
+      "asset_protection": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "plan_b": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      },
+      "quality_of_life": {
+        "score": null,
+        "rank": null,
+        "rank_change": null
+      }
+    }
+  ]
+}

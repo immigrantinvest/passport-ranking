@@ -1,0 +1,676 @@
+{
+  "profile": "tabular-data-package",
+  "name": "passport-ranking",
+  "title": "Passport Ranking by Immigrant Invest",
+  "description": "Ranking of 193 passports on travel freedom, asset protection, Plan B resilience and quality of life: the composite Passport Index score, the four sub-index scores, their ranks and year-on-year rank changes. Results only: input values from third-party sources are not part of the dataset.",
+  "version": "2.0.0",
+  "homepage": "https://immigrantinvest.com/passport-index/",
+  "keywords": [
+    "passport ranking",
+    "passport index",
+    "passport power",
+    "visa-free travel",
+    "travel freedom",
+    "asset protection",
+    "plan b",
+    "quality of life",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Immigrant Invest",
+      "role": "publisher",
+      "path": "https://immigrantinvest.com/"
+    },
+    {
+      "title": "Elena Ruda",
+      "role": "author",
+      "path": "https://immigrantinvest.com/experts/elena-ruda/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Immigrant Invest analysis of open sources",
+      "path": "https://immigrantinvest.com/passport-index/methodology/"
+    },
+    {
+      "title": "World Bank Worldwide Governance Indicators",
+      "path": "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    },
+    {
+      "title": "World Bank World Development Indicators",
+      "path": "https://databank.worldbank.org/source/world-development-indicators"
+    },
+    {
+      "title": "Yale Environmental Performance Index",
+      "path": "https://epi.yale.edu/"
+    },
+    {
+      "title": "FATF consolidated assessment ratings (2013 methodology)",
+      "path": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/Assessment-ratings.html"
+    },
+    {
+      "title": "FATF high-risk and increased-monitoring jurisdictions",
+      "path": "https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html"
+    },
+    {
+      "title": "EU list of non-cooperative jurisdictions for tax purposes",
+      "path": "https://www.consilium.europa.eu/en/policies/eu-list-of-non-cooperative-jurisdictions/"
+    },
+    {
+      "title": "Personal income tax rates (Trading Economics, KPMG)",
+      "path": "https://tradingeconomics.com/country-list/personal-income-tax-rate"
+    }
+  ],
+  "third_party_notices": [
+    "FATF (2026), Consolidated assessment ratings (2013 methodology), https://www.fatf-gafi.org/en/publications/Mutualevaluations/Assessment-ratings.html (accessed on 3 November 2026). This is an adaptation of an original work by the Financial Action Task Force (FATF). The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the FATF or of its Members or of its Secretariat."
+  ],
+  "resources": [
+    {
+      "name": "passport-ranking-2026",
+      "title": "Passport Ranking by Immigrant Invest, 2026 edition",
+      "path": "data/2026/passport-ranking-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score. Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score, 0-100: visa-free access, with extra weight for the USA, UK, Schengen area and China, adjusted for governance. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score, 0-100: business environment and property rights, tax burden and financial compliance. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score, 0-100: voice and accountability, financial compliance and political stability. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score, 0-100: living standard, life expectancy, environment and safety. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "passport-ranking-2025",
+      "title": "Passport Ranking by Immigrant Invest, 2025 edition",
+      "path": "data/2025/passport-ranking-2025.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score. Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score, 0-100: visa-free access, with extra weight for the USA, UK, Schengen area and China, adjusted for governance. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score, 0-100: business environment and property rights, tax burden and financial compliance. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score, 0-100: voice and accountability, financial compliance and political stability. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score, 0-100: living standard, life expectancy, environment and safety. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "passport-ranking-2024",
+      "title": "Passport Ranking by Immigrant Invest, 2024 edition",
+      "path": "data/2024/passport-ranking-2024.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score. Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score, 0-100: visa-free access, with extra weight for the USA, UK, Schengen area and China, adjusted for governance. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score, 0-100: business environment and property rights, tax burden and financial compliance. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score, 0-100: voice and accountability, financial compliance and political stability. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score, 0-100: living standard, life expectancy, environment and safety. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "passport-ranking-all-editions",
+      "title": "Passport Ranking by Immigrant Invest, all editions",
+      "path": "data/passport-ranking-all-editions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "integer",
+            "description": "Edition year of the ranking."
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code of the passport-issuing country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "passport_index_score",
+            "type": "number",
+            "description": "Passport Index score, 0-100: weighted mean of the four sub-index scores (0.35 Travel Freedom, 0.35 Asset Protection, 0.20 Plan B, 0.10 Quality of Life), renormalised over the sub-indices that have a score. Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank",
+            "type": "integer",
+            "description": "Passport Index rank. Standard competition ranking on the score rounded to 2 decimals (1, 2, 2, 4). Empty when unscored."
+          },
+          {
+            "name": "passport_index_rank_change",
+            "type": "integer",
+            "description": "Change in Passport Index rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "passport_index_weight_applied",
+            "type": "number",
+            "description": "Share of the total sub-index weight available for this country, 0-1. Below 0.5 the country is not scored."
+          },
+          {
+            "name": "passport_index_components_used",
+            "type": "string",
+            "description": "Sub-indices that entered the composite, joined with '+'."
+          },
+          {
+            "name": "passport_index_unscored_reason",
+            "type": "string",
+            "description": "Why the country has no Passport Index score; empty when scored."
+          },
+          {
+            "name": "travel_freedom_score",
+            "type": "number",
+            "description": "Travel Freedom score, 0-100: visa-free access, with extra weight for the USA, UK, Schengen area and China, adjusted for governance. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank",
+            "type": "integer",
+            "description": "Travel Freedom rank. Empty when unscored."
+          },
+          {
+            "name": "travel_freedom_rank_change",
+            "type": "integer",
+            "description": "Change in Travel Freedom rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "asset_protection_score",
+            "type": "number",
+            "description": "Asset Protection score, 0-100: business environment and property rights, tax burden and financial compliance. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank",
+            "type": "integer",
+            "description": "Asset Protection rank. Empty when unscored."
+          },
+          {
+            "name": "asset_protection_rank_change",
+            "type": "integer",
+            "description": "Change in Asset Protection rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "plan_b_score",
+            "type": "number",
+            "description": "Plan B score, 0-100: voice and accountability, financial compliance and political stability. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank",
+            "type": "integer",
+            "description": "Plan B rank. Empty when unscored."
+          },
+          {
+            "name": "plan_b_rank_change",
+            "type": "integer",
+            "description": "Change in Plan B rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          },
+          {
+            "name": "quality_of_life_score",
+            "type": "number",
+            "description": "Quality of Life score, 0-100: living standard, life expectancy, environment and safety. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank",
+            "type": "integer",
+            "description": "Quality of Life rank. Empty when unscored."
+          },
+          {
+            "name": "quality_of_life_rank_change",
+            "type": "integer",
+            "description": "Change in Quality of Life rank against the previous edition; positive = moved up. Empty for the first v2.0 edition (2024) or when either edition is unscored."
+          }
+        ],
+        "primaryKey": [
+          "edition",
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "title": "Countries",
+      "path": "data/countries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English."
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "URL slug used on immigrantinvest.com."
+          },
+          {
+            "name": "profile_url",
+            "type": "string",
+            "description": "Passport profile page on immigrantinvest.com."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region used for grouping on the site."
+          },
+          {
+            "name": "eu",
+            "type": "boolean",
+            "description": "EU member state."
+          },
+          {
+            "name": "schengen",
+            "type": "boolean",
+            "description": "Schengen area member."
+          },
+          {
+            "name": "g7",
+            "type": "boolean",
+            "description": "G7 member."
+          },
+          {
+            "name": "g20",
+            "type": "boolean",
+            "description": "G20 member."
+          },
+          {
+            "name": "gcc",
+            "type": "boolean",
+            "description": "Gulf Cooperation Council member."
+          },
+          {
+            "name": "caricom",
+            "type": "boolean",
+            "description": "CARICOM member."
+          },
+          {
+            "name": "brics_plus",
+            "type": "boolean",
+            "description": "BRICS+ member."
+          },
+          {
+            "name": "passport_cover",
+            "type": "string",
+            "description": "Colour of the ordinary passport cover."
+          }
+        ],
+        "primaryKey": [
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
